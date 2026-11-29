@@ -21108,6 +21108,54 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Double 12 Taobao mở bán 20h ngày 6/12/2026, đăng ký tới 19h59 ngày 6/12/2026, kéo dài tới 23h59 ngày 25/12/2026 (Ebrun 25/11/2026); Doubao thử mua sắm AI dùng hệ thống Douyin; Pinduoduo quý 3/2026 doanh thu 108,341 tỷ NDT, tăng 0,1%."
   },
+  {
+   "title": "Luật livestream bán hàng 2026: 33 ngày tới hạn 01/01",
+   "cat": "Phân tích",
+   "source": "Thời báo Ngân hàng",
+   "date": "2026-11-29",
+   "url": "https://thoibaonganhang.vn/livestream-ban-hang-truoc-them-2027-nguoi-ban-can-thay-doi-gi-191150.html",
+   "page": "bai-viet/luat-livestream-ban-hang-2026-33-ngay-toi-01-01-2027-shop-phai-lam-gi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/luat-livestream-ban-hang-2026-33-ngay-toi-01-01-2027-shop-phai-lam-gi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Luật livestream bán hàng 2026 (vòng 2, 29/11/2026): xác thực điện tử danh tính người bán và người livestream áp dụng từ 01/01/2027 (Nghị định 248/2026); sàn lưu dữ liệu phiên live ít nhất 1 năm; 68% doanh nghiệp đã ứng dụng thương mại điện tử (quý III/2026); Quốc hội giao hoàn thiện chính sách thuế ngày 21/11/2026."
+  },
+  {
+   "title": "Mỹ phẩm Black Friday: xem tăng 33%, đơn giảm 6%",
+   "cat": "Phân tích",
+   "source": "Glossy",
+   "date": "2026-11-29",
+   "url": "https://www.glossy.co/beauty/beauty-briefing-what-to-expect-this-black-friday-and-cyber-monday/",
+   "page": "bai-viet/my-pham-black-friday-2026-khach-xem-tang-33-phan-tram-don-giam-6-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/my-pham-black-friday-2026-khach-xem-tang-33-phan-tram-don-giam-6-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mỹ phẩm Black Friday 2026 (29/11/2026): lượt xem web hãng mỹ phẩm Mỹ tăng 33% nhưng đơn hàng giảm 6% trong 9 tháng đầu 2026 (Rakuten qua Glossy 24/11/2026); set dưỡng da Amazon tăng 44%, trang điểm tăng 30%; 182,7 triệu người Mỹ mua sắm dịp Lễ Tạ ơn 2026; mỹ phẩm online Mỹ dự báo 9,2 tỷ USD dịp lễ 2026."
+  },
+  {
+   "title": "Mua nước hoa dịp Tết: 42% mua trước tháng 12",
+   "cat": "Phân tích",
+   "source": "Omnia Retail",
+   "date": "2026-11-29",
+   "url": "https://www.omniaretail.com/blog/holiday-pricing-report-2026-beauty-wellness",
+   "page": "bai-viet/mua-nuoc-hoa-dip-tet-2026-42-phan-tram-mua-truoc-thang-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/mua-nuoc-hoa-dip-tet-2026-42-phan-tram-mua-truoc-thang-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mua nước hoa dịp Tết (29/11/2026): 42% người mua nước hoa Hà Lan mua từ Black Friday cho tháng 12 (NielsenIQ qua Omnia 2026); Đức dự báo 6,2 tỷ EUR Black Friday + Cyber Monday; L’Oréal châu Âu tăng 9,9% quý III/2026, Douglas giảm 4,5%; mỹ phẩm là nhóm 2.606 khuyến mãi tháng 10/2026, cao nhất mọi ngành."
+  },
+  {
+   "title": "Thị trường mỹ phẩm 2026: 636 tỷ USD toàn cầu",
+   "cat": "Phân tích",
+   "source": "Mordor Intelligence",
+   "date": "2026-11-29",
+   "url": "https://www.mordorintelligence.com/industry-reports/global-beauty-and-personal-care-products-market-industry",
+   "page": "bai-viet/thi-truong-my-pham-2026-636-ty-usd-online-tang-8-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thi-truong-my-pham-2026-636-ty-usd-online-tang-8-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thị trường mỹ phẩm 2026 (29/11/2026): toàn cầu 636,2 tỷ USD, dự báo 852 tỷ USD năm 2032 (Mordor 19/11/2026); online 110,41 tỷ USD năm 2026, dự báo 162,9 tỷ USD năm 2031, tăng 8,09%/năm; chăm sóc cá nhân chiếm 88,37%, trang điểm tăng nhanh nhất 5,72%/năm; Grand View Research đối chiếu 580 tỷ USD năm 2026."
+  }
 ],
  "lots": [
    {
