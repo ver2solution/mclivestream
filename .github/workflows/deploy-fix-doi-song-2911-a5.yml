@@ -1,0 +1,60 @@
+name: "Fix doi-song-2911-a5 (khoi phuc bai cafe Tui Mo To 14/11)"
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-fix-doi-song-2911-a5.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix-doi-song-2911-a5:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          if ! grep -qF 'tang-qua-tet-cho-nhan-vien-shop-3-mon-duoc-giu-lai' js/data.js; then echo "doi-song-2911 CHUA DEPLOY - dung"; exit 1; fi
+          test "$(md5sum js/data.js | cut -d' ' -f1)" = "062a2bedf187cd0ad925860fe2f42612" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "921" || (echo "BASE DOI: data.js khong con 921 bai - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "946" || (echo "BASE DOI: sitemap khong con 946 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip fix package
+        run: |
+          unzip -o mclivestream-doi-song-2911-fix-a5.zip
+          echo "--- verify fix (khoi phuc bai cafe 14/11) ---"
+          grep -q '"datePublished":"2026-11-14"' bai-viet/quan-cafe-check-in-dep-tui-mo-to-da-lat.html || (echo "HTML cafe KHONG phai ban 14/11"; exit 1)
+          grep -q 'Tripadvisor' bai-viet/quan-cafe-check-in-dep-tui-mo-to-da-lat.html || (echo "HTML cafe KHONG co nguon Tripadvisor"; exit 1)
+          test -f "images/bai-viet/quan-cafe-check-in-dep-tui-mo-to-da-lat.jpg" || (echo "THIEU anh hero cafe"; exit 1)
+          test -f "images/bai-viet/quan-cafe-check-in-dep-tui-mo-to-da-lat-og.jpg" || (echo "THIEU anh og cafe"; exit 1)
+          test "$(grep -o 'quan-cafe-check-in-dep-tui-mo-to-da-lat' js/data.js | wc -l)" = "2" || (echo "data.js phai con dung 2 lan xuat hien slug cafe (1 dong entry cu 14/11: page + img)"; exit 1)
+          grep -q '"date":"2026-11-14"' js/data.js || (echo "THIEU entry cu 14/11 trong data.js"; exit 1)
+          if grep -q 'travel.com.vn/en/tin-tuc-du-lich/tiem-ca-phe-tui-mo' js/data.js; then echo "CON entry moi 29/11 trong data.js - LOI"; exit 1; fi
+          test "$(grep -c 'quan-cafe-check-in-dep-tui-mo-to-da-lat' sitemap.xml)" = "1" || (echo "sitemap phai con dung 1 URL cafe"; exit 1)
+          grep -q '<lastmod>2026-11-14</lastmod>' sitemap.xml || (echo "THIEU URL cafe cu co lastmod 14/11"; exit 1)
+          for slug in tang-qua-tet-cho-nhan-vien-shop-3-mon-duoc-giu-lai no-mua-sam-le-2026-38-phan-tram-chua-tra-xong-qua-nam-ngoai bay-giang-sinh-2026-ve-ngay-2-1-re-hon-45-phan-tram du-lich-mot-minh-2027-nguoi-my-di-solo-tang-manh; do
+            grep -q "bai-viet/$slug.html" js/data.js || (echo "MAT $slug trong data.js"; exit 1)
+            grep -q "<loc>https://vieclamlivestream.online/bai-viet/$slug.html</loc>" sitemap.xml || (echo "MAT $slug trong sitemap"; exit 1)
+          done
+          echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
+          echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '<loc>' sitemap.xml)" = "945" || (echo "SAI TONG sitemap, phai 945"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "920" || (echo "SAI TONG data.js, phai 920"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit fixed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-doi-song-2911-fix-a5.zip || rm -f mclivestream-doi-song-2911-fix-a5.zip
+          git add bai-viet images js/data.js sitemap.xml
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Fix doi-song-2911-a5: khoi phuc bai cafe Tui Mo To 14/11 (trung quan trong 30 ngay) - go entry moi 29/11 + URL sitemap trung, giu nguyen 4 bai moi 29/11"
+            git push
+          fi
