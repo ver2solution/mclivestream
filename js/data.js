@@ -21665,18 +21665,6 @@ window.V20_DATA = {
    "takeaway": "Du lịch một mình 2027 đang tăng nhanh hơn mọi dự báo: 23,6% du khách Mỹ dự định đi chuyến tới một mình, tăng mạnh từ 14,4% năm ngoái, theo báo cáo Changing Traveller Report 2027 của SiteMinder với 12.029 du khách ở 14 th"
   },
   {
-   "title": "Quán cafe check-in đẹp Túi Mơ To Đà Lạt",
-   "cat": "Đời Sống",
-   "source": "Travel.com.vn",
-   "date": "2026-11-29",
-   "url": "https://travel.com.vn/en/tin-tuc-du-lich/tiem-ca-phe-tui-mo-v18538.aspx",
-   "page": "bai-viet/quan-cafe-check-in-dep-tui-mo-to-da-lat.html",
-   "img": "https://vieclamlivestream.online/images/bai-viet/quan-cafe-check-in-dep-tui-mo-to-da-lat.jpg",
-   "imgSelf": false,
-   "pinned": false,
-   "takeaway": "Quán cafe check-in đẹp Túi Mơ To Đà Lạt là một trong những quán cafe view thung lũng nổi tiếng nhất Đà Lạt: nằm trong hẻm 31 Sào Nam, cách chợ Đà Lạt khoảng 6–8 km, quán có vườn cúc họa mi trắng, căn nhà kính kiểu nhà lồ"
-  },
-  {
    "title": "Thu hồi vốn xả kho cuối năm: 4 tuần sau Black Friday",
    "cat": "Dòng tiền",
    "source": "Reuters / Adobe (số liệu Adobe, ngày 28/11/2026)",
