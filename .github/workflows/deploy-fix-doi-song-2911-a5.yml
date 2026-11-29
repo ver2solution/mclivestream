@@ -20,9 +20,9 @@ jobs:
           echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
           echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
           if ! grep -qF 'tang-qua-tet-cho-nhan-vien-shop-3-mon-duoc-giu-lai' js/data.js; then echo "doi-song-2911 CHUA DEPLOY - dung"; exit 1; fi
-          test "$(md5sum js/data.js | cut -d' ' -f1)" = "062a2bedf187cd0ad925860fe2f42612" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
-          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "921" || (echo "BASE DOI: data.js khong con 921 bai - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
-          test "$(grep -c '<loc>' sitemap.xml)" = "946" || (echo "BASE DOI: sitemap khong con 946 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(md5sum js/data.js | cut -d' ' -f1)" = "5875f45a7a2f4dc82ef07903cd032690" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "925" || (echo "BASE DOI: data.js khong con 925 bai - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "950" || (echo "BASE DOI: sitemap khong con 950 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
       - name: Unzip fix package
         run: |
           unzip -o mclivestream-doi-song-2911-fix-a5.zip
@@ -42,8 +42,8 @@ jobs:
           done
           echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
           echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
-          test "$(grep -c '<loc>' sitemap.xml)" = "945" || (echo "SAI TONG sitemap, phai 945"; exit 1)
-          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "920" || (echo "SAI TONG data.js, phai 920"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "949" || (echo "SAI TONG sitemap, phai 949"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "924" || (echo "SAI TONG data.js, phai 924"; exit 1)
           node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
       - name: Commit fixed files
         run: |
