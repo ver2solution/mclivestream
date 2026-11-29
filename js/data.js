@@ -21708,6 +21708,55 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Giá vàng chốt tuần 27/11/2026 ở 3.653 USD, tăng 3,25% trong tuần — tuần tăng đầu tiên sau 3 tuần, sau đáy 3.426,35 USD ngày 25/11/2026. Fed họp 08–09/12/2026, 96% đặt cược tăng 25 điểm; SJC sáng 28/11/2026 ở 131–136 triệu đồng/lượng."
   }
+,
+  {
+   "title": "Cách xả hàng tồn kho sau Black Friday: 5 cách",
+   "cat": "Đang hot",
+   "source": "The Technodrom",
+   "date": "2026-11-29",
+   "url": "https://www.thetechnodrom.com/dcg/1346458/a-guide-for-black-friday-clearance-sales-2026?cid=kom_11145&adid=%7B%7Bad.id%7D%7D",
+   "page": "bai-viet/cach-xa-hang-ton-kho-sau-black-friday-5-cach-truoc-12-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cach-xa-hang-ton-kho-sau-black-friday-5-cach-truoc-12-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Cách xả hàng tồn kho sau Black Friday: xả ngay 29–30/11/2026 trước Cyber Monday 15,1 tỷ USD — live 90 phút tối 19h, combo 2 món giảm 15%, xả sâu hàng trả về và mở hộp, tính giá hòa vốn trước khi giảm."
+  },
+  {
+   "title": "Mỹ phẩm Hàn Quốc tăng 53%: shop Việt nhập gì",
+   "cat": "Đang hot",
+   "source": "NielsenIQ",
+   "date": "2026-11-29",
+   "url": "https://thebusinessmanual.ph/features/trend-reports/k-beauty-global-sales-growth-niq-report/",
+   "page": "bai-viet/my-pham-han-quoc-tang-53-phan-tram-shop-viet-nhap-gi-ban-tet.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/my-pham-han-quoc-tang-53-phan-tram-shop-viet-nhap-gi-ban-tet.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mỹ phẩm Hàn Quốc tăng 53% giá trị toàn cầu năm 2026 (NIQ 15/07/2026), xuất khẩu 7,0 tỷ USD nửa đầu năm; TikTok Shop bán 980 triệu USD quý 2/2026; Olive Young sale 29/11–05/12 giảm tới 70% — shop Việt nhập son dưỡng PDRN và set dưỡng da bán Tết."
+  },
+  {
+   "title": "Mỹ phẩm Cyber Monday 2026: Ulta giảm tới 50%",
+   "cat": "Đang hot",
+   "source": "NewBeauty",
+   "date": "2026-11-29",
+   "url": "https://www.newbeauty.com/view/black-friday-cyber-monday-beauty-sales-2026",
+   "page": "bai-viet/my-pham-cyber-monday-2026-ulta-giam-50-phan-tram-tu-29-11.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/my-pham-cyber-monday-2026-ulta-giam-50-phan-tram-tu-29-11.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mỹ phẩm Cyber Monday 2026: Ulta giảm tới 50% từ 00h00 ngày 29/11 tới 01/12; Sephora giảm 30% theo ngày (29/11: Make Up For Ever, Vegamour, Pat McGrath); Exuviance 40%, amika 30%, It's A 10 giảm 60% trên TikTok Shop."
+  },
+  {
+   "title": "TikTok Shop Cyber Monday: live tăng gấp đôi",
+   "cat": "Đang hot",
+   "source": "TikTok Newsroom",
+   "date": "2026-11-29",
+   "url": "https://newsroom.tiktok.com/black-friday-and-cyber-monday-on-tiktok-shop?lang=en",
+   "page": "bai-viet/tiktok-shop-cyber-monday-2026-live-tang-gap-doi-shop-viet-lam-gi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tiktok-shop-cyber-monday-2026-live-tang-gap-doi-shop-viet-lam-gi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "TikTok Shop Cyber Monday: live tại Mỹ tăng gấp đôi nửa đầu 2026; cuối tuần BFCM 2025 vượt 500 triệu USD, người bán có live tăng 84%, hơn 760.000 phiên live; Brand Palooza giảm tới 55%; chiến dịch tới 30/11/2026."
+  }
 ],
  "lots": [
    {
