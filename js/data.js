@@ -21566,7 +21566,55 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Xu huong mua hang moi: Black Friday 2026 dat 13,1 ty USD, tang 11,1%, vuot du bao 12,9 ty USD (Adobe, 28/11/2026); luu luong AI tang 100% trong ngay, doanh thu tren moi luot truy cap tu AI cao hon 126%; khach tu AI chot don hieu qua hon 68%; Cyber Monday 30/11/2026 du kien 15,1 ty USD."
-  }
+  },
+  {
+   "title": "Mỹ phẩm bán chạy dịp Tết: săn sale Black Friday",
+   "cat": "Hàng hoá",
+   "source": "Page Six",
+   "date": "2026-11-29",
+   "url": "https://pagesix.com/2026/11/28/style/medicube-skincares-extended-black-friday-deals-start-at-11-on-amazon/",
+   "page": "bai-viet/my-pham-ban-chay-dip-tet-san-sale-black-friday-cyber-monday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/my-pham-ban-chay-dip-tet-san-sale-black-friday-cyber-monday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mỹ phẩm bán chạy dịp Tết: săn sale Black Friday 27/11 và Cyber Monday 30/11/2026 — medicube giảm tới 65% trên Stylevana, Booster Pro X2 còn 149 USD, set Clinique trị giá 213 USD bán chưa tới một nửa giá; chốt đơn trước 10/12/2026 để giao kịp Tết 06/02/2027 (Page Six, 28/11/2026)."
+  },
+  {
+   "title": "Chăm sóc da dịp Tết: 5 món Hàn giảm sâu",
+   "cat": "Hàng hoá",
+   "source": "Who What Wear",
+   "date": "2026-11-29",
+   "url": "https://www.whowhatwear.com/beauty/skin/best-korean-beauty-products-sale-cyber-week-2026",
+   "page": "bai-viet/cham-soc-da-dip-tet-5-mon-han-giam-sau-black-friday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cham-soc-da-dip-tet-5-mon-han-giam-sau-black-friday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Chăm sóc da dịp Tết: 5 món Hàn bán chạy — serum PDRN, toner Pyunkang Yul, essence ốc sên CosRX, kem nâng cơ Bioheal — Olive Young giảm tới 50% tới 29/11/2026, medicube giảm tới 65% (Who What Wear, 23/11/2026)."
+  },
+  {
+   "title": "Son môi đỏ dịp Tết: 5 set son giá thật",
+   "cat": "Hàng hoá",
+   "source": "Page Six",
+   "date": "2026-11-29",
+   "url": "https://pagesix.com/2026/11/13/style/charlotte-tilbury-early-black-friday-deals-from-pillow-talk-to-setting-spray/",
+   "page": "bai-viet/son-moi-do-dip-tet-5-set-son-gia-that-black-friday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/son-moi-do-dip-tet-5-set-son-gia-that-black-friday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Son môi đỏ dịp Tết: 5 set son giá thật — Charlotte Tilbury mua 1 tặng 1 (37 USD/thỏi), MERIT x Erdem 84 USD, Clinique Black Honey trị giá 213 USD bán chưa tới một nửa giá (Page Six, 13/11/2026)."
+  },
+  {
+   "title": "Cơm nắm konnyaku 160 yên: hạt cơm làm từ khoai",
+   "cat": "Hàng hoá",
+   "source": "SoraNews24",
+   "date": "2026-11-29",
+   "url": "https://soranews24.com/2026/11/28/7-eleven-japans-newest-rice-balls-arent-made-entirely-of-rice/",
+   "page": "bai-viet/com-nam-konnyaku-7-eleven-160-yen-hat-com-gia.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/com-nam-konnyaku-7-eleven-160-yen-hat-com-gia.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Cơm nắm konnyaku 7-Eleven Nhật Bản: Tentaremabushi 160 yên bán từ 17/11/2026, một phần hạt cơm làm từ bột khoai konjac — 8,3g chất béo, ghi rõ trên bao bì (SoraNews24, 28/11/2026)."
+  },
 ],
  "lots": [
    {
