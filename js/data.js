@@ -92,6 +92,7 @@
    articles-cong-nghe-2026-11-29 adds 4 Cong nghe articles (29/11/2026, Sunday): 1 seasonal keyword #1/10 VONG 3 'AI livestream ban hang Tet' (GOC MOI so voi vong 1 13/11 '100.000 goi AI het trong 30 phut' + vong 2 19/11 'ai chiu trach nhiem': BANG GIA THUE MC AI — mien phi toi 31/12/2026, 499-1.299 NDT/thang, bang 1/10 MC that; 9 trieu gio live 12-30/10/2026; 11st MC AI dan live my pham Missha 02/11/2026; GRA.world) + 3 news ('Shopify chargeback don AI' — changelog 25/11/2026 + PYMNTS 27/11/2026; 'Gemini so gia trong moi app' — Android Authority 25/11/2026; 'Target Cyber Monday' — thong cao 27/11/2026, my pham giam 30%). SEO V2 (title suffix + link boxes). Total 909 articles (node) / 908 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-dong-tien-2026-11-26 adds 4 Dong tien articles (26/11/2026, Thursday): 1 seasonal keyword #4 VONG 2 'doanh thu Double 12' (deep, goc MOI so voi vong 1 16/11 'don song sale cuoi nam': ngay ban chay nhat KHONG phai 12.12 ma la 13/12 — D+1 GMV gap 1,67 lan ngay thuong (Ecomobi/Kalodata, 07/11/2026); thang 11-12/2025 40,86 nghin ty = 23,2% ca nam; AOV ngay sale +21-31% nhung so don chung; 12/12 la Ngay TMDT quoc gia (Nghi dinh 248, 30/06/2026); bang tinh lai lo theo phi san VN — giam 20% la lo 21.000d/don) + 2 theme tuan Thu Nam 26/11 'thi truong thuc pham chuc nang' (A2: ban TPCN lai bao nhieu 1 don — lo collagen 300k con lai 42k (14%), giam 30% lo 7,5k/don; phi san 14% + 6% + 3.000d; NĐ 46/2026 hieu luc 16/04/2026; A3: thuc pham bo sung ban chay nhat TikTok Shop My — 784 trieu USD, 52 tuan toi 02/2026, NielsenIQ 23/06/2026; Toplux Magnesium 14,23 trieu USD quy 2/2026) + 1 news 26/11 (gia vang SJC mat moc 135 trieu, ve 129,1-134,1 trieu, giam 900.000d; the gioi 3.588 USD, chenh ~21,44 trieu). SEO V2 (title suffix + link boxes). Total 784 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-dong-tien-2026-11-28 adds 4 Dong tien articles (28/11/2026, Saturday): 1 seasonal keyword #6 VONG 2 'kiem tien an Tet bang livestream' (deep, goc MOI so voi vong 1 18/11 '5 cach cho mau moi, bang thu nhap, lich 2 thang, von, 3 sai lam, checklist 7 ngay': TINH TIEN THEO PHIEN SAU BLACK FRIDAY — Adobe qua Reuters 27/11/2026: 9,7 ty USD toi 18h30 ET, +12,8%, ca ngay du kien 13-13,4 ty USD; Thanksgiving 7,1 ty USD, +10,4%; 5 ngay 47,5 ty USD, +7,4%; Salesforce My 18,7 ty USD, +4%; 2 dot song con lai: 12.12 (con 14 ngay, dang ky TikTok Shop het 25/11/2026) va Tet 06/02/2027 (con 70 ngay); bang tinh 3 moc GMV phien 50/150/300 trieu dong theo hoa hong 13,02% (MS Growth Lab 10/2026) + luong gio My 25-100 USD/gio; checklist 7 ngay 28/11-05/12/2026) + 2 theme tuan Thu Bay 28/11 'thi truong thoi trang van phong nam nu' (A2: dong phuc — cho thue dong phuc toan cau 18,4 ty USD 2026, Cintas 8,62 ty USD nam tai chinh 2026 (+8,1%), quy 1 nam tai chinh 2027 cho thue 2,29 ty USD (ket thuc 31/08/2026, SEC 10-Q); A3: do cong so secondhand — ThredUp 2026 (GlobalData, 02/04/2026): do cu toan cau 257 ty USD 2025 -> 393 ty USD 2030, CAGR ~9%, My 78,8 ty USD vao 2030; 59% nguoi tieu dung mua do cu nam 2025; tu do van phong 20 trieu ban lai 6-10 trieu) + 1 news 28/11 (mua truoc tra sau Black Friday: Adobe 807 trieu USD ngay 27/11, 1,09 ty USD Cyber Monday, 21,3 ty USD ca mua (+6,6%); the tin dung lai 22,36% (Fed Q3/2026), phi tre Klarna toi 7 USD, Afterpay toi 8 USD; tivi 700 USD tra toi thieu thanh 884,04 USD sau 2 nam 2 thang (Payney)). SEO V2 (title suffix + link boxes). Total 878 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
+   articles-dong-tien-2026-11-29 adds 4 Dong tien articles (29/11/2026, Sunday): 1 seasonal keyword #7 VONG 2 'thu hoi von xa kho cuoi nam' (deep, goc MOI so voi vong 1 19/11 'bang tinh gia hoa von theo phi san': TINH THU HOI SAU BLACK FRIDAY — Adobe qua Reuters 28/11/2026: BF online 13,1 ty USD +11,1%, vuot du bao 12,9 ty USD; 4 tuan 29/11-27/12/2026, bang giam gia 0-50% theo phi san) + 2 theme tuan Chu Nhat 29/11 'thi truong my pham' (A2: K-beauty 13,65 ty USD toi 19/11/2026 +34,6%, My 5,69 ty USD vuot Trung Quoc lan dau sau 22 nam (Korea Customs Service 25/11/2026); A3: my pham TikTok Shop My Black Friday — serum medicube 71.141 chai/7 ngay toi 28/11/2026, top 20 my pham 659.220 chai (Deviantly); TokConnect my pham 172,8 trieu USD/7 ngay, affiliate 80,1%) + 1 news 28/11 (gia vang hoi 3.653 USD, +3,25%/tuan — tuan tang dau tien sau 3 tuan; day 3.426,35 USD ngay 25/11/2026; Fed hop 08-09/12/2026, 96% dat cuoc tang 25 diem (Reuters qua Kitco 27/11/2026)). SEO V2. Total 925 pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-cong-nghe-2026-11-26 adds 4 Cong nghe articles (26/11/2026, Thursday): 1 seasonal keyword #8/10 VONG 2 'quang cao Shopee Tet' (GOC MOI so voi vong 1 13/11: de cu 12.12 mo 25/11-13/12/2026, toi da 2 diem phat; warm-up Shopee Ads 1-2 tuan; luat giam toi da 50% TT39/2025, 2 cua so toi 100% 01/12/2026-05/01/2027 + 07/01-05/02/2027; live Shopee TP.HCM 12/12 + 15/01/2027, 305 seller; skipjackdigital 12/11/2026 + bigseller 20/11/2026 + ordinex 11/2026) + 1 theme tuan thuc pham chuc nang 'AI tra loi khach' (Fortune Business Insights 11/2026: 437,62 ty USD 2026 -> 983,17 ty USD 2034, CAGR 10,65%; TikTok AI Assistance gop chatbot 11-12/2026; ND 46/2026 duyet quang cao tu 16/04/2026) + 2 news (TikTok Shop AI Diagnosis cho LIVE 20/11/2026, bao cao sau 48h — etailrocket; Facebook Your Algorithm 13/10/2026, Meta giai thich 10/11/2026 — honestfred). SEO V2 (title suffix + link boxes). Total 777 articles (node) / 776 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-dong-tien-2026-11-25 adds 4 Dong tien articles (25/11/2026, Wednesday): 1 seasonal keyword #3 VONG 2 'von nhap hang Tet' (deep, goc MOI so voi vong 1 15/11 '5 muc von': von nhap THEO NGANH HANG thoi trang nu nam — chia von theo ty le doanh so that (Metric Q3/2026 nu 17.465,1 ty +47,9%; Kalodata 09-15/11/2026 nu 102,29 trieu USD +29,45%, nam 37,05 trieu USD +46,28%; Grand View 2026 nu ~1,1 nghin ty USD, nam 681,1 ty USD) + 3 tang von minh hoa + gia hoa von theo phi san; han dang ky chien dich TikTok Shop 12.12 la HOM NAY 25/11/2026) + 1 theme tuan Thu Tu 25/11 'thi truong thoi trang nu nam' (phi san + hoa hong mau live an bao nhieu tren 1 don thoi trang — TikTok Shop 10%/don, Shopee 6% + 3.000d/don, affiliate 5-20%; gia hoa von ao 150k von/300k ban la 187.500d) + 2 news 25/11 (vang the gioi roi 79,1 USD -2,17% ve 3.555,1 USD nhung SJC DUNG YEN 130-135 trieu, chenh lech noi rong len ~23,7 trieu; Bitcoin thung 60.000 USD lan nua ve 59.892 USD, ETF rut ky luc 4,71 ty USD thang 11). SEO V2 (title suffix + link boxes). Total 702 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-cong-nghe-2026-11-25 adds 4 Cong nghe articles (25/11/2026, Wednesday): 1 seasonal keyword #7/10 VONG 2 'quang cao TikTok Shop 12.12' (GOC MOI so voi vong 1 13/11: het hom nay 25/11 con lam duoc gi — Product vs LIVE GMV Max, Product ROI, tang ngan sach 30-50%, GMV Max trong Open Collaboration 22/11/2026; z.media 10/2026 + small-patterns 11/2026 + kolvant 22/11 + emarspro) + 1 theme tuan thoi trang nu nam 'AI thu do ao' (Google Try on 18 nuoc 02/11/2026, chua co VN; Doppl ngung 30/04/2026; Kalodata 09-15/11/2026 nu 102,29 trieu USD +29,45%, nam 37,05 trieu USD +46,28%) + 2 news (TikTok Shop Seller Assistant tu chay GMV Max — emarspro; TikTok Shop mo cong khieu nai ban quyen IPPC 21/11/2026 + doi tai khoan quang cao chinh — kolvant 22/11/2026). SEO V2 (title suffix + link boxes). Total 707 articles (node) / 706 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
@@ -21674,6 +21675,50 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Quán cafe check-in đẹp Túi Mơ To Đà Lạt là một trong những quán cafe view thung lũng nổi tiếng nhất Đà Lạt: nằm trong hẻm 31 Sào Nam, cách chợ Đà Lạt khoảng 6–8 km, quán có vườn cúc họa mi trắng, căn nhà kính kiểu nhà lồ"
+  },
+  {
+   "title": "Thu hồi vốn xả kho cuối năm: 4 tuần sau Black Friday",
+   "cat": "Dòng tiền",
+   "source": "Reuters / Adobe (số liệu Adobe, ngày 28/11/2026)",
+   "date": "2026-11-29",
+   "url": "https://www.lapost.com/content/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
+   "page": "bai-viet/thu-hoi-von-xa-kho-cuoi-nam-4-tuan-sau-black-friday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thu-hoi-von-xa-kho-cuoi-nam-4-tuan-sau-black-friday.jpg",
+   "pinned": false,
+   "takeaway": "Black Friday Mỹ chốt 13,1 tỷ USD online ngày 27/11/2026 (+11,1%). Lịch xả kho 4 tuần 29/11–27/12/2026: giảm 30% vẫn lãi 12.000đ/đơn với món vốn 100.000đ, giảm 40% là lỗ — xả hàng tồn trên 60 ngày, giữ giá hàng Tết."
+  },
+  {
+   "title": "Mỹ phẩm Hàn Quốc: APR mua Dr. Melaxin 390 tỷ won",
+   "cat": "Dòng tiền",
+   "source": "Business of Fashion (hồ sơ APR, ngày 28/11/2026)",
+   "date": "2026-11-29",
+   "url": "https://www.businessoffashion.com/news/beauty/apr-corp-acquires-dr-melaxin/",
+   "page": "bai-viet/my-pham-han-quoc-apr-mua-dr-melaxin-390-ty-won.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/my-pham-han-quoc-apr-mua-dr-melaxin-390-ty-won.jpg",
+   "pinned": false,
+   "takeaway": "APR mua Dr. Melaxin giá 390 tỷ won: hãng bán chạy thứ hai TikTok Shop Mỹ giờ chung nhà với medicube — bài học cho shop Việt: sản phẩm có kênh creator là tài sản mua bán được."
+  },
+  {
+   "title": "Mỹ phẩm TikTok Shop Black Friday: serum bán 71.141 chai",
+   "cat": "Dòng tiền",
+   "source": "Deviantly (dữ liệu tới 28/11/2026)",
+   "date": "2026-11-29",
+   "url": "https://deviantly.ai/trending/products/beauty",
+   "page": "bai-viet/my-pham-tiktok-shop-black-friday-serum-ban-71141-chai.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/my-pham-tiktok-shop-black-friday-serum-ban-71141-chai.jpg",
+   "pinned": false,
+   "takeaway": "Serum medicube bán 71.141 chai trên TikTok Shop Mỹ trong 7 ngày tới 28/11/2026; top 20 mỹ phẩm bán 659.220 đơn. 80,1% doanh số mỹ phẩm qua affiliate — shop nhỏ thắng bằng creator, không phải bằng giảm giá."
+  },
+  {
+   "title": "Giá vàng hồi 3.653 USD: tuần tăng đầu tiên sau 3 tuần",
+   "cat": "Dòng tiền",
+   "source": "Reuters qua Kitco (ngày 27/11/2026)",
+   "date": "2026-11-29",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-11-27/gold-pares-gains-fed-hike-risks-linger-eyes-first-weekly-rise-three",
+   "page": "bai-viet/gia-vang-hoi-3653-usd-tuan-tang-dau-tien-sau-3-tuan.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/gia-vang-hoi-3653-usd-tuan-tang-dau-tien-sau-3-tuan.jpg",
+   "pinned": false,
+   "takeaway": "Giá vàng chốt tuần 27/11/2026 ở 3.653 USD, tăng 3,25% trong tuần — tuần tăng đầu tiên sau 3 tuần, sau đáy 3.426,35 USD ngày 25/11/2026. Fed họp 08–09/12/2026, 96% đặt cược tăng 25 điểm; SJC sáng 28/11/2026 ở 131–136 triệu đồng/lượng."
   }
 ],
  "lots": [
