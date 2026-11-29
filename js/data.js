@@ -86,6 +86,7 @@
    articles-viec-lam-2026-11-25 adds 4 Viec Lam articles (25/11/2026, Wednesday): 1 seasonal keyword #2 ROUND 2 'viec lam livestream Tet' (NEW angle, job-seeker side: TODAY 25/11 is the last day to register for the TikTok Shop 12.12 campaign per z.media Mega Sales calendar Oct 2026; pay table from live data.js: 60 shops hourly wage, 4 night-shift shops; 246 models / 313 shops) + 1 theme Wed 'tuyen mau live ban thoi trang nu nam' (Kalodata US 09-15/11/2026: womenswear $102.29M +29.45%, menswear $37.05M +46.28%; TokConnect top LIVE womenswear sessions to 21/11/2026; 64 fashion shops / 96 fashion models) + 1 news 'luong host livestream Trung Quoc thang 11/2026' (Jooble/HiredChina/eChinacities listings Nov 2026: Douyin co-host 15,000-22,000 NDT/month; Yantai TikTok host 100-200 NDT/hour; Shenzhen anchor 10,000-15,000 NDT/month posted 24/11/2026) + 1 news 'mau live Mexico ban 1 trieu peso 1 phien 10 gio' (Monserrat Meraz, Merca2.0 03/11/2026 via Grou 09/11/2026: ~MXN 1,000,000, 4,100+ units, 187,000 concurrent viewers). NO keyword article: cluster A EXHAUSTED (STT 23 Shopee was last, 24/11); KW-101-140 gated by Recovery V1 section 3. NO profile-stats article (owner order 24/11). SEO V2. Total 694 pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-viec-lam-2026-11-26 adds 4 Viec Lam articles (26/11/2026, Thursday): 1 seasonal keyword #3 ROUND 2 'luong mau livestream Tet' (NEW angle vs round 1 15/11: pay BY SHIFT/STAGE — BF 27/11 tomorrow, 12.12 in 16 days, campaign registration CLOSED 25/11; night shift 230k/h sh-92, DU DU VN 300-500k/h; 5 new shops sh-316..320; US benchmark Squishable $22-32/h 07/10/2026) + 1 theme Thu 'tuyen mau live ban thuc pham chuc nang' (FastMoss Health +29.0% Oct->Nov 2025, Toplux Magnesium 145,401 units Nov 2025; VN functional food USD 5.60B 2026 per The Report Cubes; 11 TPCN shops + 8 models incl. NEW sh-318 Healthy Care VN 19/11; Decree 46/2026 ad approval from 16/04/2026) + 1 news 'affiliate Black Friday 27/11' (ugc.live 13/11/2026: double commission 27/11 + 30/11, 10% -> 20%; commission math on $40 product; FastMoss lifts; eports.global eligibility) + 1 news 'tuyen mau livestream Lao Cai' (3 shops / 3 models, 2 NEW shops sh-319..320 this morning; pay 10-20 trieu/month; Coc Leu border trade; source = site danh-sach-shop). NO keyword article: cluster A EXHAUSTED; KW-101-140 gated by Recovery V1 section 3. NO profile-stats article (owner order 24/11). NO Zalo rotation (26/11 topic #4 belongs to Phan tich). SEO V2. Total 764 pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-viec-lam-2026-11-28 adds 4 Viec Lam articles (28/11/2026, Saturday): 1 seasonal keyword #5 ROUND 2 'viec lam thoi vu Tet livestream' (NEW angle vs round 1 18/11 'luong 8-15 trieu/thang + hoa hong, overview' and vs A1 27/11 #4 'dot tuyen cuoi truoc 12.12': CUA VAO NGHE CHO NGUOI MOI — 5 NEW shops sh-331..335 dated 27/11/2026, OMNIX hires 10 with NO experience 10-15M, evening shifts FROM HOME sh-331 total up to 20-40M, 4-hour shifts Vulcano hires 10; BF DONE 27/11, Cyber Monday 30/11, 12.12 in 14 days) + 1 theme Sat 'tuyen mau live ban thoi trang van phong nam, nu' (Mordor workwear $276.95B 2026 -> $344.71B 2031, CAGR 4.47%; men 60.31% 2025, women fastest CAGR 5.76%; sh-08 Hang cong so 150-170k/h, sh-48 so mi nam 50k/h + 3%, sh-335 Vulcano hires 10) + 1 news 'host live My tra toi 100 USD/gio, lam tu xa' (Backstage Turtles $100/h remote, published 23/11/2026; Kariisma $70/h, 16/11/2026; SWT $19-30+/h, recruitment began 23/11/2026; Handshake $25/h no experience, apply by 03/12/2026) + 1 news 'Mars, LEGO, Adidas tuyen van hanh livestream Douyin' (Built In Mars 24/11/2026, LEGO 16/11/2026, BoF Adidas 13/11/2026, GoSpooky 12/11/2026 — hiring ops people, not hosts, before 12.12). NO keyword article from bo 100: cluster A EXHAUSTED; KW-101-140 gated by Recovery V1 section 3. NO profile-stats article (owner order 24/11). NO Zalo rotation (28/11 topic #1 belongs to Livestream). SEO V2. Total 849 pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
+   articles-viec-lam-2026-11-29 adds 4 Viec Lam articles (29/11/2026, Sunday): 1 seasonal keyword #6 ROUND 2 'tuyen idol live Tet' (NEW angle) + 1 theme Sun 'tuyen mau live ban my pham' (my pham week) + 2 news. SEO V2. Total 900 pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-cong-nghe-2026-11-27 adds 4 Cong nghe articles (27/11/2026, Friday) — live via bu-KPI deploy ff43a30c 28/11 06:43 +07 (HTML + data.js OK; sitemap URLs bi loi .html.html, da sua trong goi nay: 40 URL ve .html dung). 1 seasonal keyword #9/10 VONG 2 'chatbot cham soc khach Tet' + 1 seasonal keyword #7/10 VONG 2 'quang cao TikTok Shop 12.12' + 2 news (quang cao Facebook 12.12; video commerce Viet Nam). SEO V2 19/19. Total 858 articles (node) / 857 bai-viet pages (grep) luc ghi log.
    articles-cong-nghe-2026-11-28 adds 4 Cong nghe articles (28/11/2026, Saturday): 1 seasonal keyword #10/10 VONG 2 'xac thuc VNeID ban hang online' (GOC MOI so voi vong 1 18/11: 3 MOC THOI HAN — ND 320/2026 han 31/12/2026, ND 248/2026 san phai xac thuc tu 01/01/2027, Luat Dinh danh thong qua 20/11/2026 hieu luc 01/07/2027; han noi bo 21/12/2026; doanhnhanplus 24/11/2026 + noahwiseinsight 26/11/2026) + 1 theme Sat 'AI thu do ao thoi trang cong so' (Daydream Agent 17/11/2026: 1 anh thu ca tu do, 10.000+ thuong hieu, 2 trieu nguoi dung tu 6/2025) + 2 news ('AI mua ho Black Friday': don AI dat tang 109 lan, 230 USD/don, Muse 52% — Forter live 27/11/2026; 'TikTok Shop Black Friday 550 trieu USD/tuan': beauty 172,8 trieu USD, affiliate 80,1% — TokConnect 27/11/2026; Shopee 12.12 mo ban 25-26/11/2026). SEO V2 (title suffix + link boxes). Total 866 articles (node) / 865 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-dong-tien-2026-11-26 adds 4 Dong tien articles (26/11/2026, Thursday): 1 seasonal keyword #4 VONG 2 'doanh thu Double 12' (deep, goc MOI so voi vong 1 16/11 'don song sale cuoi nam': ngay ban chay nhat KHONG phai 12.12 ma la 13/12 — D+1 GMV gap 1,67 lan ngay thuong (Ecomobi/Kalodata, 07/11/2026); thang 11-12/2025 40,86 nghin ty = 23,2% ca nam; AOV ngay sale +21-31% nhung so don chung; 12/12 la Ngay TMDT quoc gia (Nghi dinh 248, 30/06/2026); bang tinh lai lo theo phi san VN — giam 20% la lo 21.000d/don) + 2 theme tuan Thu Nam 26/11 'thi truong thuc pham chuc nang' (A2: ban TPCN lai bao nhieu 1 don — lo collagen 300k con lai 42k (14%), giam 30% lo 7,5k/don; phi san 14% + 6% + 3.000d; NĐ 46/2026 hieu luc 16/04/2026; A3: thuc pham bo sung ban chay nhat TikTok Shop My — 784 trieu USD, 52 tuan toi 02/2026, NielsenIQ 23/06/2026; Toplux Magnesium 14,23 trieu USD quy 2/2026) + 1 news 26/11 (gia vang SJC mat moc 135 trieu, ve 129,1-134,1 trieu, giam 900.000d; the gioi 3.588 USD, chenh ~21,44 trieu). SEO V2 (title suffix + link boxes). Total 784 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
@@ -21155,6 +21156,50 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Thị trường mỹ phẩm 2026 (29/11/2026): toàn cầu 636,2 tỷ USD, dự báo 852 tỷ USD năm 2032 (Mordor 19/11/2026); online 110,41 tỷ USD năm 2026, dự báo 162,9 tỷ USD năm 2031, tăng 8,09%/năm; chăm sóc cá nhân chiếm 88,37%, trang điểm tăng nhanh nhất 5,72%/năm; Grand View Research đối chiếu 580 tỷ USD năm 2026."
+  },
+  {
+   "title": "Tuyển idol live Tết: đợt 2 sắp đóng, idol làm gì",
+   "cat": "Việc Làm",
+   "source": "vieclamlivestream.online",
+   "date": "2026-11-29",
+   "url": "https://vieclamlivestream.online/danh-sach-shop.html",
+   "page": "bai-viet/tuyen-idol-live-tet-dot-2-sap-dong.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tuyen-idol-live-tet-dot-2-sap-dong.jpg",
+   "pinned": false,
+   "takeaway": "Đợt 2 tuyển idol live Tết sắp đóng sau Cyber Monday 30/11/2026; idol lỡ đợt 2 vẫn còn ca co-host, xả kho và ca xuyên Tết 04–10/02/2027."
+  },
+  {
+   "title": "Tuyển mẫu live bán mỹ phẩm: lương, kỹ năng, shop tuyển",
+   "cat": "Việc Làm",
+   "source": "TokConnect",
+   "date": "2026-11-29",
+   "url": "https://tokconnect.com/trends/tiktok-shop/black-friday-2026/",
+   "page": "bai-viet/tuyen-mau-live-ban-my-pham-luong-ky-nang-shop-tuyen.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tuyen-mau-live-ban-my-pham-luong-ky-nang-shop-tuyen.jpg",
+   "pinned": false,
+   "takeaway": "Mỹ phẩm dẫn đầu TikTok Shop Mỹ tuần 19–25/11/2026 với 172,8 triệu USD; 4 shop mỹ phẩm trên sàn đang tuyển mẫu live, lương 50.000 đồng/giờ tới 7–10 triệu đồng/tháng."
+  },
+  {
+   "title": "Host live Mỹ tuyển 30–40 USD/giờ, làm từ xa",
+   "cat": "Việc Làm",
+   "source": "Workable",
+   "date": "2026-11-29",
+   "url": "https://apply.workable.com/geekygreens/j/A4AEAB421D/?cid=709533867",
+   "page": "bai-viet/host-live-my-tuyen-30-40-usd-gio-lam-tu-xa.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/host-live-my-tuyen-30-40-usd-gio-lam-tu-xa.jpg",
+   "pinned": false,
+   "takeaway": "Host live TikTok Shop tại Mỹ đang được tuyển 30–40 USD/giờ kèm thưởng và bảo hiểm; mẫu Việt có thể nộp từ xa nếu đủ tiếng Anh và thiết bị."
+  },
+  {
+   "title": "Tuyển host Douyin: 17–40 triệu/tháng, làm 3 giờ/ngày",
+   "cat": "Việc Làm",
+   "source": "Threads",
+   "date": "2026-11-29",
+   "url": "https://www.threads.com/@xun_hoang/post/DgR7I6omMyU",
+   "page": "bai-viet/tuyen-host-douyin-17-40-trieu-thang-lam-3-gio-ngay.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tuyen-host-douyin-17-40-trieu-thang-lam-3-gio-ngay.jpg",
+   "pinned": false,
+   "takeaway": "Tin tuyển host Douyin đăng ngày 28/11/2026 trả 17–40 triệu đồng/tháng, làm 3 giờ/ngày, 23 ngày/tháng; biết tiếng Trung là lợi thế, không bắt buộc."
   }
 ],
  "lots": [
