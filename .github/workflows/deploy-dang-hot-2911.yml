@@ -21,8 +21,8 @@ jobs:
         run: |
           echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
           echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
-          test "$(grep -c '"page": "bai-viet/' js/data.js)"   = "912" || (echo "BASE DOI: data.js khong con 912 bai-viet page - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
-          test "$(grep -c '<loc>' sitemap.xml)"   = "937" || (echo "BASE DOI: sitemap khong con 937 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)"   = "924" || (echo "BASE DOI: data.js khong con 924 bai-viet page - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)"   = "949" || (echo "BASE DOI: sitemap khong con 949 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
       - name: Unzip dang-hot-2911 package
         run: |
           unzip -o mclivestream-dang-hot-2911-deploy.zip
@@ -41,8 +41,8 @@ jobs:
           grep -qF "TikTok Shop Cyber Monday 2026 đang là đợt live bán hàng lớn nhất trong năm của sàn" bai-viet/tiktok-shop-cyber-monday-2026-live-tang-gap-doi-shop-viet-lam-gi.html || (echo "LEAD SAI bai tiktok-shop-cyber-monday"; exit 1)
           echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
           echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
-          test "$(grep -c '<loc>' sitemap.xml)"  = "941" || (echo "SAI TONG sitemap, phai 941"; exit 1)
-          test "$(grep -c '"page": "bai-viet/' js/data.js)"  = "916" || (echo "SAI TONG data.js, phai 916 bai-viet page"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)"  = "953" || (echo "SAI TONG sitemap, phai 953"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)"  = "928" || (echo "SAI TONG data.js, phai 928 bai-viet page"; exit 1)
           node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
       - name: Commit deployed files
         run: |
