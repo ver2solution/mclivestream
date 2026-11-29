@@ -21757,7 +21757,18 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "TikTok Shop Cyber Monday: live tại Mỹ tăng gấp đôi nửa đầu 2026; cuối tuần BFCM 2025 vượt 500 triệu USD, người bán có live tăng 84%, hơn 760.000 phiên live; Brand Palooza giảm tới 55%; chiến dịch tới 30/11/2026."
-  }
+  },
+  {
+   "title": "481.600 tỷ đồng mỹ phẩm trong 36 ngày Double 11 2026",
+   "cat": "Xu hướng",
+   "source": "DFC Studio — Double 11 2026 Results (số liệu Syntun)",
+   "date": "2026-11-29",
+   "url": "https://www.dfc-studio.com/blog/double-11-2026-results/",
+   "page": "bai-viet/thi-truong-my-pham-2026-481600-ty-dong-double-11-livestream.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thi-truong-my-pham-2026-481600-ty-dong-double-11-livestream.jpg",
+   "pinned": false,
+   "takeaway": "Thị trường mỹ phẩm 2026: 481.600 tỷ đồng mỹ phẩm bán trong 36 ngày Double 11, TikTok Shop Việt Nam gần đuổi kịp Shopee. Toàn cảnh cho shop livestream nữ 18–35."
+  },
 ],
  "lots": [
    {
