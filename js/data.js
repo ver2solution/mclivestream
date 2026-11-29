@@ -21200,6 +21200,54 @@ window.V20_DATA = {
    "img": "https://vieclamlivestream.online/images/bai-viet/tuyen-host-douyin-17-40-trieu-thang-lam-3-gio-ngay.jpg",
    "pinned": false,
    "takeaway": "Tin tuyển host Douyin đăng ngày 28/11/2026 trả 17–40 triệu đồng/tháng, làm 3 giờ/ngày, 23 ngày/tháng; biết tiếng Trung là lợi thế, không bắt buộc."
+  },
+  {
+   "title": "Xu hướng mua sắm Tết 2026: 75% mua online",
+   "cat": "Thị trường",
+   "source": "NielsenIQ",
+   "date": "2026-11-29",
+   "url": "https://nielseniq.com/global/en/insights/report/2026/vietnam-tet-holiday-2027-the-hidden-shift-behind-vietnams-biggest-selling-season/",
+   "page": "bai-viet/xu-huong-mua-sam-tet-2026-75-phan-tram-mua-online.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/xu-huong-mua-sam-tet-2026-75-phan-tram-mua-online.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Xu hướng mua sắm Tết 2026: 75% người thành thị mua Tết qua thương mại điện tử và 94% tìm thông tin Tết qua online (NielsenIQ, 17/11/2026); 64% không cắt giảm chi tiêu Tết (Kantar, 26/11/2026); khách mua sớm, mua 1 món tốt và so giá kỹ — 89,5% so giá trước khi mua (Vietnam Report, 28/11/2026)."
+  },
+  {
+   "title": "Thị trường mỹ phẩm Việt Nam 2026: 1,9 tỷ USD",
+   "cat": "Thị trường",
+   "source": "Credence Research",
+   "date": "2026-11-29",
+   "url": "https://www.credenceresearch.com/report/vietnam-cosmetics-market",
+   "page": "bai-viet/thi-truong-my-pham-viet-nam-2026-19-ty-usd.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thi-truong-my-pham-viet-nam-2026-19-ty-usd.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thị trường mỹ phẩm Việt Nam 2026 đạt 1,9 tỷ USD, tăng từ 1,79 tỷ USD năm 2025 (Credence Research); chăm sóc da chiếm 46%, miền Bắc dẫn đầu 38%, miền Trung tăng nhanh nhất 5,7%/năm; bán mỹ phẩm online tăng gần 30% năm 2025; Luật Thương mại điện tử có hiệu lực từ 01/07/2026 yêu cầu xác minh người bán livestream."
+  },
+  {
+   "title": "Mỹ phẩm Black Friday 2026: Ulta giảm 50%, Sephora 30%",
+   "cat": "Thị trường",
+   "source": "icangwp",
+   "date": "2026-11-29",
+   "url": "https://icangwp.com/2026/11/07/black-friday-beauty-deals-2026/",
+   "page": "bai-viet/my-pham-black-friday-2026-ulta-giam-50-sephora-30.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/my-pham-black-friday-2026-ulta-giam-50-sephora-30.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mỹ phẩm Black Friday 2026: Ulta giảm tới 50% với hơn 190 quà tặng kèm (icangwp, 28/11/2026); Sephora giảm 30% một nhóm thương hiệu mỗi ngày tới 30/11/2026; Cyber Monday Ulta chạy online từ 29/11/2026; khách Mỹ mua đồ thiết yếu tăng vọt — vệ sinh cá nhân tăng 306% so với trung bình tháng 10/2026 (Adobe, 28/11/2026)."
+  },
+  {
+   "title": "Thị trường mỹ phẩm toàn cầu 2026: 590 tỷ USD",
+   "cat": "Thị trường",
+   "source": "McKinsey",
+   "date": "2026-11-29",
+   "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/state-of-beauty",
+   "page": "bai-viet/thi-truong-my-pham-toan-cau-2026-590-ty-usd.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thi-truong-my-pham-toan-cau-2026-590-ty-usd.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thị trường mỹ phẩm toàn cầu 2026 tăng khoảng 5% mỗi năm, đạt 590 tỷ USD vào 2030 (McKinsey, State of Beauty 2026); thương mại điện tử chiếm 28% doanh số; doanh số mỹ phẩm trên TikTok trên đà đạt 4 tỷ USD năm 2026; chăm sóc da lớn nhất khoảng 235 tỷ USD; chỉ 7 thương hiệu thành lập 20 năm qua vượt 1 tỷ USD doanh số (McKinsey, 08/10/2026)."
   }
 ],
  "lots": [
