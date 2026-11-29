@@ -34673,7 +34673,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-quan-cafe-tai-phuong-phuoc-long-tp-thu-duc-256.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "TP. Hồ Chí Minh",
-     "img": ""
+     "img": "images/kiot/kiot-391.jpg"
    },
    {
      "id": "kiot-392",
@@ -34690,7 +34690,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-quan-cafe-mat-tien-duong-tai-phuong-binh-trung-thu-duc-265.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "TP. Hồ Chí Minh",
-     "img": ""
+     "img": "images/kiot/kiot-392.jpg"
    },
    {
      "id": "kiot-393",
@@ -34707,7 +34707,58 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-quan-cafe-ket-hop-tram-sac-24h-tai-phuong-binh-hung-hoa-257.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "TP. Hồ Chí Minh",
-     "img": ""
+     "img": "images/kiot/kiot-393.jpg"
+   },
+   {
+     "id": "kiot-394",
+     "group": 1,
+     "title": "Sang nhượng quán Hát cho nhau nghe Duy Cường, TP. Buôn Ma Thuột",
+     "price": "140 triệu",
+     "priceNum": 140000000,
+     "qty": null,
+     "cat": "toan-bo-cua-hang",
+     "meta": "Đắk Lắk · Cần sang nhượng lại quán Hát cho nhau nghe Duy Cường tại địa chỉ số 70 Nguyễn Tri Phương, phường Buôn Ma Thuột, TP. Buôn Ma…",
+     "date": "27/11/2026",
+     "dateLabel": "Ngày đăng",
+     "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+     "url": "https://sangnhuong.top/tin/sang-nhuong-quan-hat-cho-nhau-nghe-duy-cuong-tp-buon-ma-thuot-893.html",
+     "linkText": "Xem bài đăng gốc →",
+     "prov": "Đắk Lắk",
+     "img": "images/kiot/kiot-394.jpg"
+   },
+   {
+     "id": "kiot-395",
+     "group": 1,
+     "title": "Sang nhượng Spa đường Võ Thị Sáu, Phường Trấn Biên, Biên Hòa",
+     "price": "100 triệu",
+     "priceNum": 100000000,
+     "qty": null,
+     "cat": "toan-bo-cua-hang",
+     "meta": "Đồng Nai · Cần sang nhượng gấp cơ sở Spa tại đường Võ Thị Sáu, Phường Trấn Biên, TP. Biên Hòa. Cơ sở đang hoạt động ổn định, vào là kinh… · thuê 15 triệu/tháng",
+     "date": "27/11/2026",
+     "dateLabel": "Ngày đăng",
+     "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+     "url": "https://sangnhuong.top/tin/sang-nhuong-spa-duong-vo-thi-sau-phuong-tran-bien-bien-hoa-884.html",
+     "linkText": "Xem bài đăng gốc →",
+     "prov": "Đồng Nai",
+     "img": "images/kiot/kiot-395.jpg"
+   },
+   {
+     "id": "kiot-396",
+     "group": 1,
+     "title": "Sang nhượng quán cafe view hồ Trúc Bạch, Tây Hồ - 45m2",
+     "price": "250 triệu",
+     "priceNum": 250000000,
+     "qty": null,
+     "cat": "toan-bo-cua-hang",
+     "meta": "Hà Nội · Cần sang nhượng gấp quán cafe tại vị trí đắc địa mặt hồ Trúc Bạch, Tây Hồ. Quán có không gian thoáng đãng, view hồ cực chill, khu… · Diện tích 45 m², mặt tiền 6,5 m · thuê 18 triệu/tháng",
+     "date": "27/11/2026",
+     "dateLabel": "Ngày đăng",
+     "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+     "url": "https://sangnhuong.top/tin/sang-nhuong-quan-cafe-view-ho-truc-bach-tay-ho-45m2-894.html",
+     "linkText": "Xem bài đăng gốc →",
+     "prov": "Hà Nội",
+     "img": "images/kiot/kiot-396.jpg"
    }
  ],
  "factories": [
