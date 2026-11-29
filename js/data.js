@@ -21060,6 +21060,54 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Đồ công sở toàn cầu 2026 đạt 7,2 triệu tỷ đồng/năm, nữ chiếm 5,46 triệu tỷ. Livestream đang chia lại miếng bánh — xem ngay 7 việc shop Việt cần làm trước 12.12."
   },
+  {
+   "title": "Mẹo livestream chốt đơn Tết: xử lý từ chối trong 30 giây",
+   "cat": "Livestream",
+   "source": "TokConnect",
+   "date": "2026-11-29",
+   "url": "https://tokconnect.com/trends/tiktok-shop/top-live/",
+   "page": "bai-viet/meo-livestream-chot-don-tet-xu-ly-tu-choi-30-giay.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/meo-livestream-chot-don-tet-xu-ly-tu-choi-30-giay.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mẹo livestream chốt đơn Tết: xử lý 5 câu từ chối trong 30 giây — đắt quá (tách giá theo lần dùng), để suy nghĩ (deal khung giờ), sợ lừa (minh chứng thật), chờ lương (đặt cọc giữ deal), shop khác rẻ hơn (so tổng chi phí); Mikayla chốt 472.000 USD trong 3 giờ, 157.300 USD mỗi giờ (TokConnect 27/11/2026)."
+  },
+  {
+   "title": "Livestream bán mỹ phẩm: 472.000 USD trong 3 giờ",
+   "cat": "Livestream",
+   "source": "TokConnect",
+   "date": "2026-11-29",
+   "url": "https://tokconnect.com/trends/tiktok-shop/black-friday-2026/",
+   "page": "bai-viet/livestream-ban-my-pham-472000-usd-3-gio.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/livestream-ban-my-pham-472000-usd-3-gio.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Livestream bán mỹ phẩm: Mikayla bán 472.000 USD trong 3 giờ ngày 23/11/2026, 8.386 đơn (TokConnect 27/11/2026); làm đẹp là nhóm lớn nhất TikTok Shop Mỹ với 172,8 triệu USD trong 7 ngày tới 25/11/2026, live chiếm 18,1%; medicube đạt 10,95 triệu USD doanh thu live trong 30 ngày."
+  },
+  {
+   "title": "Black Friday chốt sổ 13,1 tỷ USD: 3 bài học cho shop Việt",
+   "cat": "Livestream",
+   "source": "Reuters",
+   "date": "2026-11-29",
+   "url": "https://www.channelnewsasia.com/business/us-black-friday-online-sales-cross-13-billion-adobe-says-6588836",
+   "page": "bai-viet/black-friday-chot-so-131-ty-usd-3-bai-hoc-shop-viet.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/black-friday-chot-so-131-ty-usd-3-bai-hoc-shop-viet.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Black Friday chốt sổ 13,1 tỷ USD online tại Mỹ ngày 27/11/2026, tăng 11,1%, vượt dự báo 12,9 tỷ USD (Adobe qua Reuters 28/11/2026); Thanksgiving 7,1 tỷ USD (+10,4%); 5 ngày 47,5 tỷ USD (+7,4%); Cyber Monday 30/11 dự báo 15,1 tỷ USD (+6,2%), mua trước trả sau 1,09 tỷ USD."
+  },
+  {
+   "title": "Double 12 Taobao mở bán 20h 6/12, AI mua sắm vào cuộc",
+   "cat": "Livestream",
+   "source": "Ebrun",
+   "date": "2026-11-29",
+   "url": "https://english.ebrun.com/20261125/722997.shtml",
+   "page": "bai-viet/double-12-taobao-mo-ban-20h-6-12-ai-mua-sam.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/double-12-taobao-mo-ban-20h-6-12-ai-mua-sam.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Double 12 Taobao mở bán 20h ngày 6/12/2026, đăng ký tới 19h59 ngày 6/12/2026, kéo dài tới 23h59 ngày 25/12/2026 (Ebrun 25/11/2026); Doubao thử mua sắm AI dùng hệ thống Douyin; Pinduoduo quý 3/2026 doanh thu 108,341 tỷ NDT, tăng 0,1%."
+  },
 ],
  "lots": [
    {
