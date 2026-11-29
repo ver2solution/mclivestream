@@ -21615,6 +21615,66 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Cơm nắm konnyaku 7-Eleven Nhật Bản: Tentaremabushi 160 yên bán từ 17/11/2026, một phần hạt cơm làm từ bột khoai konjac — 8,3g chất béo, ghi rõ trên bao bì (SoraNews24, 28/11/2026)."
   },
+  {
+   "title": "Tặng quà Tết cho nhân viên shop: 3 món được giữ lại",
+   "cat": "Đời Sống",
+   "source": "Custom Ink & Zety",
+   "date": "2026-11-29",
+   "url": "https://www.customink.com/blog/holiday-gifts-for-employees-survey/",
+   "page": "bai-viet/tang-qua-tet-cho-nhan-vien-shop-3-mon-duoc-giu-lai.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tang-qua-tet-cho-nhan-vien-shop-3-mon-duoc-giu-lai.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Tặng quà Tết cho nhân viên shop là việc shop nào cũng làm, nhưng khảo sát 2026 Holiday Gift Survey của Custom Ink, công bố tháng 11/2026 với 1.011 người được hỏi, cho thấy chỉ 40% số quà nhân viên nhận được vẫn còn được "
+  },
+  {
+   "title": "Nợ mua sắm lễ 2026: 38% chưa trả xong quà năm ngoái",
+   "cat": "Đời Sống",
+   "source": "The College Investor",
+   "date": "2026-11-29",
+   "url": "https://thecollegeinvestor.com/91817/holiday-debt-survey-2026/",
+   "page": "bai-viet/no-mua-sam-le-2026-38-phan-tram-chua-tra-xong-qua-nam-ngoai.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/no-mua-sam-le-2026-38-phan-tram-chua-tra-xong-qua-nam-ngoai.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Nợ mua sắm lễ 2026 đang chồng lên nợ của mùa lễ năm ngoái: 38% người Mỹ vẫn chưa trả xong món đồ họ mua dịp lễ năm trước, theo khảo sát Holiday Debt Survey 2026 của The College Investor với 600 người trưởng thành, thực h"
+  },
+  {
+   "title": "Bay Giáng sinh 2026: về ngày 2/1 rẻ hơn 45%",
+   "cat": "Đời Sống",
+   "source": "KAYAK & Google Flights",
+   "date": "2026-11-29",
+   "url": "https://lite.dailyadvent.com/detail/273ee302261030en_in?uid=f4cf24beecf1f729343e6d30f8877803&country=in&language=en&category=main&page=5",
+   "page": "bai-viet/bay-giang-sinh-2026-ve-ngay-2-1-re-hon-45-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/bay-giang-sinh-2026-ve-ngay-2-1-re-hon-45-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Bay Giáng sinh 2026 có một quy tắc vàng mà nhiều người bỏ qua: ngày về quyết định giá vé nhiều hơn ngày đi."
+  },
+  {
+   "title": "Du lịch một mình 2027: người Mỹ đi solo tăng mạnh",
+   "cat": "Đời Sống",
+   "source": "SiteMinder & Hostelworld",
+   "date": "2026-11-29",
+   "url": "https://www.marketscale.com/industries/hospitality/us-solo-travel-plans-jump-to-236-in-siteminders-2027-guest-survey",
+   "page": "bai-viet/du-lich-mot-minh-2027-nguoi-my-di-solo-tang-manh.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/du-lich-mot-minh-2027-nguoi-my-di-solo-tang-manh.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Du lịch một mình 2027 đang tăng nhanh hơn mọi dự báo: 23,6% du khách Mỹ dự định đi chuyến tới một mình, tăng mạnh từ 14,4% năm ngoái, theo báo cáo Changing Traveller Report 2027 của SiteMinder với 12.029 du khách ở 14 th"
+  },
+  {
+   "title": "Quán cafe check-in đẹp Túi Mơ To Đà Lạt",
+   "cat": "Đời Sống",
+   "source": "Travel.com.vn",
+   "date": "2026-11-29",
+   "url": "https://travel.com.vn/en/tin-tuc-du-lich/tiem-ca-phe-tui-mo-v18538.aspx",
+   "page": "bai-viet/quan-cafe-check-in-dep-tui-mo-to-da-lat.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/quan-cafe-check-in-dep-tui-mo-to-da-lat.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Quán cafe check-in đẹp Túi Mơ To Đà Lạt là một trong những quán cafe view thung lũng nổi tiếng nhất Đà Lạt: nằm trong hẻm 31 Sào Nam, cách chợ Đà Lạt khoảng 6–8 km, quán có vườn cúc họa mi trắng, căn nhà kính kiểu nhà lồ"
+  }
 ],
  "lots": [
    {
