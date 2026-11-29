@@ -20,7 +20,7 @@ jobs:
           echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
           echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
           if grep -qF 'thu-hoi-von-xa-kho-cuoi-nam-4-tuan-sau-black-friday' js/data.js; then echo "dong-tien-2911 DA DEPLOY ROI - dung"; exit 1; fi
-          test "$(md5sum js/data.js | cut -d' ' -f1)" = "7bf66dcb7c398ce6f2f33f34168dc178" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(md5sum js/data.js | cut -d' ' -f1)" = "709ef97a7379f3af44ee842febbbbfa5" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
           test "$(grep -c '"page": "bai-viet/' js/data.js)" = "908" || (echo "BASE DOI: data.js khong con 908 bai - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
           test "$(grep -c '<loc>' sitemap.xml)" = "933" || (echo "BASE DOI: sitemap khong con 933 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
       - name: Unzip dong-tien-2911 package
