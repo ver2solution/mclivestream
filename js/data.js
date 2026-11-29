@@ -89,6 +89,7 @@
    articles-viec-lam-2026-11-29 adds 4 Viec Lam articles (29/11/2026, Sunday): 1 seasonal keyword #6 ROUND 2 'tuyen idol live Tet' (NEW angle) + 1 theme Sun 'tuyen mau live ban my pham' (my pham week) + 2 news. SEO V2. Total 900 pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-cong-nghe-2026-11-27 adds 4 Cong nghe articles (27/11/2026, Friday) — live via bu-KPI deploy ff43a30c 28/11 06:43 +07 (HTML + data.js OK; sitemap URLs bi loi .html.html, da sua trong goi nay: 40 URL ve .html dung). 1 seasonal keyword #9/10 VONG 2 'chatbot cham soc khach Tet' + 1 seasonal keyword #7/10 VONG 2 'quang cao TikTok Shop 12.12' + 2 news (quang cao Facebook 12.12; video commerce Viet Nam). SEO V2 19/19. Total 858 articles (node) / 857 bai-viet pages (grep) luc ghi log.
    articles-cong-nghe-2026-11-28 adds 4 Cong nghe articles (28/11/2026, Saturday): 1 seasonal keyword #10/10 VONG 2 'xac thuc VNeID ban hang online' (GOC MOI so voi vong 1 18/11: 3 MOC THOI HAN — ND 320/2026 han 31/12/2026, ND 248/2026 san phai xac thuc tu 01/01/2027, Luat Dinh danh thong qua 20/11/2026 hieu luc 01/07/2027; han noi bo 21/12/2026; doanhnhanplus 24/11/2026 + noahwiseinsight 26/11/2026) + 1 theme Sat 'AI thu do ao thoi trang cong so' (Daydream Agent 17/11/2026: 1 anh thu ca tu do, 10.000+ thuong hieu, 2 trieu nguoi dung tu 6/2025) + 2 news ('AI mua ho Black Friday': don AI dat tang 109 lan, 230 USD/don, Muse 52% — Forter live 27/11/2026; 'TikTok Shop Black Friday 550 trieu USD/tuan': beauty 172,8 trieu USD, affiliate 80,1% — TokConnect 27/11/2026; Shopee 12.12 mo ban 25-26/11/2026). SEO V2 (title suffix + link boxes). Total 866 articles (node) / 865 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
+   articles-cong-nghe-2026-11-29 adds 4 Cong nghe articles (29/11/2026, Sunday): 1 seasonal keyword #1/10 VONG 3 'AI livestream ban hang Tet' (GOC MOI so voi vong 1 13/11 '100.000 goi AI het trong 30 phut' + vong 2 19/11 'ai chiu trach nhiem': BANG GIA THUE MC AI — mien phi toi 31/12/2026, 499-1.299 NDT/thang, bang 1/10 MC that; 9 trieu gio live 12-30/10/2026; 11st MC AI dan live my pham Missha 02/11/2026; GRA.world) + 3 news ('Shopify chargeback don AI' — changelog 25/11/2026 + PYMNTS 27/11/2026; 'Gemini so gia trong moi app' — Android Authority 25/11/2026; 'Target Cyber Monday' — thong cao 27/11/2026, my pham giam 30%). SEO V2 (title suffix + link boxes). Total 909 articles (node) / 908 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-dong-tien-2026-11-26 adds 4 Dong tien articles (26/11/2026, Thursday): 1 seasonal keyword #4 VONG 2 'doanh thu Double 12' (deep, goc MOI so voi vong 1 16/11 'don song sale cuoi nam': ngay ban chay nhat KHONG phai 12.12 ma la 13/12 — D+1 GMV gap 1,67 lan ngay thuong (Ecomobi/Kalodata, 07/11/2026); thang 11-12/2025 40,86 nghin ty = 23,2% ca nam; AOV ngay sale +21-31% nhung so don chung; 12/12 la Ngay TMDT quoc gia (Nghi dinh 248, 30/06/2026); bang tinh lai lo theo phi san VN — giam 20% la lo 21.000d/don) + 2 theme tuan Thu Nam 26/11 'thi truong thuc pham chuc nang' (A2: ban TPCN lai bao nhieu 1 don — lo collagen 300k con lai 42k (14%), giam 30% lo 7,5k/don; phi san 14% + 6% + 3.000d; NĐ 46/2026 hieu luc 16/04/2026; A3: thuc pham bo sung ban chay nhat TikTok Shop My — 784 trieu USD, 52 tuan toi 02/2026, NielsenIQ 23/06/2026; Toplux Magnesium 14,23 trieu USD quy 2/2026) + 1 news 26/11 (gia vang SJC mat moc 135 trieu, ve 129,1-134,1 trieu, giam 900.000d; the gioi 3.588 USD, chenh ~21,44 trieu). SEO V2 (title suffix + link boxes). Total 784 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-dong-tien-2026-11-28 adds 4 Dong tien articles (28/11/2026, Saturday): 1 seasonal keyword #6 VONG 2 'kiem tien an Tet bang livestream' (deep, goc MOI so voi vong 1 18/11 '5 cach cho mau moi, bang thu nhap, lich 2 thang, von, 3 sai lam, checklist 7 ngay': TINH TIEN THEO PHIEN SAU BLACK FRIDAY — Adobe qua Reuters 27/11/2026: 9,7 ty USD toi 18h30 ET, +12,8%, ca ngay du kien 13-13,4 ty USD; Thanksgiving 7,1 ty USD, +10,4%; 5 ngay 47,5 ty USD, +7,4%; Salesforce My 18,7 ty USD, +4%; 2 dot song con lai: 12.12 (con 14 ngay, dang ky TikTok Shop het 25/11/2026) va Tet 06/02/2027 (con 70 ngay); bang tinh 3 moc GMV phien 50/150/300 trieu dong theo hoa hong 13,02% (MS Growth Lab 10/2026) + luong gio My 25-100 USD/gio; checklist 7 ngay 28/11-05/12/2026) + 2 theme tuan Thu Bay 28/11 'thi truong thoi trang van phong nam nu' (A2: dong phuc — cho thue dong phuc toan cau 18,4 ty USD 2026, Cintas 8,62 ty USD nam tai chinh 2026 (+8,1%), quy 1 nam tai chinh 2027 cho thue 2,29 ty USD (ket thuc 31/08/2026, SEC 10-Q); A3: do cong so secondhand — ThredUp 2026 (GlobalData, 02/04/2026): do cu toan cau 257 ty USD 2025 -> 393 ty USD 2030, CAGR ~9%, My 78,8 ty USD vao 2030; 59% nguoi tieu dung mua do cu nam 2025; tu do van phong 20 trieu ban lai 6-10 trieu) + 1 news 28/11 (mua truoc tra sau Black Friday: Adobe 807 trieu USD ngay 27/11, 1,09 ty USD Cyber Monday, 21,3 ty USD ca mua (+6,6%); the tin dung lai 22,36% (Fed Q3/2026), phi tre Klarna toi 7 USD, Afterpay toi 8 USD; tivi 700 USD tra toi thieu thanh 884,04 USD sau 2 nam 2 thang (Payney)). SEO V2 (title suffix + link boxes). Total 878 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-cong-nghe-2026-11-26 adds 4 Cong nghe articles (26/11/2026, Thursday): 1 seasonal keyword #8/10 VONG 2 'quang cao Shopee Tet' (GOC MOI so voi vong 1 13/11: de cu 12.12 mo 25/11-13/12/2026, toi da 2 diem phat; warm-up Shopee Ads 1-2 tuan; luat giam toi da 50% TT39/2025, 2 cua so toi 100% 01/12/2026-05/01/2027 + 07/01-05/02/2027; live Shopee TP.HCM 12/12 + 15/01/2027, 305 seller; skipjackdigital 12/11/2026 + bigseller 20/11/2026 + ordinex 11/2026) + 1 theme tuan thuc pham chuc nang 'AI tra loi khach' (Fortune Business Insights 11/2026: 437,62 ty USD 2026 -> 983,17 ty USD 2034, CAGR 10,65%; TikTok AI Assistance gop chatbot 11-12/2026; ND 46/2026 duyet quang cao tu 16/04/2026) + 2 news (TikTok Shop AI Diagnosis cho LIVE 20/11/2026, bao cao sau 48h — etailrocket; Facebook Your Algorithm 13/10/2026, Meta giai thich 10/11/2026 — honestfred). SEO V2 (title suffix + link boxes). Total 777 articles (node) / 776 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
@@ -21248,6 +21249,54 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Thị trường mỹ phẩm toàn cầu 2026 tăng khoảng 5% mỗi năm, đạt 590 tỷ USD vào 2030 (McKinsey, State of Beauty 2026); thương mại điện tử chiếm 28% doanh số; doanh số mỹ phẩm trên TikTok trên đà đạt 4 tỷ USD năm 2026; chăm sóc da lớn nhất khoảng 235 tỷ USD; chỉ 7 thương hiệu thành lập 20 năm qua vượt 1 tỷ USD doanh số (McKinsey, 08/10/2026)."
+  },
+  {
+   "title": "AI livestream bán hàng Tết: thuê MC AI tốn bao nhiêu",
+   "cat": "Công nghệ",
+   "source": "gra.world",
+   "date": "2026-11-29",
+   "url": "https://www.gra.world/ai-presenters-now-sell-around-the-clock-on-chinas-biggest-shopping-stages/",
+   "page": "bai-viet/ai-livestream-ban-hang-tet-thue-mc-ai-ton-bao-nhieu.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/ai-livestream-ban-hang-tet-thue-mc-ai-ton-bao-nhieu.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thuê MC AI livestream bán hàng Tết: nền tảng Trung Quốc miễn phí tới 31/12/2026 (trước đó 30.000 NDT/năm), sàn đối thủ 499–1.299 NDT/tháng, rẻ bằng 1/10 MC thật; MC AI live hơn 9 triệu giờ 12–30/10/2026, 100.000+ merchant; mỹ phẩm hợp MC AI nhất; gắn nhãn AI và giữ người trực phòng live."
+  },
+  {
+   "title": "Shopify chargeback đơn AI: bằng chứng mới 25/11",
+   "cat": "Công nghệ",
+   "source": "changelog.shopify.com",
+   "date": "2026-11-29",
+   "url": "https://changelog.shopify.com/posts/get-more-evidence-for-chargebacks-on-agentic-orders",
+   "page": "bai-viet/shopify-chargeback-don-ai-bang-chung-moi-25-11.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/shopify-chargeback-don-ai-bang-chung-moi-25-11.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Shopify chargeback đơn AI: từ 25/11/2026, đơn kháng tự động có bản ghi ủy quyền thanh toán gồm hạn mức khách đặt, phê duyệt lúc checkout và tên trợ lý AI; kèm AI viết đơn kháng mọi lý do, bằng chứng xác minh thanh toán và chọn người nhận thông báo. Đơn AI tăng 112 lần trong Cyber Week, shop bán quốc tế cần bật đủ 4 thay đổi và giữ bằng chứng riêng."
+  },
+  {
+   "title": "Gemini so giá trong mọi app: shop phải làm gì",
+   "cat": "Công nghệ",
+   "source": "mobile.androidauthority.com",
+   "date": "2026-11-29",
+   "url": "https://mobile.androidauthority.com/google-gemini-overlay-shopping-context-suggestions-3739210/",
+   "page": "bai-viet/gemini-so-gia-trong-moi-app-shop-phai-lam-gi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/gemini-so-gia-trong-moi-app-shop-phai-lam-gi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Gemini so giá trong mọi app từ 25/11/2026: mở Gemini trên trang sản phẩm là có 3 gợi ý chọn giúp, so giá và xem bảo hành đổi trả, Gemini chụp màn hình làm ngữ cảnh; giới hạn lớn nhất là chỉ đọc màn hình đang thấy; 61% khách mùa lễ dùng AI; shop phải đưa giá, biến thể và đổi trả lên màn hình đầu listing trước 12.12."
+  },
+  {
+   "title": "Target Cyber Monday: AI tìm quà thay khách",
+   "cat": "Công nghệ",
+   "source": "corporate.target.com",
+   "date": "2026-11-29",
+   "url": "https://corporate.target.com/press/release/2026/11/target-s-cyber-monday-sale-helps-families-save-big-on-thousands-of-must-have-gifts",
+   "page": "bai-viet/target-cyber-monday-ai-tim-qua-thay-khach-30-11.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/target-cyber-monday-ai-tim-qua-thay-khach-30-11.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Target Cyber Monday 30/11/2026: chỉ bán online từ 2 giờ sáng, giảm tới 50% hàng nghìn món, mỹ phẩm giảm 30% với 6 thương hiệu; 3 công cụ AI mới là Ask Target, tìm bằng ảnh và mua qua ChatGPT, Gemini, Copilot; shop nhỏ copy 3 chiêu là chatbot trả lời khách, ảnh rõ cho AI đọc và mô tả viết cho AI chọn."
   }
 ],
  "lots": [
