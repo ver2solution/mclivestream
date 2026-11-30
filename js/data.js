@@ -22099,6 +22099,66 @@ window.V20_DATA = {
    "img": "https://vieclamlivestream.online/images/bai-viet/bitcoin-lay-lai-60000-usd-etf-rut-ky-luc-578-ty-usd.jpg",
    "pinned": false,
    "takeaway": "Bitcoin lấy lại 60.000 USD ngày 30/11/2026 sau 8 tuần giảm, nhưng ETF rút kỷ lục 5,78 tỷ USD tháng 11/2026 và MSCI loại Strategy từ hôm nay."
+  },
+  {
+   "title": "Mua sắm Tết thông minh: chốt ngân sách trước 12.12",
+   "cat": "Đời Sống",
+   "source": "National Retail Federation (NRF)",
+   "date": "2026-11-30",
+   "url": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays",
+   "page": "bai-viet/mua-sam-tet-thong-minh-chot-ngan-sach-truoc-12-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/mua-sam-tet-thong-minh-chot-ngan-sach-truoc-12-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mua sắm Tết thông minh bắt đầu từ một con số: 82% người mua sắm mùa lễ 2026 đang chủ động siết chi tiêu, theo khảo sát của Liên đoàn Bán lẻ Quốc gia Mỹ (NRF) công bố ngày 19/11/2026 với 7.956 người trưởng thành được hỏi."
+  },
+  {
+   "title": "Du lịch mùa đông 2026: 10 điểm đến ấm, rẻ nhất",
+   "cat": "Đời Sống",
+   "source": "KAYAK qua Travel + Leisure",
+   "date": "2026-11-30",
+   "url": "https://wdhafm.com/2026/11/25/affordable-places-to-travel-in-december-2026/",
+   "page": "bai-viet/du-lich-mua-dong-2026-10-diem-den-am-re-nhat.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/du-lich-mua-dong-2026-10-diem-den-am-re-nhat.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Du lịch mùa đông 2026 không cần ngân sách lớn: KAYAK xếp Myrtle Beach, Mỹ là điểm đến rẻ nhất tháng 12 với vé khứ hồi và 1 đêm khách sạn chỉ 501 USD, theo bảng xếp hạng đăng trên Travel + Leisure ngày 03/11/2026 cho chuy"
+  },
+  {
+   "title": "Du lịch Tết Dương lịch 2027: 10 điểm đến tăng mạnh",
+   "cat": "Đời Sống",
+   "source": "TravelAge West & Expedia",
+   "date": "2026-11-30",
+   "url": "https://www.travelagewest.com/holiday-travel-trends-2026",
+   "page": "bai-viet/du-lich-tet-duong-lich-2027-10-diem-den-tang-manh.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/du-lich-tet-duong-lich-2027-10-diem-den-tang-manh.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Du lịch Tết Dương lịch 2027 đang nóng lên từng ngày: lượt tìm kiếm điểm đến đón năm mới ở Milan tăng tới 279% so với năm ngoái, theo dữ liệu của HomeToGo công bố ngày 25/11/2026."
+  },
+  {
+   "title": "Giấc ngủ mùa đông 2026: ngủ lệch 30 phút hại đường huyết",
+   "cat": "Đời Sống",
+   "source": "mindbodygreen & Sleep Health",
+   "date": "2026-11-30",
+   "url": "https://www.mindbodygreen.com/articles/sleeping-in-on-weekends-could-affect-blood-sugar-study-finds",
+   "page": "bai-viet/giac-ngu-mua-dong-2026-ngu-lech-30-phut-hai-duong-huyet.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/giac-ngu-mua-dong-2026-ngu-lech-30-phut-hai-duong-huyet.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Giấc ngủ mùa đông 2026 có một nghịch lý mà mẫu livestream bận rộn nên biết: ngủ nướng cuối tuần không bù được giấc ngủ thiếu, mà còn liên quan tới đường huyết tăng 6,1% sau một năm, theo nghiên cứu trên 357 người trưởng "
+  },
+  {
+   "title": "Quán cafe check-in đẹp GU Cafe Vũng Tàu",
+   "cat": "Đời Sống",
+   "source": "Vietinsiders & Ăn Chơi Vũng Tàu",
+   "date": "2026-11-30",
+   "url": "https://staging.vietinsiders.com/places/gu-cafe-vung-tau/",
+   "page": "bai-viet/quan-cafe-check-in-dep-gu-cafe-vung-tau.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/quan-cafe-check-in-dep-gu-cafe-vung-tau.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Quán cafe check-in đẹp GU Cafe Vũng Tàu nằm ngay trên bờ kè đá ở 103 Trần Phú, hướng ra Bãi Dâu: bàn gỗ sát lan can nhìn thẳng ra biển, cầu gỗ hướng ra sóng và hoàng hôn buông ngay trước mặt."
   }
 ],
  "lots": [
