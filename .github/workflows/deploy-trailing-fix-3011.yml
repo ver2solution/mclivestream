@@ -1,0 +1,55 @@
+name: Deploy v465-trailing-fix-2026-11-30 (BXH nap data.js + sua tieu de Shop)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-trailing-fix-3011.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-trailing-fix-3011:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "972" || (echo "BASE DOI: data.js khong con 972 bai-viet page - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "998" || (echo "BASE DOI: sitemap khong con 998 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip trailing-fix-3011 package
+        run: |
+          unzip -o mclivestream-trailing-fix-3011-deploy.zip
+          echo "--- verify v465 trailing fix ---"
+          for f in bang-xep-hang.html danh-sach-shop.html; do
+            test -f "$f" || (echo "THIEU $f"; exit 1)
+          done
+          grep -q '<script src="js/data.js"></script>' bang-xep-hang.html || (echo "BXH THIEU data.js"; exit 1)
+          grep -q 'id="bxhBottomNews"' bang-xep-hang.html || (echo "BXH THIEU bxhBottomNews"; exit 1)
+          grep -q 'Tin mới cho chủ shop' danh-sach-shop.html || (echo "SHOP CHUA SUA TIEU DE"; exit 1)
+          grep -q 'id="tin-moi-cho-shop"' danh-sach-shop.html || (echo "SHOP CHUA SUA section id"; exit 1)
+          grep -q "v464-trailing-sections-1" sw.js || (echo "SAI CACHE sw.js (phai giu v464)"; exit 1)
+          echo "--- verify counts khong doi (khong them/bot bai) ---"
+          test "$(grep -c '<loc>' sitemap.xml)" = "998" || (echo "SAI TONG sitemap, phai 998"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "972" || (echo "SAI TONG data.js, phai 972 bai-viet page"; exit 1)
+          node --check js/app.js || (echo "app.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-trailing-fix-3011-deploy.zip || rm -f mclivestream-trailing-fix-3011-deploy.zip
+          git add bang-xep-hang.html danh-sach-shop.html
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy v465-trailing-fix-2026-11-30: BXH nap data.js (sua 0 tin) + sua tieu de Tin moi trang Shop"
+            git pull --rebase origin main || (echo "REBASE THAT BAI - co cron khac push chen, DUNG LAI de rebuild"; exit 1)
+            git push
+          fi
