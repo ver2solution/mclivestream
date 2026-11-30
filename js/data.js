@@ -140,6 +140,7 @@
    articles-xu-huong-2026-11-26 adds 4 Xu hướng articles (26/11/2026, Thursday): 1 seasonal keyword "xu hướng mua sắm online Tết" #3/10 VONG 2 (deep, goc moi: 76% cho khuyen mai + 46% chua len ke hoach + 41% chon combo san; Coc Coc 09/2026 qua Brands Vietnam 16/11/2026) + 2 chu de tuan "thi truong thuc pham chuc nang" (NCHS Data Brief 561 21/05/2026: 60,2% nguoi My dung trong 30 ngay; GVR 12/10/2026: collagen uong vien + keo deo 59,7%) + 1 tin Cyber Week 2026 (Salesforce 19/11/2026: 357 ty USD, AI dan 21%). KHONG co bai xoay vong Zalo (26/11 la #4 Phan tich). 1/4 bai dung bao Viet lam nguon chinh (A1). Total 788 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix; link boxes (H3 + 2 links before sig).
    articles-xu-huong-2026-11-28 adds 4 Xu hướng articles (28/11/2026, Saturday): 1 seasonal keyword "xu hướng quà Tết 2027" #5/10 VONG 2 (deep, goc moi: 1 mon tot thay gio qua day ap; CustomInk 24/11/2026 + Clove & Twine 17/11/2026) + 2 chu de tuan "thi truong thoi trang van phong nam nu" (Ayerhs 15/11/2026: office siren 50 mon/10 thuong hieu; AlwaySIM 09/11/2026: 1/3 Fortune 500 siet dress code, vest nam 19,52 ty USD 2026) + 1 tin Cyber Monday 2026 (Adobe 27/11/2026: 15,1 ty USD, AI +130%, chot don tot hon 90%). KHONG co bai xoay vong Zalo (28/11 la #1 Livestream). 0/4 bai dung bao Viet lam nguon chinh. Total 869 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix; link boxes (H3 + 2 links before sig).
    articles-xu-huong-2026-11-29 adds 4 Xu hướng articles (29/11/2026, Sunday): 1 seasonal keyword "xu hướng kinh doanh sau Tết" #6/10 VONG 2 (deep, goc moi: lan song doi tra 19% + mua thu hai Q5; Clever Wholesale 27/11/2026 + Debutify 13/11/2026) + 2 chu de tuan "thi truong my pham" (Aju Press 25/11/2026: K-beauty 13,65 ty USD +34,6%, My vuot Trung Quoc; McKinsey 23/11/2026: nuoc hoa vuot son phan, Gen Z phoi mui) + 1 xoay vong Zalo #2 "xu huong mua hang moi" (Adobe 28/11/2026: Black Friday 13,1 ty USD, AI +100%, chot don tot hon 68%). 0/4 bai dung bao Viet lam nguon chinh. Total 912 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix; link boxes (H3 + 2 links before sig).
+   articles-xu-huong-2026-11-30 adds 4 Xu hướng articles (30/11/2026, Monday): 1 seasonal keyword "xu hướng tìm kiếm cuối năm" #7/10 VONG 2 (deep, goc moi: sau Black Friday, 10 mon Google Holiday 100 mon nao con sale Cyber Monday 30/11 + khung gio mua tot nhat; Google 09/11/2026 qua TMJ4 20/11/2026 + Adobe 25/11/2026) + 1 tin moi "xu huong mua sam do cu" (ThredUp 26/10/2026 + CNBC 26/11/2026: 62% nguoi My mua do cu, 37% ngan sach qua; eBay Recommerce 10/2026; ThredUp Q3 don +17,4% nhung don moi chi 21,68 USD) + 1 tin moi "xu huong mua sam TikTok Shop" (Tubefilter 23/11/2026: Whatnot + Meta thach thuc; TikTok Newsroom 14/10/2026: BFCM 11-30/11, hang xa xi cu gap 2,5 lan, 82% Gen Z tin thuong hieu lon) + 1 tin moi "xu huong mua sam tren dien thoai" (Adobe 28/09/2026 cap nhat 25/11/2026: mobile 57,4% chi tieu le, 158,1 ty USD +8,9%; Cyber Monday hom nay 15,1 ty USD). 0/4 bai dung bao Viet lam nguon chinh. Total 945 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix; link boxes (H3 + 2 links before sig).
    v329 adds 4 Livestream articles (18/11/2026, Wednesday): 1 seasonal keyword "livestream bán giỏ quà Tết" #8/10 (deep, gift sets 275M USD/7 days + 8,444 units 1 live, Zalo rotation topic #1, added LAST) + 3 cluster B keywords "livestream Shopee" (STT 31, 330K SGD 1 live + watch time 5X), "mẹo livestream chốt đơn" (STT 32, 15 tips Stremify), "cách livestream trên Facebook bán hàng" (STT 35, 2 ways after Meta ended Live Shopping 01/10/2022). Total 382 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix.\
    v330 adds 4 Hang hoa articles (18/11/2026, Wednesday): 1 seasonal keyword "đặc sản vùng miền Tết" #5/10 (3050 words, deep) + 2 cluster D keywords "nhập hàng Quảng Châu" STT 64 (2874 words) + "nguồn hàng giá sỉ" STT 65 (3240 words) + 1 news/invention "muỗng sữa chua Marna" (2276 words, SoraNews24 09/11/2026). WRITTEN 17/11 (v317 prep), DEPLOYED 18/11 (browser publish stuck 17/11). SEO V2 titles: core <=60 + suffix. A1 factual fix 18/11: source date 21/01->12/01 + gift-set comparison year Tet 2025->Tet 2024 (live source check). Total 398 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).\
    v348 adds 4 Livestream articles (19/11/2026, Thursday): 1 cluster B keyword "livestream bán hàng hiệu quả" (STT 27, cao, deep, McKinsey 30% + VTEX 28/10/2026) + 1 seasonal keyword "livestream bán hàng Giáng sinh" #9/10 (deep, TokConnect 26/10/2026, added LAST) + 2 news keywords "livestream TikTok bán hàng" (STT 30, cao, TikTok Shop Plus 10/11/2026) + "cách giữ chân người xem livestream" (STT 37, Douyin Double 11 +98%, TheRedScroll 13/11/2026). Total 432 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix.\
@@ -21909,6 +21910,54 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "TikTok Shop Virtual Bundles mở cho mọi seller Mỹ từ 26/11/2026 (Academy cập nhật 26/11): gộp set không cần đóng gói chung; tạo mới thì review từ 0, chuyển đổi bằng SKU Bundle giữ SKU + khuyến mãi; ngưỡng đồng mua 55,8%, giá hòa vốn set 3 món 30,11 USD; đừng đụng bundle trong tuần Cyber Monday."
+  },
+  {
+   "title": "Xu hướng tìm kiếm cuối năm: 10 món còn sale Cyber Monday",
+   "cat": "Xu hướng",
+   "source": "Google qua TMJ4",
+   "date": "2026-11-30",
+   "url": "https://www.tmj4.com/life/holidays-and-celebrations/interactive-find-the-gifts-people-actually-want-this-holiday-season",
+   "page": "bai-viet/xu-huong-tim-kiem-cuoi-nam-10-mon-con-sale-cyber-monday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/xu-huong-tim-kiem-cuoi-nam-10-mon-con-sale-cyber-monday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Xu huong tim kiem cuoi nam: ban chai mat tang 400% luot tim, giay kitten heel tang 295%, tau hoa co dien tang 240% (Google Holiday 100, 09/11/2026); set qua nuoc hoa la set qua duoc tim nhieu nhat mua le 2026; Black Friday dat 13,1 ty USD ngay 27/11/2026 va Cyber Monday hom nay 30/11/2026 du bao 15,1 ty USD (Adobe, 28/11/2026) — shop Viet chot don truoc 10/12/2026, giao xong truoc 04/02/2027."
+  },
+  {
+   "title": "Xu hướng mua sắm đồ cũ: 62% người Mỹ mua đồ cũ dịp lễ",
+   "cat": "Xu hướng",
+   "source": "ThredUp",
+   "date": "2026-11-30",
+   "url": "https://newsroom.thredup.com/news/thredup-releases-2026-holiday-report",
+   "page": "bai-viet/xu-huong-mua-sam-do-cu-dip-le-2026-62-phan-tram-nguoi-my.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/xu-huong-mua-sam-do-cu-dip-le-2026-62-phan-tram-nguoi-my.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Xu huong mua sam do cu: 62% nguoi My dinh mua do cu dip le 2026, 55% thich qua doc ban hon hang moi, 37% ngan sach qua danh cho do cu (ThredUp, 26/10/2026); 47% nguoi tieu dung mua do cu moi thang, tang tu 35% nam 2025 (eBay, 10/2026); ThredUp tang don 17,4% quy 3/2026 nhung moi don moi chi mang 21,68 USD (04/11/2026) — shop Viet ban do cu theo mon gia tri cao, ke cau chuyen mon do, giao xong truoc 04/02/2027."
+  },
+  {
+   "title": "Xu hướng mua sắm TikTok Shop: hàng độc, quà tự thưởng",
+   "cat": "Xu hướng",
+   "source": "Tubefilter",
+   "date": "2026-11-30",
+   "url": "https://www.tubefilter.com/2026/11/23/whatnot-and-meta-are-taking-aim-at-tiktok-shops-black-friday-crown/",
+   "page": "bai-viet/xu-huong-mua-sam-tiktok-shop-dip-le-2026.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/xu-huong-mua-sam-tiktok-shop-dip-le-2026.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Xu huong mua sam TikTok Shop: chien dich Black Friday va Cyber Monday keo dai 3 tuan, tu 11/11 den 30/11/2026; #holidayshopping tang 263% thang 09/2026, hang xa xi cu duoc mua lam qua nhieu gap 2,5 lan, 82% Gen Z tin thuong hieu lon tren TikTok Shop (TikTok Newsroom, 14/10/2026); nguoi ban co live tang 84% doanh so dip le 2025 (TikTok, 14/10/2026); Whatnot giam hoa hong con 0% ngay Black Friday, Meta giu khoang 75% thuong mai xa hoi My (Tubefilter, 23/11/2026) — shop Viet ban hang doc, live deu, da kenh truoc 12.12."
+  },
+  {
+   "title": "Xu hướng mua sắm trên điện thoại: 57,4% chi tiêu lễ",
+   "cat": "Xu hướng",
+   "source": "Adobe",
+   "date": "2026-11-30",
+   "url": "https://experienceleague.adobe.com/en/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026",
+   "page": "bai-viet/xu-huong-mua-sam-tren-dien-thoai-574-phan-tram-chi-tieu.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/xu-huong-mua-sam-tren-dien-thoai-574-phan-tram-chi-tieu.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Xu huong mua sam tren dien thoai: dien thoai chiem 57,4% chi tieu online mua le 2026, tuong duong 158,1 ty USD, tang 8,9% (Adobe, 28/09/2026); luu luong tu AI tang 130% ca mua, khach tu AI chuyen doi tot hon 90% va 69% it tra hang hon (Adobe, 25/11/2026); BNPL du bao 21,3 ty USD; Cyber Week 47,5 ty USD, Cyber Monday hom nay 30/11/2026 du bao 15,1 ty USD — shop Viet toi uu trang ban cho dien thoai, video doc, dat coc giu hang, giao xong truoc 04/02/2027."
   }
 ],
  "lots": [
