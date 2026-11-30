@@ -22220,6 +22220,54 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Black Friday 2026: Mỹ chi online kỷ lục 13,1 tỷ USD, Douyin shop tự live chiếm 62% GMV, Việt Nam im số. 7 bài học cho shop Việt trước 12.12."
   },
+  {
+   "title": "Sale cuối năm 2026: Cyber Monday 15,1 tỷ USD hôm nay",
+   "cat": "Thị trường",
+   "source": "Adobe",
+   "date": "2026-11-30",
+   "url": "http://business.adobe.com/resources/holiday-shopping-report.html?ref=easyship.ghost.io",
+   "page": "bai-viet/sale-cuoi-nam-2026-cyber-monday-151-ty-usd-hom-nay.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/sale-cuoi-nam-2026-cyber-monday-151-ty-usd-hom-nay.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Sale cuối năm 2026: Black Friday đạt 13,1 tỷ USD, tăng 11,1% và vượt dự báo (Adobe, 28/11/2026); Cyber Monday hôm nay 30/11/2026 dự báo 15,1 tỷ USD, tăng 6,2%; 5 ngày lễ đạt 47,5 tỷ USD; cả mùa lễ 275,1 tỷ USD; 12.12 còn 12 ngày, TikTok Shop Việt Nam bán tới 15/12/2026."
+  },
+  {
+   "title": "TikTok Shop 12.12: Việt Nam bán tới 15/12, dài nhất",
+   "cat": "Thị trường",
+   "source": "TikTok Shop Seller University",
+   "date": "2026-11-30",
+   "url": "https://kolvant.com/news/tiktok-shop-news-nov-25-2026/",
+   "page": "bai-viet/tiktok-shop-12-12-viet-nam-ban-toi-15-12-dai-nhat.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tiktok-shop-12-12-viet-nam-ban-toi-15-12-dai-nhat.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "TikTok Shop 12.12: Việt Nam bán từ 03–15/12/2026, dài nhất Đông Nam Á với 13 ngày (TikTok Shop Seller University, 25/11/2026); Indonesia đặt mục tiêu Harbolnas 40.000 tỷ rupiah, tăng từ 36.400 tỷ rupiah năm 2025; video affiliate tăng 102% so với năm trước; Indonesia có 800.000 seller và 2,6 tỷ giao dịch."
+  },
+  {
+   "title": "Shopee 12.12: mở 11/12, hoàn tiền 20% mỗi 2 giờ",
+   "cat": "Thị trường",
+   "source": "Shopee Singapore",
+   "date": "2026-11-30",
+   "url": "https://shopee.sg/m/1212-calendar-2313",
+   "page": "bai-viet/shopee-12-12-mo-11-12-hoan-tien-20-phan-tram-moi-2-gio.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/shopee-12-12-mo-11-12-hoan-tien-20-phan-tram-moi-2-gio.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Shopee 12.12: mở bán 20 giờ ngày 11/12/2026, voucher hoàn tiền 20% mỗi 2 giờ trên Shopee Live (Shopee Singapore); giảm tới 90% trong Brands Flash Sale, voucher thương hiệu 12%, hoàn tiền tới 200 USD; đổi trả miễn phí 15 ngày; 12.12 là đợt double-date cuối cùng của năm 2026."
+  },
+  {
+   "title": "Thương mại điện tử xuyên biên giới 2026: 1.209 tỷ USD",
+   "cat": "Thị trường",
+   "source": "ECDB",
+   "date": "2026-11-30",
+   "url": "https://ecdb.com/blog/cross-border-ecommerce-development/5043",
+   "page": "bai-viet/thuong-mai-dien-tu-xuyen-bien-gioi-2026-1209-ty-usd.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thuong-mai-dien-tu-xuyen-bien-gioi-2026-1209-ty-usd.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thương mại điện tử xuyên biên giới 2026 đạt 1.209 tỷ USD, tăng 7,7% mỗi năm giai đoạn 2023–2026 (ECDB, 06/2026); Temu chiếm 24% đơn xuyên biên giới năm 2025, ngang Amazon; 71–80% người mua tại Mỹ, Anh, Canada và Úc đã mua sàn Trung Quốc; Mỹ bỏ miễn thuế de minimis, EU thu 3 euro mỗi kiện từ 07/2026."
+  }
 ],
  "lots": [
    {
