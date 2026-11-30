@@ -1,0 +1,68 @@
+name: Deploy v464-trailing-sections-2026-11-30 (dong bo cuoi 9 trang con)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-trailing-sections-3011.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-trailing-sections-3011:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "972" || (echo "BASE DOI: data.js khong con 972 bai-viet page - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "998" || (echo "BASE DOI: sitemap khong con 998 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip trailing-sections-3011 package
+        run: |
+          unzip -o mclivestream-trailing-sections-3011-deploy.zip
+          echo "--- verify v464 trailing sections ---"
+          for f in danh-sach-mau.html danh-sach-shop.html danh-sach-lo.html danh-sach-xuong.html danh-sach-kiot.html thanh-ly-kiot.html lao-dong-tu-do.html tin-tuc.html bang-xep-hang.html js/app.js sw.js; do
+            test -f "$f" || (echo "THIEU $f"; exit 1)
+          done
+          grep -q "id=\"mauBottomNews\"" danh-sach-mau.html || (echo "THIEU mauBottomNews"; exit 1)
+          grep -q "id=\"lotBottomNews\"" danh-sach-lo.html || (echo "THIEU lotBottomNews"; exit 1)
+          grep -q "id=\"facBottomNews\"" danh-sach-xuong.html || (echo "THIEU facBottomNews"; exit 1)
+          grep -q "id=\"kiotDirBottomNews\"" danh-sach-kiot.html || (echo "THIEU kiotDirBottomNews"; exit 1)
+          grep -q "id=\"flBottomNews\"" lao-dong-tu-do.html || (echo "THIEU flBottomNews"; exit 1)
+          grep -q "id=\"bxhBottomNews\"" bang-xep-hang.html || (echo "THIEU bxhBottomNews"; exit 1)
+          grep -q "initBottomNewsList('mauBottomNews'" js/app.js || (echo "THIEU wiring mauBottomNews"; exit 1)
+          grep -q "initBottomNewsList('lotBottomNews'" js/app.js || (echo "THIEU wiring lotBottomNews"; exit 1)
+          grep -q "initBottomNewsList('facBottomNews'" js/app.js || (echo "THIEU wiring facBottomNews"; exit 1)
+          grep -q "initBottomNewsList('kiotDirBottomNews'" js/app.js || (echo "THIEU wiring kiotDirBottomNews"; exit 1)
+          grep -q "initBottomNewsList('flBottomNews'" js/app.js || (echo "THIEU wiring flBottomNews"; exit 1)
+          grep -q "initBottomNewsList('bxhBottomNews'" js/app.js || (echo "THIEU wiring bxhBottomNews"; exit 1)
+          grep -q "v464-trailing-sections-1" sw.js || (echo "SAI CACHE sw.js"; exit 1)
+          for f in danh-sach-mau.html danh-sach-shop.html danh-sach-lo.html danh-sach-xuong.html danh-sach-kiot.html thanh-ly-kiot.html lao-dong-tu-do.html tin-tuc.html bang-xep-hang.html; do
+            grep -q "<h2>Xem thêm</h2>" "$f" || (echo "THIEU Xem them $f"; exit 1)
+            grep -q "<h2>Lưu ý</h2>" "$f" || (echo "THIEU Luu y $f"; exit 1)
+          done
+          echo "--- verify counts khong doi (khong them/bot bai) ---"
+          test "$(grep -c '<loc>' sitemap.xml)" = "998" || (echo "SAI TONG sitemap, phai 998"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "972" || (echo "SAI TONG data.js, phai 972 bai-viet page"; exit 1)
+          node --check js/app.js || (echo "app.js LOI CU PHAP"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-trailing-sections-3011-deploy.zip || rm -f mclivestream-trailing-sections-3011-deploy.zip
+          git add danh-sach-mau.html danh-sach-shop.html danh-sach-lo.html danh-sach-xuong.html danh-sach-kiot.html thanh-ly-kiot.html lao-dong-tu-do.html tin-tuc.html bang-xep-hang.html js/app.js sw.js
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy v464-trailing-sections-2026-11-30: dong bo Tin moi + Xem them + Luu y cuoi 9 trang con"
+            git pull --rebase origin main || (echo "REBASE THAT BAI - co cron khac push chen, DUNG LAI de rebuild"; exit 1)
+            git push
+          fi
