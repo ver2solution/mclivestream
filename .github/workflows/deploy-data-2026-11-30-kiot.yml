@@ -1,0 +1,68 @@
+name: Deploy data 2026-11-30 kiot
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-data-2026-11-30-kiot.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-data-2026-11-30-kiot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Unzip data 2026-11-30 kiot package
+        run: |
+          # 30/11 kiot (muc 3/ngay): +3 kiot (kiot-397..399) tren nen live moi nhat
+          # origin/main a38b085b (lao-dong-tu-do-bu 11:38, 273 mau / 342 shop / 374 lo /
+          # 462 xuong / 396 kiot / 969 bai) — da REBASE sau deploy lao-dong chen ngang
+          # 11:38 (gói đầu trên nền 64c59375… sẽ xóa 4 việc fl-224..227 mới, ĐÃ HỦY).
+          # Nguon: pool sangnhuong.top 29/11 con 47 ung vien (sitemap tin toi da id 907,
+          # khong co tin moi 28-30/11); chon 3 moi nhat 27/11 uu tien Ha Noi (52->54).
+          # Tin Ha Tinh (alomuabannhadat, cafe 68tr/350m2) LOAI: trang goc khong co ngay
+          # dang cu the (chi co nhan 'Ngay dang:' trong) + anh og:image la anh cho san.
+          # 3 kiot moi deu tuoi (ngay dang 27/11/2026), co anh, da xem truc tiep.
+          LIVE_SHA="$(curl -s https://vieclamlivestream.online/js/data.js | sha256sum | cut -d' ' -f1)"
+          echo "live data.js sha: $LIVE_SHA"
+          test "$LIVE_SHA" = "ce866135be27d940ef1d170ac9f2c0598106ae354f8c53991aa5e69e0451311e" || (echo "LIVE data.js changed since package built (another deploy landed?) - aborting to avoid clobber"; exit 1)
+          unzip -o mclivestream-data-2026-11-30-kiot-deploy.zip
+          ls -l js/data.js
+          sha256sum js/data.js
+          test "$(sha256sum js/data.js | cut -d' ' -f1)" = "7c96323d34249a5e7372d05b26fa523e5cd16cef2b3c978a9c66e02fb7253378" || (echo "BAD data.js sha256"; exit 1)
+          echo "models: $(grep -c '"id": "th-' js/data.js)"
+          echo "shops: $(grep -c '"id": "sh-' js/data.js)"
+          echo "lots: $(grep -c '"id": "lot-' js/data.js)"
+          echo "factories: $(grep -c '"id": "fac-' js/data.js)"
+          echo "kiots: $(grep -c '"id": "kiot-' js/data.js)"
+          echo "articles (grep page): $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '"id": "th-' js/data.js)" = "273" || (echo "BAD models count"; exit 1)
+          test "$(grep -c '"id": "sh-' js/data.js)" = "342" || (echo "BAD shops count"; exit 1)
+          test "$(grep -c '"id": "lot-' js/data.js)" = "374" || (echo "BAD lots count"; exit 1)
+          test "$(grep -c '"id": "fac-' js/data.js)" = "462" || (echo "BAD factories count"; exit 1)
+          test "$(grep -c '"id": "kiot-' js/data.js)" = "399" || (echo "BAD kiots count"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "967" || (echo "BAD articles grep count"; exit 1)
+          test "$(node -e "global.window={};eval(require('fs').readFileSync('js/data.js','utf8'));console.log(window.V20_DATA.articles.length)")" = "969" || (echo "BAD articles parsed count"; exit 1)
+          # Bai hoc v171: KHONG hardcode tong so file — kiem tra bat bien "0 file thieu":
+          # moi img kiot trong data.js phai ton tai tren dia sau khi giai nen.
+          missing=0
+          for f in $(grep -o 'images/kiot/kiot-[0-9]*\.jpg' js/data.js | sort -u); do
+            [ -f "$f" ] || { echo "THIEU ANH: $f"; missing=$((missing+1)); }
+          done
+          echo "anh kiot thieu: $missing"
+          [ "$missing" -eq 0 ]
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A js/data.js images/kiot/
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy data 2026-11-30 kiot: 399 kiot (3 moi kiot-397..399: cafe 844 doc Minh Khai Ha Noi 120 triệu, cafe san vuon 94 De Quai Tay Ho 380 triệu, tiem Nail & Spa Tran Quang Dieu Q3 100 triệu), 273 mau / 342 shop / 374 lo / 462 xuong / 969 bai"
+            git push
+          fi
