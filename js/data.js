@@ -22159,7 +22159,55 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Quán cafe check-in đẹp GU Cafe Vũng Tàu nằm ngay trên bờ kè đá ở 103 Trần Phú, hướng ra Bãi Dâu: bàn gỗ sát lan can nhìn thẳng ra biển, cầu gỗ hướng ra sóng và hoàng hôn buông ngay trước mặt."
-  }
+  },
+  {
+   "title": "Livestream bán giỏ quà Tết: thẻ quà số bán 13.226 cái",
+   "cat": "Livestream",
+   "source": "Deviantly",
+   "date": "2026-11-30",
+   "url": "https://deviantly.ai/trending/events/black-friday/2026",
+   "page": "bai-viet/livestream-ban-gio-qua-tet-the-qua-so-ban-13226-cai.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/livestream-ban-gio-qua-tet-the-qua-so-ban-13226-cai.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Livestream bán giỏ quà Tết: thẻ quà số DoorDash eGift Card bán 13.226 cái cuối tuần Black Friday 28–29/11/2026, tăng 32%, đứng đầu TikTok Shop Mỹ (Deviantly, tới 09:00 UTC 29/11/2026); top 20 bán 163.108 cái, tăng 59%; shop Việt nên live bán thẻ quà: không kho, không ship, giao ngay trong phiên."
+  },
+  {
+   "title": "Medicube Black Friday: bán 13,81 triệu USD cuối tuần",
+   "cat": "Livestream",
+   "source": "Deviantly",
+   "date": "2026-11-30",
+   "url": "https://deviantly.ai/trending/events/black-friday/2026",
+   "page": "bai-viet/medicube-ban-1381-trieu-usd-cuoi-tuan-black-friday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/medicube-ban-1381-trieu-usd-cuoi-tuan-black-friday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Medicube Black Friday: shop số 1 TikTok Shop Mỹ cuối tuần 28–29/11/2026 với 162.094 cái, ước tính 13,81 triệu USD, tăng 58% (Deviantly, tới 09:00 UTC 29/11/2026); 5/20 món top là medicube; live là kênh chủ lực với 10,95 triệu USD doanh thu live trong 30 ngày, 19% tổng doanh thu (TokConnect 27/11/2026)."
+  },
+  {
+   "title": "Host live kiếm bao nhiêu: trung vị 92 USD mỗi phiên",
+   "cat": "Livestream",
+   "source": "TikStat",
+   "date": "2026-11-30",
+   "url": "https://www.tikstat.com/guides/how-much-do-tiktok-live-streamers-make",
+   "page": "bai-viet/host-live-kiem-bao-nhieu-trung-vi-92-usd-moi-phien.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/host-live-kiem-bao-nhieu-trung-vi-92-usd-moi-phien.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Host live kiếm bao nhiêu: phiên live trung vị kiếm 18.444 kim cương, khoảng 92,22 USD; top 10% từ 286.822 kim cương, khoảng 1.434 USD trở lên; trung vị 145 USD mỗi giờ; ngày của creator top-100 toàn cầu là 6.448 USD (TikStat, cập nhật 30/11/2026, 66.173 phiên live)."
+  },
+  {
+   "title": "Douyin thị phần 33,9%: live vượt Tmall tháng 10",
+   "cat": "Livestream",
+   "source": "GMT8Press",
+   "date": "2026-11-30",
+   "url": "https://www.gmt8press.com/content/detail/457470",
+   "page": "bai-viet/douyin-chiem-339-phan-tram-thi-phan-live-vuot-tmall.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/douyin-chiem-339-phan-tram-thi-phan-live-vuot-tmall.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Douyin thị phần 33,9%: tháng 10/2026, GMV Douyin tăng 1,7% trong khi Tmall giảm 18,9%; thị phần Douyin tăng 4,5 điểm phần trăm (Guotai Haitong qua GMT8Press 27/11/2026); phòng live Douyin vượt 100 triệu NDT tăng 187% dịp Double 11 (Ebrun 16/11/2026)."
+  },
 ],
  "lots": [
    {
