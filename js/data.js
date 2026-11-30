@@ -22267,7 +22267,18 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Thương mại điện tử xuyên biên giới 2026 đạt 1.209 tỷ USD, tăng 7,7% mỗi năm giai đoạn 2023–2026 (ECDB, 06/2026); Temu chiếm 24% đơn xuyên biên giới năm 2025, ngang Amazon; 71–80% người mua tại Mỹ, Anh, Canada và Úc đã mua sàn Trung Quốc; Mỹ bỏ miễn thuế de minimis, EU thu 3 euro mỗi kiện từ 07/2026."
-  }
+  },
+  {
+   "title": "697 tỷ đồng 2 ngày: Top bán chạy Black Friday TikTok Shop Mỹ",
+   "cat": "Hàng hoá",
+   "source": "Deviantly Research",
+   "date": "2026-11-30",
+   "url": "https://deviantly.ai/trending/events/black-friday/2026",
+   "page": "bai-viet/san-pham-ban-chay-black-friday-2026-tiktok-shop-my-697-ty-dong-2-ngay.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/san-pham-ban-chay-black-friday-2026-tiktok-shop-my-697-ty-dong-2-ngay.jpg",
+   "pinned": false,
+   "takeaway": "medicube US Store thu khoảng 697 tỷ đồng trong 2 ngày Black Friday trên TikTok Shop Mỹ. Xem ngay top 20 bán chạy và checklist nhập hàng cho shop Việt."
+  },
 ],
  "lots": [
    {
