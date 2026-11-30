@@ -22006,7 +22006,55 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Thẻ quà tặng số DoorDash bán 13.226 chiếc cuối tuần Black Friday 28–29/11/2026 — món bán chạy nhất TikTok Shop Mỹ; top 20 tăng 59% so với ngày thường (Deviantly, dữ liệu tới 09:00 UTC 29/11/2026)."
+  },,
+  {
+   "title": "Cách thanh lý hàng tồn kho sau Cyber Monday",
+   "cat": "Đang hot",
+   "source": "Reuters",
+   "date": "2026-11-30",
+   "url": "https://www.lapost.com/content/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
+   "page": "bai-viet/cach-thanh-ly-hang-ton-kho-sau-cyber-monday-3-kenh-khong-giam-sau.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cach-thanh-ly-hang-ton-kho-sau-cyber-monday-3-kenh-khong-giam-sau.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Tồn kho sau Cyber Monday 30/11/2026 xử lý bằng 3 kênh không giảm giá sâu — bán lô, bundle quà Tết, ký gửi sàn thanh lý — trước khi Shopee 12.12 mở bán ngày 11/12/2026; Black Friday 27/11/2026 đạt 13,1 tỷ USD online (+11,1%, Adobe qua Reuters 28/11/2026) và hàng trả lại mùa lễ lên tới 17% số đơn (NRF 15/10/2025)."
   },
+  {
+   "title": "Black Friday 2026: ít khách hơn, chi nhiều hơn",
+   "cat": "Đang hot",
+   "source": "AP",
+   "date": "2026-11-30",
+   "url": "https://ktbb.com/post/?p=1565099",
+   "page": "bai-viet/black-friday-2026-it-khach-den-cua-hang-nhung-chi-nhieu-hon.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/black-friday-2026-it-khach-den-cua-hang-nhung-chi-nhieu-hon.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Black Friday 27/11/2026: lượt khách tới cửa hàng Mỹ giảm 2,9% (RetailNext) tới 4,2% (Sensormatic) nhưng chi tiêu tại cửa hàng tăng 3,8%, mạnh nhất từ 2022, và tổng bán lẻ tăng 5,8% (Mastercard SpendingPulse 28/11/2026); online tăng 13,4% trong khi Adobe ghi nhận 13,1 tỷ USD (+11,1%)."
+  },
+  {
+   "title": "Google Core Update tháng 12: shop cần làm gì",
+   "cat": "Đang hot",
+   "source": "Google Search Central",
+   "date": "2026-11-30",
+   "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+   "page": "bai-viet/google-core-update-thang-12-2026-shop-online-chuan-bi-gi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/google-core-update-thang-12-2026-shop-online-chuan-bi-gi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Google báo trước Core Update tháng 12 vào ngày 24/11/2026 (Google Search Status Dashboard): cải thiện xếp hạng cho câu hỏi dài/phức tạp và kết quả cá nhân hoá, áp dụng mọi ngôn ngữ, dự kiến triển khai trong tháng 12/2026, có thể từ 01/12/2026 (Search Engine Journal); đợt tháng 11/2026 chạy 10–24/11/2026, 14 ngày."
+  },
+  {
+   "title": "Amazon Black Friday 2026: cổ phiếu tăng 4%",
+   "cat": "Đang hot",
+   "source": "The Cheap Investor",
+   "date": "2026-11-30",
+   "url": "https://thecheapinvestor.com/2026/11/28/amazon-jumped-4-on-black-friday-the-real-test-is-next/",
+   "page": "bai-viet/amazon-black-friday-2026-ket-qua-co-phieu-tang-4-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/amazon-black-friday-2026-ket-qua-co-phieu-tang-4-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Amazon Black Friday 2026: cổ phiếu tăng 3,96% lên 254,12 USD ngày 28/11/2026 (FXLeaders); sale 19–30/11/2026 giảm tới 60–70%, AirPods Pro 3 còn 149 USD (Flash Deals NJ 27/11/2026); quý 4/2026 dự báo 240–247 tỷ USD (Zacks 27/11/2026), AWS quý 3/2026 tăng 39% lên 46,0 tỷ USD."
+  }
 ],
  "lots": [
    {
