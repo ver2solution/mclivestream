@@ -21813,6 +21813,54 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Host live Whatnot trả 25–50 USD/giờ cho người hiểu đồ sưu tầm và nói nhanh trên sóng đấu giá — không cần follower, không cần bán hàng kiểu TikTok Shop. Đây là nghề live mới mà shop Việt bán thẻ bài, giày và đồ sưu tầm nên thử ngay sau 12.12."
   },
+  {
+   "title": "Phân tích thị trường TMĐT quý 4 2026: Cyber Monday",
+   "cat": "Phân tích",
+   "source": "Reuters",
+   "date": "2026-11-30",
+   "url": "https://virginiabusiness.com/us-black-friday-online-spend-rises-11-to-a-new-high-of-13-1b/",
+   "page": "bai-viet/phan-tich-thi-truong-tmdt-quy-4-2026-cyber-monday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/phan-tich-thi-truong-tmdt-quy-4-2026-cyber-monday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Phân tích thị trường TMĐT quý 4 2026 (vòng 2, 30/11/2026): Black Friday Mỹ 13,1 tỷ USD (+11,1%) vượt dự báo; Cyber Monday hôm nay 30/11/2026 dự báo 15,1 tỷ USD — ngày online đầu tiên vượt 15 tỷ USD; TP.HCM ngày 27/11/2026: bán lẻ quý 4 tăng 38,3%, Shopee và TikTok Shop tăng 47,8%; dự báo Metric 165.500 tỷ đồng quý 4 còn đứng vững, shop còn 12 ngày tới sale 12.12."
+  },
+  {
+   "title": "Mua hàng bằng AI: 69% khách ít trả hàng hơn",
+   "cat": "Phân tích",
+   "source": "Adobe",
+   "date": "2026-11-30",
+   "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+   "page": "bai-viet/mua-hang-bang-ai-69-phan-tram-khach-it-tra-hang-hon.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/mua-hang-bang-ai-69-phan-tram-khach-it-tra-hang-hon.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mua hàng bằng AI (30/11/2026): 69% khách ít trả lại món đồ mua nhờ trợ lý AI; lưu lượng AI tới web bán lẻ tăng 130% cả mùa lễ 2026, tăng 163% ngày Lễ Tạ ơn 26/11/2026; chuyển đổi từ AI tốt hơn 68% so với năm 2025; shop Việt dùng AI tư vấn đúng size, đúng giá, đúng tồn kho thì giảm được hoàn hàng dịp 12.12 và Tết."
+  },
+  {
+   "title": "TikTok Shop Black Friday: medicube bán 13,81 triệu USD",
+   "cat": "Phân tích",
+   "source": "Deviantly",
+   "date": "2026-11-30",
+   "url": "https://deviantly.ai/trending/events/black-friday/2026",
+   "page": "bai-viet/tiktok-shop-black-friday-2026-medicube-1381-trieu-usd.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tiktok-shop-black-friday-2026-medicube-1381-trieu-usd.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "TikTok Shop Black Friday 2026 (30/11/2026): medicube US Store bán 162.094 đơn, ước 13,81 triệu USD (+58%) trong cuối tuần 28–29/11/2026; top 20 sản phẩm bán 163.108 đơn (+59%), ước 5,43 triệu USD; Comfrt tăng 307%, Dr.Melaxin tăng 172%; shop Việt học cách bán set/bộ giá 20–40 USD và live demo thật cho 12.12 và Tết."
+  },
+  {
+   "title": "Khách mua Black Friday ở đâu: Amazon 93%, TikTok Shop 12%",
+   "cat": "Phân tích",
+   "source": "Drive Research",
+   "date": "2026-11-30",
+   "url": "https://www.driveresearch.com/market-research-company-blog/black-friday-holiday-shopping-statistics/?device=c",
+   "page": "bai-viet/khach-mua-black-friday-o-dau-amazon-93-phan-tram-tiktok-shop-12-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/khach-mua-black-friday-o-dau-amazon-93-phan-tram-tiktok-shop-12-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Khách mua Black Friday ở đâu (30/11/2026): 93% khách mua online định mua ở Amazon, TikTok Shop 12% ngang Temu 11% và Etsy 11%, hơn Lowe’s 8% và Wayfair 7% (Drive Research, khảo sát 1.405 người Mỹ ngày 06–09/10/2026); 69% khách chỉ mua online, giảm từ 75% năm 2024; shop nhỏ chen vào bằng TikTok Shop, Etsy và live, không đấu giá với Amazon."
+  }
 ],
  "lots": [
    {
