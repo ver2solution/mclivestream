@@ -21958,7 +21958,55 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Xu huong mua sam tren dien thoai: dien thoai chiem 57,4% chi tieu online mua le 2026, tuong duong 158,1 ty USD, tang 8,9% (Adobe, 28/09/2026); luu luong tu AI tang 130% ca mua, khach tu AI chuyen doi tot hon 90% va 69% it tra hang hon (Adobe, 25/11/2026); BNPL du bao 21,3 ty USD; Cyber Week 47,5 ty USD, Cyber Monday hom nay 30/11/2026 du bao 15,1 ty USD — shop Viet toi uu trang ban cho dien thoai, video doc, dat coc giu hang, giao xong truoc 04/02/2027."
-  }
+  },
+  {
+   "title": "Quà Tết cho doanh nghiệp: đặt muộn vẫn kịp",
+   "cat": "Hàng hoá",
+   "source": "Custom Ink",
+   "date": "2026-11-30",
+   "url": "https://www.customink.com/blog/the-corporate-holiday-gift-guide/",
+   "page": "bai-viet/qua-tet-cho-doanh-nghiep-dat-muon-van-kip-3-moc.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/qua-tet-cho-doanh-nghiep-dat-muon-van-kip-3-moc.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Quà Tết cho doanh nghiệp: đặt trước 30/11/2026 thì giao khoảng 14/12/2026, đặt từ 07/12/2026 chỉ còn giao nhanh; chọn 1 món cao cấp thay vì nhiều món rẻ, cá nhân hoá thật sự — chỉ 40% quà được dùng thường xuyên (Custom Ink, khảo sát quà tặng lễ 2026)."
+  },
+  {
+   "title": "Cyber Monday 30/11: 5 nhóm hàng giảm sâu nhất",
+   "cat": "Hàng hoá",
+   "source": "Adobe",
+   "date": "2026-11-30",
+   "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+   "page": "bai-viet/cyber-monday-30-11-5-nhom-hang-giam-sau-shop-viet-nhap-gi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cyber-monday-30-11-5-nhom-hang-giam-sau-shop-viet-nhap-gi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Cyber Monday 30/11/2026: Adobe dự báo 15,1 tỷ USD — ngày mua sắm online lớn nhất lịch sử; 3 nhóm chi tiêu lớn nhất mùa lễ là điện tử 63,3 tỷ USD, thời trang 51,3 tỷ USD, nội thất 33,4 tỷ USD (Adobe, 28/09/2026)."
+  },
+  {
+   "title": "Cơm nắm FamilyMart: 4 vị thơm, giá từ 181 yên",
+   "cat": "Hàng hoá",
+   "source": "SoraNews24",
+   "date": "2026-11-30",
+   "url": "https://soranews24.com/2026/11/28/super-satisfying-aromatic-omusubi-rice-balls-are-now-on-sale-at-family-mart/",
+   "page": "bai-viet/com-nam-thom-familymart-kuzefuku-4-vi-181-yen.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/com-nam-thom-familymart-kuzefuku-4-vi-181-yen.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Cơm nắm FamilyMart × Kuzefuku Shoten: 4 vị thơm, 181–258 yên, bán từ 24/11/2026 — cơm nắm nướng vàng ngoài, cơm nắm nấu dashi cá ngừ khô và tảo bẹ (SoraNews24, 27/11/2026)."
+  },
+  {
+   "title": "Thẻ quà tặng số bán chạy nhất Black Friday",
+   "cat": "Hàng hoá",
+   "source": "Deviantly",
+   "date": "2026-11-30",
+   "url": "https://deviantly.ai/trending/events/black-friday/2026",
+   "page": "bai-viet/the-qua-tang-so-doordash-ban-13226-chiec-black-friday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/the-qua-tang-so-doordash-ban-13226-chiec-black-friday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thẻ quà tặng số DoorDash bán 13.226 chiếc cuối tuần Black Friday 28–29/11/2026 — món bán chạy nhất TikTok Shop Mỹ; top 20 tăng 59% so với ngày thường (Deviantly, dữ liệu tới 09:00 UTC 29/11/2026)."
+  },
 ],
  "lots": [
    {
