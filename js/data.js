@@ -21769,6 +21769,50 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Thị trường mỹ phẩm 2026: 481.600 tỷ đồng mỹ phẩm bán trong 36 ngày Double 11, TikTok Shop Việt Nam gần đuổi kịp Shopee. Toàn cảnh cho shop livestream nữ 18–35."
   },
+  {
+   "title": "Việc làm livestream cuối năm: bán tăng, tuyển không tăng",
+   "cat": "Việc Làm",
+   "source": "NRF + Adobe",
+   "date": "2026-11-30",
+   "url": "https://vieclamlivestream.online/bai-viet/viec-lam-livestream-cuoi-nam-ban-tang-tuyen-khong-tang.html",
+   "page": "bai-viet/viec-lam-livestream-cuoi-nam-ban-tang-tuyen-khong-tang.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/viec-lam-livestream-cuoi-nam-ban-tang-tuyen-khong-tang.jpg",
+   "pinned": false,
+   "takeaway": "Việc làm livestream cuối năm 2026 cho thấy một thị trường lạ: bán tăng, tuyển không tăng. Shop nào chờ tuyển thêm người mới cho 12.12 sẽ chậm — việc cần làm là chốt host live và ca mẫu ngay tuần này, vì ca live là chỗ duy nhất nhu cầu còn tăng thật."
+  },
+  {
+   "title": "Sàn việc làm livestream: 930 bài, 273 mẫu, 342 shop",
+   "cat": "Việc Làm",
+   "source": "vieclamlivestream.online",
+   "date": "2026-11-30",
+   "url": "https://vieclamlivestream.online/bai-viet/san-viec-lam-livestream-930-bai-273-mau-342-shop.html",
+   "page": "bai-viet/san-viec-lam-livestream-930-bai-273-mau-342-shop.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/san-viec-lam-livestream-930-bai-273-mau-342-shop.jpg",
+   "pinned": false,
+   "takeaway": "Sàn việc làm livestream đã có đủ người và đủ tin: 273 mẫu, 342 shop, 930 bài. Idol không cần chờ thêm shop mới, shop không cần chờ thêm mẫu mới — việc còn lại là nộp hồ sơ và chốt ca trước sale 12.12."
+  },
+  {
+   "title": "Lương tháng 13 mẫu livestream: hỏi 3 câu trước 12.12",
+   "cat": "Việc Làm",
+   "source": "Bộ luật Lao động 2019 + vieclamlivestream.online",
+   "date": "2026-11-30",
+   "url": "https://vieclamlivestream.online/bai-viet/luong-thang-13-mau-livestream-hoi-3-cau-truoc-12-12.html",
+   "page": "bai-viet/luong-thang-13-mau-livestream-hoi-3-cau-truoc-12-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/luong-thang-13-mau-livestream-hoi-3-cau-truoc-12-12.jpg",
+   "pinned": false,
+   "takeaway": "Lương tháng 13 mẫu livestream không tự có: idol live Tết lương 15–40 triệu đồng/tháng thường không có tháng 13, còn việc full-time lương 7–20 triệu đồng/tháng thì có. Hỏi 3 câu trước 12.12, giữ lại đoạn chat, rồi mới ký ca Tết."
+  },
+  {
+   "title": "Host live Whatnot: 25–50 USD/giờ bán đấu giá trực tiếp",
+   "cat": "Việc Làm",
+   "source": "JOB TODAY + KNET Group",
+   "date": "2026-11-30",
+   "url": "https://vieclamlivestream.online/bai-viet/host-live-whatnot-25-50-usd-gio-dau-gia-truc-tiep.html",
+   "page": "bai-viet/host-live-whatnot-25-50-usd-gio-dau-gia-truc-tiep.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/host-live-whatnot-25-50-usd-gio-dau-gia-truc-tiep.jpg",
+   "pinned": false,
+   "takeaway": "Host live Whatnot trả 25–50 USD/giờ cho người hiểu đồ sưu tầm và nói nhanh trên sóng đấu giá — không cần follower, không cần bán hàng kiểu TikTok Shop. Đây là nghề live mới mà shop Việt bán thẻ bài, giày và đồ sưu tầm nên thử ngay sau 12.12."
+  },
 ],
  "lots": [
    {
