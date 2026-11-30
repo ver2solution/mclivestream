@@ -1,0 +1,60 @@
+name: Deploy articles-thi-truong-2026-11-30 (4 bai)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-thi-truong-3011.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-thi-truong-3011:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          test "$(grep -c '"page": "bai-viet/' js/data.js)"   = "967" || (echo "BASE DOI: data.js khong con 967 bai-viet page - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)"   = "993" || (echo "BASE DOI: sitemap khong con 993 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip thi-truong-3011 package
+        run: |
+          unzip -o mclivestream-thi-truong-3011-deploy.zip
+          echo "--- verify thi-truong-3011 (4 bai moi) ---"
+          for slug in sale-cuoi-nam-2026-cyber-monday-151-ty-usd-hom-nay tiktok-shop-12-12-viet-nam-ban-toi-15-12-dai-nhat shopee-12-12-mo-11-12-hoan-tien-20-phan-tram-moi-2-gio thuong-mai-dien-tu-xuyen-bien-gioi-2026-1209-ty-usd; do
+            test -f "bai-viet/$slug.html" || (echo "THIEU bai-viet/$slug.html"; exit 1)
+            test -f "images/bai-viet/$slug.jpg" || (echo "THIEU images/bai-viet/$slug.jpg"; exit 1)
+            test -f "images/bai-viet/$slug-og.jpg" || (echo "THIEU images/bai-viet/$slug-og.jpg"; exit 1)
+            grep -qF "bai-viet/$slug.html" js/data.js || (echo "THIEU $slug trong data.js"; exit 1)
+            grep -qF "<loc>https://vieclamlivestream.online/bai-viet/$slug.html</loc>" sitemap.xml || (echo "THIEU $slug trong sitemap"; exit 1)
+          done
+          echo "--- verify lead 4 bai moi ---"
+          grep -qF "Sale cuối năm 2026 bước vào ngày lớn nhất trong hôm nay, ngày 30/11/2026" bai-viet/sale-cuoi-nam-2026-cyber-monday-151-ty-usd-hom-nay.html || (echo "LEAD SAI bai sale-cuoi-nam-2026-cyber-monday"; exit 1)
+          grep -qF "TikTok Shop 12.12 năm nay cho Việt Nam cửa sổ bán dài nhất Đông Nam Á" bai-viet/tiktok-shop-12-12-viet-nam-ban-toi-15-12-dai-nhat.html || (echo "LEAD SAI bai tiktok-shop-12-12"; exit 1)
+          grep -qF "Shopee 12.12 năm nay mở bán từ 20 giờ ngày 11/12/2026" bai-viet/shopee-12-12-mo-11-12-hoan-tien-20-phan-tram-moi-2-gio.html || (echo "LEAD SAI bai shopee-12-12"; exit 1)
+          grep -qF "Thương mại điện tử xuyên biên giới năm 2026 được dự báo đạt 1.209 tỷ USD" bai-viet/thuong-mai-dien-tu-xuyen-bien-gioi-2026-1209-ty-usd.html || (echo "LEAD SAI bai thuong-mai-dien-tu-xuyen-bien-gioi"; exit 1)
+          echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
+          echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '<loc>' sitemap.xml)"  = "997" || (echo "SAI TONG sitemap, phai 997"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)"  = "971" || (echo "SAI TONG data.js, phai 971 bai-viet page"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-thi-truong-3011-deploy.zip || rm -f mclivestream-thi-truong-3011-deploy.zip
+          git add bai-viet images js/data.js sitemap.xml
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy articles-thi-truong-2026-11-30: 4 bai (sale-cuoi-nam-2026-cyber-monday-151-ty-usd-hom-nay tiktok-shop-12-12-viet-nam-ban-toi-15-12-dai-nhat shopee-12-12-mo-11-12-hoan-tien-20-phan-tram-moi-2-gio thuong-mai-dien-tu-xuyen-bien-gioi-2026-1209-ty-usd)"
+            git pull --rebase origin main || (echo "REBASE THAT BAI - co cron khac push chen, DUNG LAI de rebuild"; exit 1)
+            git push
+          fi
