@@ -22208,6 +22208,17 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Douyin thị phần 33,9%: tháng 10/2026, GMV Douyin tăng 1,7% trong khi Tmall giảm 18,9%; thị phần Douyin tăng 4,5 điểm phần trăm (Guotai Haitong qua GMT8Press 27/11/2026); phòng live Douyin vượt 100 triệu NDT tăng 187% dịp Double 11 (Ebrun 16/11/2026)."
   },
+  {
+   "title": "341.000 tỷ đồng 1 ngày: Black Friday 2026 Mỹ vs Trung Quốc",
+   "cat": "Phân tích",
+   "source": "Reuters / Adobe Analytics — Black Friday 2026 online Mỹ 13,1 tỷ USD (kỷ lục)",
+   "date": "2026-11-30",
+   "url": "https://www.moneycontrol.com/news/business/economy/us-black-friday-online-spend-rises-11-to-a-new-high-of-13-1-billion-14090966.html",
+   "page": "bai-viet/cyber-monday-tong-ket-black-friday-2026-livestream-my-vs-trung-quoc.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cyber-monday-tong-ket-black-friday-2026-livestream-my-vs-trung-quoc.jpg",
+   "pinned": false,
+   "takeaway": "Black Friday 2026: Mỹ chi online kỷ lục 13,1 tỷ USD, Douyin shop tự live chiếm 62% GMV, Việt Nam im số. 7 bài học cho shop Việt trước 12.12."
+  },
 ],
  "lots": [
    {
