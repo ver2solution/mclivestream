@@ -22609,7 +22609,55 @@ window.V20_DATA = {
    "img": "https://vieclamlivestream.online/images/bai-viet/ban-le-tp-hcm-thang-12-36208-ty-cao-nhat-quy-4.jpg",
    "pinned": false,
    "takeaway": "Bán lẻ TP.HCM tháng 12 dự kiến 36.208 tỷ đồng, cao nhất quý 4/2026; quý 4 đạt 97.115 tỷ (+38,3%). Shopee + TikTok Shop 67.765 tỷ (+47,8%); TMĐT đóng góp 81,6% mức tăng; 89,5% khách so giá trước khi mua."
-  }
+  },
+  {
+   "title": "Kem đậu hũ chiên Nissin: 228 yên, vị dashi lạ",
+   "cat": "Hàng hoá",
+   "source": "Toy People",
+   "date": "2026-12-01",
+   "url": "https://www.toy-people.com/en/?p=117141",
+   "page": "bai-viet/kem-dau-hu-chien-nissin-donbei-228-yen.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/kem-dau-hu-chien-nissin-donbei-228-yen.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Kem đậu hũ chiên Nissin 228 yên (khoảng 1,4 USD) và lon dashi 158 yên (khoảng 1 USD) công bố 30/11/2026, bán tại 7-Eleven Nhật từ 02/12 và 08/12/2026 — món lạ bán bằng tò mò, không bán bằng nhu cầu (Toy People, 30/11/2026)."
+  },
+  {
+   "title": "Móc khóa Pikachu 385 yên: 11 mẫu kèm bánh",
+   "cat": "Hàng hoá",
+   "source": "Toy People",
+   "date": "2026-12-01",
+   "url": "https://www.toy-people.com/en/?p=117140",
+   "page": "bai-viet/moc-khoa-pikachu-385-yen-11-mau-kem-banh.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/moc-khoa-pikachu-385-yen-11-mau-kem-banh.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Móc khóa Pikachu 385 yên (khoảng 2,4 USD) bán từ 30/11/2026: 11 mẫu sưu tầm, mỗi hộp 1 móc khóa kèm 21 gam bánh bơ — món quà nhỏ bán bằng cảm giác sưu tầm đủ bộ (Toy People, 30/11/2026)."
+  },
+  {
+   "title": "10 món bán chạy TikTok Shop Mỹ ngày 29/11",
+   "cat": "Hàng hoá",
+   "source": "NicheHunter",
+   "date": "2026-12-01",
+   "url": "https://nichehunter.com/tools/winning-product-finder/",
+   "page": "bai-viet/10-mon-ban-chay-tiktok-shop-my-29-11.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/10-mon-ban-chay-tiktok-shop-my-29-11.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "10 món bán chạy TikTok Shop Mỹ ngày 29/11/2026 (NicheHunter): dây tập tạ EKKO 264.600 chiếc dẫn đầu; 3 nhóm thắng là đồ tập, làm đẹp và thú cưng; quà Giáng sinh tự làm và món đắt tiền trên 300 USD vẫn bán chạy."
+  },
+  {
+   "title": "Thời trang Tết bán online: 3 shop Mỹ thắng lớn",
+   "cat": "Hàng hoá",
+   "source": "Deviantly",
+   "date": "2026-12-01",
+   "url": "https://deviantly.ai/trending/events/black-friday/2026",
+   "page": "bai-viet/thoi-trang-tet-ban-online-3-shop-my-thang-lon.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thoi-trang-tet-ban-online-3-shop-my-thang-lon.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thời trang Tết bán online: 3 shop Edikted, Comfrt, Fashion Nova bán 356.000 chiếc cuối tuần Black Friday 28–29/11/2026 (Deviantly, 30/11/2026); shop Việt nhập hàng theo lịch Grand Sale 01/12, sale 12.12, Tết 06/02/2027."
+  },
 ],
  "lots": [
    {
