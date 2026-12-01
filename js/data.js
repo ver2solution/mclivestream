@@ -22657,7 +22657,55 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Thời trang Tết bán online: 3 shop Edikted, Comfrt, Fashion Nova bán 356.000 chiếc cuối tuần Black Friday 28–29/11/2026 (Deviantly, 30/11/2026); shop Việt nhập hàng theo lịch Grand Sale 01/12, sale 12.12, Tết 06/02/2027."
+  },,
+  {
+   "title": "Hàng tồn kho giá rẻ: 4 kênh xả sau Cyber Monday",
+   "cat": "Đang hot",
+   "source": "Reuters",
+   "date": "2026-12-01",
+   "url": "https://northlandnewsradio.com/2026/11/30/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts/",
+   "page": "bai-viet/hang-ton-kho-gia-re-4-kenh-xa-sau-cyber-monday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/hang-ton-kho-gia-re-4-kenh-xa-sau-cyber-monday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Hàng tồn kho giá rẻ sau Cyber Monday 30/11/2026 xả qua 4 kênh giữ giá — bán lô thanh lý, live đấu giá và Holiday Haul, bundle quà Tết bán 12.12, ký gửi outlet — trước khi Shopee 12.12 mở bán ngày 11/12/2026; Black Friday 27/11/2026 đạt 13,1 tỷ USD online (+11,1%, Adobe qua Reuters 28/11/2026) và NRF ước tính 17% đơn mùa lễ bị trả lại, tương đương khoảng 172 tỷ USD (NRF 15/10/2026)."
   },
+  {
+   "title": "TikTok Shop Holiday Haul: sale từ 02/12, hạn 01/12",
+   "cat": "Đang hot",
+   "source": "TKTK",
+   "date": "2026-12-01",
+   "url": "https://www.tktk.com/en/news/4130.html",
+   "page": "bai-viet/tiktok-shop-holiday-haul-sale-cuoi-nam-tu-02-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tiktok-shop-holiday-haul-sale-cuoi-nam-tu-02-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "TikTok Shop Holiday Haul mở bán từ 08:00 ngày 02/12/2026 tới 15:59 ngày 01/01/2027, hạn chót nhập kho và đăng ký live là hôm nay 01/12/2026 (TKTK 28/11/2026); quà tặng dẫn đầu xu hướng với #holidayshopping tăng 263% trong tháng 9/2026 (TikTok Newsroom); Black Friday 27/11/2026 đạt 13,1 tỷ USD online (+11,1%, Adobe qua Reuters 28/11/2026)."
+  },
+  {
+   "title": "Lazada 12.12: sale 8–14/12, khung giờ vàng nào?",
+   "cat": "Đang hot",
+   "source": "Sell with Lazada",
+   "date": "2026-12-01",
+   "url": "https://www.facebook.com/SellwithLazadaMY/posts/pfbid02VPg4ABstBkEPAGmZV5Y8MSqx38c9mK7YZMaXspWf3WPqY2cdRhj7Ytg9ue6M5Axl",
+   "page": "bai-viet/lazada-12-12-sale-8-14-thang-12-khung-gio-vang.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/lazada-12-12-sale-8-14-thang-12-khung-gio-vang.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Lazada 12.12 chạy từ 20h ngày 08/12 tới 14/12/2026, khung giờ vàng tập trung 11–14/12/2026 với Mega Price Drop 19h–24h ngày 12/12/2026 và Crazy Brand Mega Offers 20h–23:59 (Sell with Lazada 30/11/2026); Shopee Singapore chưa công bố lịch 12.12 tính tới 30/11/2026 (Dealy.SG 30/11/2026)."
+  },
+  {
+   "title": "Shopify Black Friday 2026: 7,6 tỷ USD nhờ AI",
+   "cat": "Đang hot",
+   "source": "Seeking Alpha",
+   "date": "2026-12-01",
+   "url": "https://seekingalpha.com/news/4677231-shopify-reports-black-friday-gmv-was-up-more-than-20",
+   "page": "bai-viet/shopify-black-friday-2026-76-ty-usd-ai-mua-ho-tang-33-lan.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/shopify-black-friday-2026-76-ty-usd-ai-mua-ho-tang-33-lan.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Shopify Black Friday 2026: nhà bán đạt 7,6 tỷ USD toàn cầu ngày 27/11/2026, tăng 21% (+23% theo tiền tệ không đổi), đỉnh 6,8 triệu USD/phút lúc 12:01 ET, giỏ trung bình 120,09 USD (Shopify qua Seeking Alpha 28/11/2026); AI mua hộ tăng 3,3 lần, lưu lượng từ AI tăng 5,7 lần; tổng BFCM 2026 dự kiến công bố ngày 01–02/12/2026."
+  }
 ],
  "lots": [
    {
