@@ -93,6 +93,7 @@
    articles-cong-nghe-2026-11-28 adds 4 Cong nghe articles (28/11/2026, Saturday): 1 seasonal keyword #10/10 VONG 2 'xac thuc VNeID ban hang online' (GOC MOI so voi vong 1 18/11: 3 MOC THOI HAN — ND 320/2026 han 31/12/2026, ND 248/2026 san phai xac thuc tu 01/01/2027, Luat Dinh danh thong qua 20/11/2026 hieu luc 01/07/2027; han noi bo 21/12/2026; doanhnhanplus 24/11/2026 + noahwiseinsight 26/11/2026) + 1 theme Sat 'AI thu do ao thoi trang cong so' (Daydream Agent 17/11/2026: 1 anh thu ca tu do, 10.000+ thuong hieu, 2 trieu nguoi dung tu 6/2025) + 2 news ('AI mua ho Black Friday': don AI dat tang 109 lan, 230 USD/don, Muse 52% — Forter live 27/11/2026; 'TikTok Shop Black Friday 550 trieu USD/tuan': beauty 172,8 trieu USD, affiliate 80,1% — TokConnect 27/11/2026; Shopee 12.12 mo ban 25-26/11/2026). SEO V2 (title suffix + link boxes). Total 866 articles (node) / 865 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-cong-nghe-2026-11-29 adds 4 Cong nghe articles (29/11/2026, Sunday): 1 seasonal keyword #1/10 VONG 3 'AI livestream ban hang Tet' (GOC MOI so voi vong 1 13/11 '100.000 goi AI het trong 30 phut' + vong 2 19/11 'ai chiu trach nhiem': BANG GIA THUE MC AI — mien phi toi 31/12/2026, 499-1.299 NDT/thang, bang 1/10 MC that; 9 trieu gio live 12-30/10/2026; 11st MC AI dan live my pham Missha 02/11/2026; GRA.world) + 3 news ('Shopify chargeback don AI' — changelog 25/11/2026 + PYMNTS 27/11/2026; 'Gemini so gia trong moi app' — Android Authority 25/11/2026; 'Target Cyber Monday' — thong cao 27/11/2026, my pham giam 30%). SEO V2 (title suffix + link boxes). Total 909 articles (node) / 908 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-cong-nghe-2026-11-30 adds 4 Cong nghe articles (30/11/2026, Monday): 1 seasonal keyword #2/10 VONG 3 'livestream ban hang bang AI 2026' (GOC MOI so voi vong 1 14/11 '14 phong vuot 100 trieu NDT' + vong 2 20/11 '9 trieu gio live': BANG GIA MC AI vs MC THAT — AI 0,09-0,29 USD/phut, nguoi 0,42-1,08 USD/phut (Accesstrade Vietnam 2026); live 18 gio lien tuc; Taobao ca dem sau 1h sang khong tra loi duoc doi tra/chat lieu (HotNews 12/11/2026)) + 3 news ('Quang cao Meta thang 11' — 5 thay doi: bo chon vi tri thu cong, Andromeda/GEM/GenRec 28/10/2026, bao cao tung mau quang cao, video AI tu anh tinh, Ads MCP; DO Digital Marketing cap nhat 29/11/2026; 'TikTok Shop Post-view Search' — gan 5 tu khoa + 20 san pham duoi video creator, 91% nhan dien, Seller University cap nhat 27/11/2026, PPC Land 29/11/2026; 'TikTok Shop Virtual Bundles' — mo cho moi seller My 26/11/2026, 2 duong tao moi/chuyen doi, nguong dong mua 55,8%; NoahWiseInsight 27/11/2026). SEO V2 (title suffix + link boxes). Total 942 articles (node) / 941 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
+   articles-cong-nghe-2026-12-01 adds 4 Cong nghe articles (01/12/2026, Tuesday): 1 seasonal keyword #3/10 VONG 3 'cach lam video AI sale cuoi nam' (GOC MOI so voi vong 1 14/11 '20 video 384 USD' + vong 2 21/11 'bang gia 10 cong cu + deal BF + quy trinh Vmake': 3 MAU VIDEO sau Cyber Monday — teaser 15s, video dan vao live 30-45s, video tra loi 5 cau hoi; luu luong AI tang gap doi tuan 24-30/11/2026, khach qua AI chi hon 20%/luot (Salesforce 30/11/2026); BF 13,1 ty USD +11,1%, CM du bao 15,1 ty USD (Adobe 30/11/2026); Post-view Search 27/11/2026) + 3 news ('AI mua ho Cyber Week' — don AI tang 113 lan 26-29/11/2026, Grok 20% vuot ChatGPT 18%, Muse 53%, don TB 225 USD vs 99 USD (Forter qua Dataconomy 30/11/2026); Accertify: agent cham 55% nha ban nhung duoi 1% don, 8% de agent mua, 73% chua san sang dua the; Visa truot 43% bai kiem tra (CoinDesk + Impresivai 27-30/11/2026); 'TikTok Shop 30/11' — dau gia live 1 USD phi 3% toi 01/12/2026, carousel an khoi ho so, creator moi Anh 3 video/ngay 30 ngay dau, Auto-post ve Content Hub (Kolvant 30/11/2026, Seller University cap nhat 26-27/11/2026); 'Ban hang qua ChatGPT' — Instant Checkout ra 29/09/2025, thu hep 3/2026, chi Shopify ban sang My mua trong chat, catalog Shopify/Etsy tich hop san, shop khac dang ky cho (hireeli.io cap nhat 30/11/2026)). SEO V2 (title suffix + link boxes). Total 990 articles (node) / 988 bai-viet pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-dong-tien-2026-11-26 adds 4 Dong tien articles (26/11/2026, Thursday): 1 seasonal keyword #4 VONG 2 'doanh thu Double 12' (deep, goc MOI so voi vong 1 16/11 'don song sale cuoi nam': ngay ban chay nhat KHONG phai 12.12 ma la 13/12 — D+1 GMV gap 1,67 lan ngay thuong (Ecomobi/Kalodata, 07/11/2026); thang 11-12/2025 40,86 nghin ty = 23,2% ca nam; AOV ngay sale +21-31% nhung so don chung; 12/12 la Ngay TMDT quoc gia (Nghi dinh 248, 30/06/2026); bang tinh lai lo theo phi san VN — giam 20% la lo 21.000d/don) + 2 theme tuan Thu Nam 26/11 'thi truong thuc pham chuc nang' (A2: ban TPCN lai bao nhieu 1 don — lo collagen 300k con lai 42k (14%), giam 30% lo 7,5k/don; phi san 14% + 6% + 3.000d; NĐ 46/2026 hieu luc 16/04/2026; A3: thuc pham bo sung ban chay nhat TikTok Shop My — 784 trieu USD, 52 tuan toi 02/2026, NielsenIQ 23/06/2026; Toplux Magnesium 14,23 trieu USD quy 2/2026) + 1 news 26/11 (gia vang SJC mat moc 135 trieu, ve 129,1-134,1 trieu, giam 900.000d; the gioi 3.588 USD, chenh ~21,44 trieu). SEO V2 (title suffix + link boxes). Total 784 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-dong-tien-2026-11-28 adds 4 Dong tien articles (28/11/2026, Saturday): 1 seasonal keyword #6 VONG 2 'kiem tien an Tet bang livestream' (deep, goc MOI so voi vong 1 18/11 '5 cach cho mau moi, bang thu nhap, lich 2 thang, von, 3 sai lam, checklist 7 ngay': TINH TIEN THEO PHIEN SAU BLACK FRIDAY — Adobe qua Reuters 27/11/2026: 9,7 ty USD toi 18h30 ET, +12,8%, ca ngay du kien 13-13,4 ty USD; Thanksgiving 7,1 ty USD, +10,4%; 5 ngay 47,5 ty USD, +7,4%; Salesforce My 18,7 ty USD, +4%; 2 dot song con lai: 12.12 (con 14 ngay, dang ky TikTok Shop het 25/11/2026) va Tet 06/02/2027 (con 70 ngay); bang tinh 3 moc GMV phien 50/150/300 trieu dong theo hoa hong 13,02% (MS Growth Lab 10/2026) + luong gio My 25-100 USD/gio; checklist 7 ngay 28/11-05/12/2026) + 2 theme tuan Thu Bay 28/11 'thi truong thoi trang van phong nam nu' (A2: dong phuc — cho thue dong phuc toan cau 18,4 ty USD 2026, Cintas 8,62 ty USD nam tai chinh 2026 (+8,1%), quy 1 nam tai chinh 2027 cho thue 2,29 ty USD (ket thuc 31/08/2026, SEC 10-Q); A3: do cong so secondhand — ThredUp 2026 (GlobalData, 02/04/2026): do cu toan cau 257 ty USD 2025 -> 393 ty USD 2030, CAGR ~9%, My 78,8 ty USD vao 2030; 59% nguoi tieu dung mua do cu nam 2025; tu do van phong 20 trieu ban lai 6-10 trieu) + 1 news 28/11 (mua truoc tra sau Black Friday: Adobe 807 trieu USD ngay 27/11, 1,09 ty USD Cyber Monday, 21,3 ty USD ca mua (+6,6%); the tin dung lai 22,36% (Fed Q3/2026), phi tre Klarna toi 7 USD, Afterpay toi 8 USD; tivi 700 USD tra toi thieu thanh 884,04 USD sau 2 nam 2 thang (Payney)). SEO V2 (title suffix + link boxes). Total 878 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
    articles-dong-tien-2026-11-29 adds 4 Dong tien articles (29/11/2026, Sunday): 1 seasonal keyword #7 VONG 2 'thu hoi von xa kho cuoi nam' (deep, goc MOI so voi vong 1 19/11 'bang tinh gia hoa von theo phi san': TINH THU HOI SAU BLACK FRIDAY — Adobe qua Reuters 28/11/2026: BF online 13,1 ty USD +11,1%, vuot du bao 12,9 ty USD; 4 tuan 29/11-27/12/2026, bang giam gia 0-50% theo phi san) + 2 theme tuan Chu Nhat 29/11 'thi truong my pham' (A2: K-beauty 13,65 ty USD toi 19/11/2026 +34,6%, My 5,69 ty USD vuot Trung Quoc lan dau sau 22 nam (Korea Customs Service 25/11/2026); A3: my pham TikTok Shop My Black Friday — serum medicube 71.141 chai/7 ngay toi 28/11/2026, top 20 my pham 659.220 chai (Deviantly); TokConnect my pham 172,8 trieu USD/7 ngay, affiliate 80,1%) + 1 news 28/11 (gia vang hoi 3.653 USD, +3,25%/tuan — tuan tang dau tien sau 3 tuan; day 3.426,35 USD ngay 25/11/2026; Fed hop 08-09/12/2026, 96% dat cuoc tang 25 diem (Reuters qua Kitco 27/11/2026)). SEO V2. Total 925 pages (grep). Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).
@@ -22418,6 +22419,54 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Mô hình live medicube (cuối tuần Black Friday 28–29/11/2026): 322.090 đơn, 27,11 triệu USD, tăng 57% so với ngày thường; top 20 sản phẩm 257.513 đơn, tăng 18%; live chiếm 19% doanh thu medicube (10,95 triệu USD/30 ngày); phiên live top của mikaylanogueira 472.000 USD trong 3 giờ. Mô hình: live marathon 12 giờ + xe hồng + bộ sản phẩm 87,10 USD + creator bán hộ."
+  },
+  {
+   "title": "Cách làm video AI sale cuối năm: 3 mẫu chốt đơn 12.12",
+   "cat": "Công nghệ",
+   "source": "compuserve.com",
+   "date": "2026-12-01",
+   "url": "https://www.compuserve.com/pf/story/0001/20261130/6178b8387c827d72244cf754093a5424",
+   "page": "bai-viet/cach-lam-video-ai-sale-cuoi-nam-3-mau-video-chot-don-12-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cach-lam-video-ai-sale-cuoi-nam-3-mau-video-chot-don-12-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Cách làm video AI sale cuối năm sau Cyber Monday 30/11/2026: 3 mẫu video — teaser 15 giây, video dẫn vào live 30–45 giây, video trả lời 5 câu hỏi — mỗi mẫu gắn 5 từ khóa tìm kiếm và 20 sản phẩm (Post-view Search, cập nhật 27/11/2026), vì lưu lượng từ AI đã tăng gấp đôi tuần 24–30/11/2026 (Salesforce)."
+  },
+  {
+   "title": "AI mua hộ Cyber Week: Grok vượt ChatGPT, vẫn dưới 1% đơn",
+   "cat": "Công nghệ",
+   "source": "dataconomy.com",
+   "date": "2026-12-01",
+   "url": "https://dataconomy.com/2026/11/30/grok-edges-chatgpt-in-cyber-week-ai-shopping-orders/",
+   "page": "bai-viet/ai-mua-ho-cyber-week-grok-vuot-chatgpt-duoi-1-phan-tram-don.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/ai-mua-ho-cyber-week-grok-vuot-chatgpt-duoi-1-phan-tram-don.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "AI mua hộ Cyber Week 26–29/11/2026: đơn AI tăng 113 lần so với 2025 (Forter, 30/11/2026), Grok 20% vượt ChatGPT 18%, Muse 53%, đơn trung bình 225 USD so với 99 USD; nhưng Accertify cho biết agent chỉ làm dưới 1% tổng đơn dù chạm 55% nhà bán, và 73% người mua chưa sẵn sàng đưa thẻ cho agent."
+  },
+  {
+   "title": "TikTok Shop 30/11: đấu giá live phí 3%, carousel ẩn hồ sơ",
+   "cat": "Công nghệ",
+   "source": "kolvant.com",
+   "date": "2026-12-01",
+   "url": "https://kolvant.com/news/tiktok-shop-news-nov-30-2026/",
+   "page": "bai-viet/tiktok-shop-30-11-dau-gia-live-phi-3-den-1-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tiktok-shop-30-11-dau-gia-live-phi-3-den-1-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "TikTok Shop 30/11/2026: đấu giá live từ 1 USD chỉ còn phí 3–5% tới hết 01/12/2026 (chính sách cập nhật 27/11/2026); carousel mua sắm ẩn khỏi hồ sơ (27/11/2026); creator affiliate mới ở Anh giới hạn 3 video/ngày trong 30 ngày đầu (26/11/2026); Auto-post về Content Hub và quy tắc in nhãn Shipped via Platform (27/11/2026)."
+  },
+  {
+   "title": "Bán hàng qua ChatGPT: không mua trong chat, shop làm gì?",
+   "cat": "Công nghệ",
+   "source": "hireeli.io",
+   "date": "2026-12-01",
+   "url": "https://www.hireeli.io/chatgpt-instant-checkout",
+   "page": "bai-viet/ban-hang-qua-chatgpt-khong-mua-trong-chat-shop-lam-gi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/ban-hang-qua-chatgpt-khong-mua-trong-chat-shop-lam-gi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Bán hàng qua ChatGPT: Instant Checkout ra mắt 29/09/2025 đã thu hẹp từ tháng 3/2026 — khách mua trên web/app của shop, chỉ shop Shopify bán sang Mỹ mới chốt đơn trong chat (hireeli.io, cập nhật 30/11/2026); catalog Shopify/Etsy đã tích hợp sẵn, shop khác đăng ký chờ tại chatgpt.com/merchants, không phí OpenAI."
   }
 ],
  "lots": [
