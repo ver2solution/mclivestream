@@ -1,0 +1,60 @@
+name: Deploy articles-thi-truong-2026-12-01 (4 bai)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-thi-truong-0112.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-thi-truong-0112:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          test "$(grep -c '"page": "bai-viet/' js/data.js)"   = "988" || (echo "BASE DOI: data.js khong con 988 bai-viet page - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)"   = "1014" || (echo "BASE DOI: sitemap khong con 1014 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip thi-truong-0112 package
+        run: |
+          unzip -o mclivestream-thi-truong-0112-deploy.zip
+          echo "--- verify thi-truong-0112 (4 bai moi) ---"
+          for slug in thi-truong-qua-tet-2026-mua-trong-grand-sale-tu-1-12 black-friday-viet-nam-2026-amazon-tang-4-phan-tram-sau-cyber-monday thi-truong-tet-2026-grand-sale-giam-toi-100-phan-tram-tu-1-12 thi-truong-livestream-viet-nam-1111-tang-111-phan-tram; do
+            test -f "bai-viet/$slug.html" || (echo "THIEU bai-viet/$slug.html"; exit 1)
+            test -f "images/bai-viet/$slug.jpg" || (echo "THIEU images/bai-viet/$slug.jpg"; exit 1)
+            test -f "images/bai-viet/$slug-og.jpg" || (echo "THIEU images/bai-viet/$slug-og.jpg"; exit 1)
+            grep -qF "bai-viet/$slug.html" js/data.js || (echo "THIEU $slug trong data.js"; exit 1)
+            grep -qF "<loc>https://vieclamlivestream.online/bai-viet/$slug.html</loc>" sitemap.xml || (echo "THIEU $slug trong sitemap"; exit 1)
+          done
+          echo "--- verify lead 4 bai moi ---"
+          grep -qF "Thị trường quà Tết 2026 bước vào cửa sổ mua sắm lớn nhất từ hôm nay, ngày 01/12/2026" bai-viet/thi-truong-qua-tet-2026-mua-trong-grand-sale-tu-1-12.html || (echo "LEAD SAI bai thi-truong-qua-tet"; exit 1)
+          grep -qF "Black Friday Việt Nam 2026 nhìn từ nước Mỹ cho thấy một mùa sale cuối năm đang vượt mọi dự báo" bai-viet/black-friday-viet-nam-2026-amazon-tang-4-phan-tram-sau-cyber-monday.html || (echo "LEAD SAI bai black-friday-viet-nam-amazon"; exit 1)
+          grep -qF "Thị trường Tết 2026 mở màn bằng đợt giảm giá lớn nhất năm từ hôm nay, ngày 01/12/2026" bai-viet/thi-truong-tet-2026-grand-sale-giam-toi-100-phan-tram-tu-1-12.html || (echo "LEAD SAI bai thi-truong-tet-grand-sale"; exit 1)
+          grep -qF "Thị trường livestream Việt Nam vừa trải qua ngày 11.11 tăng trưởng mạnh" bai-viet/thi-truong-livestream-viet-nam-1111-tang-111-phan-tram.html || (echo "LEAD SAI bai thi-truong-livestream-1111"; exit 1)
+          echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
+          echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '<loc>' sitemap.xml)"  = "1018" || (echo "SAI TONG sitemap, phai 1018"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)"  = "992" || (echo "SAI TONG data.js, phai 992 bai-viet page"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-thi-truong-0112-deploy.zip || rm -f mclivestream-thi-truong-0112-deploy.zip
+          git add bai-viet images js/data.js sitemap.xml
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy articles-thi-truong-2026-12-01: 4 bai (thi-truong-qua-tet-2026-mua-trong-grand-sale-tu-1-12 black-friday-viet-nam-2026-amazon-tang-4-phan-tram-sau-cyber-monday thi-truong-tet-2026-grand-sale-giam-toi-100-phan-tram-tu-1-12 thi-truong-livestream-viet-nam-1111-tang-111-phan-tram)"
+            git pull --rebase origin main || (echo "REBASE THAT BAI - co cron khac push chen, DUNG LAI de rebuild"; exit 1)
+            git push
+          fi
