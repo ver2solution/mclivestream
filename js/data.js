@@ -22279,6 +22279,50 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "medicube US Store thu khoảng 697 tỷ đồng trong 2 ngày Black Friday trên TikTok Shop Mỹ. Xem ngay top 20 bán chạy và checklist nhập hàng cho shop Việt."
   },
+  {
+   "title": "Việc làm livestream part time Tết: chốt ca sau 12.12",
+   "cat": "Việc Làm",
+   "source": "KolVant + NoahWiseInsight",
+   "date": "2026-12-01",
+   "url": "https://vieclamlivestream.online/bai-viet/viec-lam-livestream-part-time-tet-chot-ca-sau-12-12.html",
+   "page": "bai-viet/viec-lam-livestream-part-time-tet-chot-ca-sau-12-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/viec-lam-livestream-part-time-tet-chot-ca-sau-12-12.jpg",
+   "pinned": false,
+   "takeaway": "Ca live part time Tết năm nay chia 2 đợt: 12.12 từ 3–15/12/2026 và Tết tới 6/02/2027. Ca đáng nhận nhất là ca tối 13/12 — ngày bán mạnh nhất mùa 12.12 năm 2025. Chốt ca 12.12 trước 6/12/2026, chốt ca Tết trước 20/12/2026, hỏi đủ 5 điều trước khi nhận ca."
+  },
+  {
+   "title": "Host live Mỹ tuyển gấp sau Black Friday: 18,50–35 USD/giờ",
+   "cat": "Việc Làm",
+   "source": "Backstage + Workable",
+   "date": "2026-12-01",
+   "url": "https://vieclamlivestream.online/bai-viet/host-live-my-tuyen-gap-sau-black-friday-1850-35-usd-gio.html",
+   "page": "bai-viet/host-live-my-tuyen-gap-sau-black-friday-1850-35-usd-gio.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/host-live-my-tuyen-gap-sau-black-friday-1850-35-usd-gio.jpg",
+   "pinned": false,
+   "takeaway": "Host live Mỹ vẫn tuyển gấp sau Black Friday vì mùa mua sắm kéo dài tới cuối tháng 12/2026: 3 tin tuyển còn hạn, lương 18,50–40 USD/giờ. Tin Center hết hạn sớm nhất, ngày 4/12/2026 — mẫu đã ở Mỹ nên nộp ngay, mẫu ở Việt Nam dùng thang lương này để đàm phán với shop Việt."
+  },
+  {
+   "title": "TikTok Shop 11.11: GMV gấp 1,9 lần, mẫu live 12.12 học gì",
+   "cat": "Việc Làm",
+   "source": "NoahWiseInsight + 126Insights",
+   "date": "2026-12-01",
+   "url": "https://vieclamlivestream.online/bai-viet/tiktok-shop-11-11-gmv-gap-19-lan-mau-live-12-12-hoc-gi.html",
+   "page": "bai-viet/tiktok-shop-11-11-gmv-gap-19-lan-mau-live-12-12-hoc-gi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tiktok-shop-11-11-gmv-gap-19-lan-mau-live-12-12-hoc-gi.jpg",
+   "pinned": false,
+   "takeaway": "TikTok Shop Đông Nam Á chốt 11.11 với GMV gấp 1,9 lần và 220 triệu lượt xem live ngày 11/11/2026. Mẫu live 12.12 nên giữ ca tối 13/12 — ngày bán mạnh nhất năm 2025 — tận dụng cửa sổ 13 ngày của Việt Nam và đăng 1 video ngắn mỗi ngày để dẫn người xem vào live."
+  },
+  {
+   "title": "Tuyển idol Douyin không cần kinh nghiệm: 4 dấu hiệu",
+   "cat": "Việc Làm",
+   "source": "Threads + GoCNTrade",
+   "date": "2026-12-01",
+   "url": "https://vieclamlivestream.online/bai-viet/tuyen-idol-douyin-khong-can-kinh-nghiem-4-dau-hieu-tin-that.html",
+   "page": "bai-viet/tuyen-idol-douyin-khong-can-kinh-nghiem-4-dau-hieu-tin-that.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tuyen-idol-douyin-khong-can-kinh-nghiem-4-dau-hieu-tin-that.jpg",
+   "pinned": false,
+   "takeaway": "Tin tuyển idol Douyin xuất hiện dày ngày 30/11/2026 vì Douyin chiếm 33,9% thị phần live Trung Quốc và Double 12 đang tới — nhu cầu là thật, nhưng tin tuyển nào cũng phải kiểm tra 4 dấu hiệu: lương cứng, cách chia tiền, hợp đồng và địa điểm, mô tả công việc. Không lương cứng, không hợp đồng, thu phí thì bỏ qua."
+  },
 ],
  "lots": [
    {
