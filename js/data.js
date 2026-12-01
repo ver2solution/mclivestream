@@ -22323,6 +22323,54 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Tin tuyển idol Douyin xuất hiện dày ngày 30/11/2026 vì Douyin chiếm 33,9% thị phần live Trung Quốc và Double 12 đang tới — nhu cầu là thật, nhưng tin tuyển nào cũng phải kiểm tra 4 dấu hiệu: lương cứng, cách chia tiền, hợp đồng và địa điểm, mô tả công việc. Không lương cứng, không hợp đồng, thu phí thì bỏ qua."
   },
+  {
+   "title": "Livestream bán hàng Giáng sinh: live từ phố Oxford",
+   "cat": "Livestream",
+   "source": "ChannelX",
+   "date": "2026-12-01",
+   "url": "https://channelx.world/2026/11/tiktok-shop-super-tech-week-on-oxford-street/",
+   "page": "bai-viet/livestream-ban-hang-giang-sinh-live-tu-pho-oxford-tiktok-shop.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/livestream-ban-hang-giang-sinh-live-tu-pho-oxford-tiktok-shop.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Livestream bán hàng Giáng sinh vòng 3: TikTok Shop live thẳng từ cửa hàng thật trên phố Oxford, London, 30/11–06/12/2026, mỗi ngày 1 thương hiệu điện tử, khách quét QR mua ngay (ChannelX 30/11/2026); 53% Gen Z Anh dự định mua trên TikTok Shop dịp lễ, bài #BlackFriday tăng 111% (ChannelX 25/11/2026); 61% shop nhỏ Anh kiếm trong 1 phiên live nhiều hơn cả tuần bán thường (báo cáo TikTok Shop UK 12/11/2026)."
+  },
+  {
+   "title": "Top 20 TikTok Shop Mỹ: 257.513 đơn, Comfrt tăng 245%",
+   "cat": "Livestream",
+   "source": "Deviantly",
+   "date": "2026-12-01",
+   "url": "https://deviantly.ai/trending/events/black-friday/2026",
+   "page": "bai-viet/top-20-tiktok-shop-my-257513-don-comfrt-tang-245-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/top-20-tiktok-shop-my-257513-don-comfrt-tang-245-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Top 20 TikTok Shop Mỹ cuối tuần Black Friday 28–29/11/2026: 257.513 đơn, tăng 18%, ước tính 8,58 triệu USD (Deviantly, tới 09:00 UTC 30/11/2026); Comfrt tăng 245% với 126.329 đơn, ước tính 9,60 triệu USD; kem mắt Dr.Melaxin tăng nhanh nhất +148%; medicube vẫn số 1 với 322.090 đơn, ước tính 27,11 triệu USD, tăng 57%."
+  },
+  {
+   "title": "TikTok Shop 12.12: live vàng 20h, 12 host mỗi tối",
+   "cat": "Livestream",
+   "source": "TikTok Shop Philippines",
+   "date": "2026-12-01",
+   "url": "https://www.instagram.com/reel/DgVIyrEA3uY/",
+   "page": "bai-viet/tiktok-shop-12-12-live-golden-8pm-12-host-moi-toi-20h.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tiktok-shop-12-12-live-golden-8pm-12-host-moi-toi-20h.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "TikTok Shop 12.12: “live vàng 20h” 03–13/12/2026, 20h–22h mỗi tối, 12 host mỗi tối, giảm tới 90%, tổng giải thưởng 1.212.000 peso (TikTok Shop Philippines, Instagram 29–30/11/2026); Shopee Philippines Mega Pamasko 30/11–12/12/2026 giải tới 2.000.000 peso; Shopee Singapore mở 11/12 20h — shop Việt còn 11 ngày để chuẩn bị."
+  },
+  {
+   "title": "Whatnot Black Friday: MrBeast tặng 100 xe, Kai Cenat 100 PS5",
+   "cat": "Livestream",
+   "source": "Whatnot",
+   "date": "2026-12-01",
+   "url": "https://blog.teamwhatnot.com/unitedstates/blackfridayweekendlive",
+   "page": "bai-viet/whatnot-black-friday-mrbeast-tang-100-xe-kai-cenat-100-ps5.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/whatnot-black-friday-mrbeast-tang-100-xe-kai-cenat-100-ps5.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Whatnot Black Friday: “Black Friday Weekend Live” 27–30/11/2026 — Kai Cenat tặng 100 PS5 + 100 GTA VI đêm 27/11, MrBeast tặng 100 xe chiều 29/11, tới 1 triệu USD thẻ quà cho gần 10.000 shop nhỏ, hoa hồng 0% ngày 27/11 (Whatnot blog 17/11/2026); tiền lệ 1 lần tặng Lamborghini thu 554.631 lượt đăng ký; TikTok Shop bán hơn 500 triệu USD dịp Black Friday 2025."
+  },
 ],
  "lots": [
    {
