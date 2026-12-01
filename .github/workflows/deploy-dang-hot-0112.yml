@@ -1,0 +1,52 @@
+name: Deploy articles-dang-hot-2026-12-01 (4 bai)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-dang-hot-0112.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-dang-hot-0112:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1004" || (echo "BASE DOI: data.js khong con 1004 bai-viet page - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "1030" || (echo "BASE DOI: sitemap khong con 1030 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip dang-hot-0112 package
+        run: |
+          unzip -o mclivestream-dang-hot-0112-deploy.zip
+          echo "--- verify dang-hot-0112 (4 bai moi) ---"
+          for slug in hang-ton-kho-gia-re-4-kenh-xa-sau-cyber-monday tiktok-shop-holiday-haul-sale-cuoi-nam-tu-02-12 lazada-12-12-sale-8-14-thang-12-khung-gio-vang shopify-black-friday-2026-76-ty-usd-ai-mua-ho-tang-33-lan; do
+            test -f "bai-viet/$slug.html" || (echo "THIEU bai-viet/$slug.html"; exit 1)
+            test -f "images/bai-viet/$slug.jpg" || (echo "THIEU images/bai-viet/$slug.jpg"; exit 1)
+            test -f "images/bai-viet/$slug-og.jpg" || (echo "THIEU images/bai-viet/$slug-og.jpg"; exit 1)
+            grep -qF "bai-viet/$slug.html" js/data.js || (echo "THIEU $slug trong data.js"; exit 1)
+            grep -qF "<loc>https://vieclamlivestream.online/bai-viet/$slug.html</loc>" sitemap.xml || (echo "THIEU $slug trong sitemap"; exit 1)
+          done
+          echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
+          echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '<loc>' sitemap.xml)" = "1034" || (echo "SAI TONG sitemap, phai 1034"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1008" || (echo "SAI TONG data.js, phai 1008 bai-viet page"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-dang-hot-0112-deploy.zip || rm -f mclivestream-dang-hot-0112-deploy.zip
+          git add bai-viet images js/data.js sitemap.xml
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy articles-dang-hot-2026-12-01: 4 bai moi (SEO V2)"
+            git push
+          fi
