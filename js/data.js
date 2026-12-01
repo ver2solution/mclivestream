@@ -22371,6 +22371,54 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Whatnot Black Friday: “Black Friday Weekend Live” 27–30/11/2026 — Kai Cenat tặng 100 PS5 + 100 GTA VI đêm 27/11, MrBeast tặng 100 xe chiều 29/11, tới 1 triệu USD thẻ quà cho gần 10.000 shop nhỏ, hoa hồng 0% ngày 27/11 (Whatnot blog 17/11/2026); tiền lệ 1 lần tặng Lamborghini thu 554.631 lượt đăng ký; TikTok Shop bán hơn 500 triệu USD dịp Black Friday 2025."
   },
+  {
+   "title": "Tổng kết năm shop online 2026: 442.000 tỷ đồng",
+   "cat": "Phân tích",
+   "source": "deepsfinance",
+   "date": "2026-12-01",
+   "url": "https://deepsfinance.com/en/news/340318390055621341",
+   "page": "bai-viet/tong-ket-nam-shop-online-2026-442000-ty-dong.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tong-ket-nam-shop-online-2026-442000-ty-dong.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Tổng kết năm shop online 2026 (vòng 2, 01/12/2026): 9 tháng đầu năm, 4 sàn Việt đạt 442.000 tỷ đồng (+44,47%); thương mại điện tử Việt Nam đạt 32 tỷ USD (+22%) theo Google, Temasek và Bain; TikTok Shop thu hẹp khoảng cách với Shopee còn 1,7 điểm trong quý 3; TP.HCM kích cầu cuối năm 32.392 tỷ đồng; shop còn 11 ngày tới sale 12.12 và 67 ngày tới Tết."
+  },
+  {
+   "title": "Cyber Monday 2026: 8,7 tỷ USD lúc 17h, AI tăng 88%",
+   "cat": "Phân tích",
+   "source": "Reuters",
+   "date": "2026-12-01",
+   "url": "https://www.devdiscourse.com/article/international/4014301-cyber-monday-sales-reach-up-to-156-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets",
+   "page": "bai-viet/cyber-monday-2026-87-ty-usd-luc-17h-ai-tang-88-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cyber-monday-2026-87-ty-usd-luc-17h-ai-tang-88-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Cyber Monday 2026 (số thực giữa ngày, 30/11/2026): 8,7 tỷ USD lúc 17h giờ miền Đông, tăng 8,7% so với năm 2025; Adobe nâng dự báo cả ngày lên 15,2–15,6 tỷ USD; 5 ngày Cyber Week dự báo tới 48,6 tỷ USD; lưu lượng AI tới web bán lẻ tăng 88%; mua trước trả sau 1,09 tỷ USD."
+  },
+  {
+   "title": "Tâm lý chờ sale: 89,5% khách so giá trước khi mua",
+   "cat": "Phân tích",
+   "source": "deepsfinance",
+   "date": "2026-12-01",
+   "url": "https://deepsfinance.com/en/news/91379750336307939",
+   "page": "bai-viet/tam-ly-cho-sale-895-phan-tram-khach-so-gia-truoc-khi-mua.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tam-ly-cho-sale-895-phan-tram-khach-so-gia-truoc-khi-mua.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Tâm lý chờ sale (01/12/2026): 89,5% khách Việt so giá trước khi mua, 39,5% trì hoãn chờ khuyến mãi (Vietnam Report 2026); khách Mỹ mua đồ thiết yếu tăng 503% trong Black Friday 27/11/2026; top 20 sản phẩm TikTok Shop Mỹ tăng 18% so với ngày thường cuối tuần 28–29/11/2026. Shop dùng tâm lý chờ sale bằng deal thật, đếm ngược thật và tồn kho thật — không bịa “chỉ còn 2 chiếc”."
+  },
+  {
+   "title": "Mô hình live medicube: 27,11 triệu USD cuối tuần",
+   "cat": "Phân tích",
+   "source": "Deviantly",
+   "date": "2026-12-01",
+   "url": "https://deviantly.ai/trending/events/black-friday/2026",
+   "page": "bai-viet/mo-hinh-live-medicube-2711-trieu-usd-cuoi-tuan-black-friday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/mo-hinh-live-medicube-2711-trieu-usd-cuoi-tuan-black-friday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mô hình live medicube (cuối tuần Black Friday 28–29/11/2026): 322.090 đơn, 27,11 triệu USD, tăng 57% so với ngày thường; top 20 sản phẩm 257.513 đơn, tăng 18%; live chiếm 19% doanh thu medicube (10,95 triệu USD/30 ngày); phiên live top của mikaylanogueira 472.000 USD trong 3 giờ. Mô hình: live marathon 12 giờ + xe hồng + bộ sản phẩm 87,10 USD + creator bán hộ."
+  }
 ],
  "lots": [
    {
