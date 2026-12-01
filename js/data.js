@@ -22467,6 +22467,54 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Bán hàng qua ChatGPT: Instant Checkout ra mắt 29/09/2025 đã thu hẹp từ tháng 3/2026 — khách mua trên web/app của shop, chỉ shop Shopify bán sang Mỹ mới chốt đơn trong chat (hireeli.io, cập nhật 30/11/2026); catalog Shopify/Etsy đã tích hợp sẵn, shop khác đăng ký chờ tại chatgpt.com/merchants, không phí OpenAI."
+  },
+  {
+   "title": "Thị trường quà Tết 2026: mua trong Grand Sale từ 1/12",
+   "cat": "Thị trường",
+   "source": "FastMoss",
+   "date": "2026-12-01",
+   "url": "https://www.fastmoss.com/blog/tiktok-shop-black-friday-best-sellers-2026/",
+   "page": "bai-viet/thi-truong-qua-tet-2026-mua-trong-grand-sale-tu-1-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thi-truong-qua-tet-2026-mua-trong-grand-sale-tu-1-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thị trường quà Tết 2026: Vietnam Grand Sale mở từ 01/12/2026 tới 05/01/2027, giảm tối đa 100% (Quyết định 2210/QĐ-BCT, 10/09/2026); thẻ quà số DoorDash bán 74.159 cái trong 7 ngày tới 28/11/2026, đứng đầu TikTok Shop Mỹ (FastMoss, 29/11/2026); 47% người Mỹ muốn nhận thẻ quà (NRF); chốt đơn hàng đặt làm trước 10/12/2026, giao xong trước 04/02/2027."
+  },
+  {
+   "title": "Black Friday Việt Nam 2026: Amazon tăng 4% sau Cyber Monday",
+   "cat": "Thị trường",
+   "source": "Stock Report",
+   "date": "2026-12-01",
+   "url": "https://www.stockreport.com/2026/11/29/amazons-black-friday-gains-are-real-do-they-last/",
+   "page": "bai-viet/black-friday-viet-nam-2026-amazon-tang-4-phan-tram-sau-cyber-monday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/black-friday-viet-nam-2026-amazon-tang-4-phan-tram-sau-cyber-monday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Black Friday Việt Nam 2026: cổ phiếu Amazon tăng 3,96% lên 254,12 USD phiên 28/11/2026, lấy lại mức giảm 3,12% ngày thứ Tư (Stock Report, 29/11/2026); Black Friday online Mỹ đạt 13–13,4 tỷ USD, vượt dự báo 12,9 tỷ USD (Adobe); MacBook Air M5 giảm 400 USD, AirPods Pro 3 còn 149 USD; Amazon dự báo quý 4 đạt 240–247 tỷ USD."
+  },
+  {
+   "title": "Thị trường Tết 2026: Grand Sale giảm tới 100% từ 1/12",
+   "cat": "Thị trường",
+   "source": "Báo Công Thương",
+   "date": "2026-12-01",
+   "url": "https://congthuong.vn/da-nang-san-sang-cho-mua-khuyen-mai-cuoi-nam-482972.html",
+   "page": "bai-viet/thi-truong-tet-2026-grand-sale-giam-toi-100-phan-tram-tu-1-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thi-truong-tet-2026-grand-sale-giam-toi-100-phan-tram-tu-1-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thị trường Tết 2026: Vietnam Grand Sale từ 01/12/2026 tới 05/01/2027 trên toàn quốc, giảm tối đa 100% (Quyết định 2210/QĐ-BCT, 10/09/2026); mức giảm thông thường tối đa 50% theo Thông tư 39/2025/TT-BCT; Hà Nội Midnight Sale 26–30/11/2026 có hơn 200 điểm bán; Coopmart Đà Nẵng giảm tới 100% từ 01–08/12/2026."
+  },
+  {
+   "title": "Thị trường livestream Việt Nam: 11.11 tăng 111%",
+   "cat": "Thị trường",
+   "source": "TokConnect",
+   "date": "2026-12-01",
+   "url": "https://tokconnect.com/trends/tiktok-shop/insights/how-big-was-11-11-on-tiktok-shop/",
+   "page": "bai-viet/thi-truong-livestream-viet-nam-1111-tang-111-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thi-truong-livestream-viet-nam-1111-tang-111-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thị trường livestream Việt Nam: TikTok Shop tăng 111% ngày 11/11/2026 so với ngày thường tháng 10/2026, ngày đỉnh là 12/11/2026 (TokConnect, 25/11/2026); Malaysia tăng 218% cao nhất Đông Nam Á; từ 13–22/11/2026, 5 thị trường tăng trung bình từ -2% tới +40%; TikTok Shop Việt Nam mở 12.12 từ 03–15/12/2026, dài nhất khu vực."
   }
 ],
  "lots": [
