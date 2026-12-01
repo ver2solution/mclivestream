@@ -1,0 +1,57 @@
+name: "Deploy viec-lam-0112 (4 bai Viec Lam 01/12/2026)"
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-viec-lam-0112.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-viec-lam-0112:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          for slug in viec-lam-livestream-part-time-tet-chot-ca-sau-12-12 host-live-my-tuyen-gap-sau-black-friday-1850-35-usd-gio tiktok-shop-11-11-gmv-gap-19-lan-mau-live-12-12-hoc-gi tuyen-idol-douyin-khong-can-kinh-nghiem-4-dau-hieu-tin-that; do
+            if grep -qF "$slug" js/data.js; then echo "viec-lam-0112 DA DEPLOY ROI ($slug) - dung"; exit 1; fi
+          done
+          test "$(md5sum js/data.js | cut -d' ' -f1)" = "bacb53d1da4f3757679c65dbaea1cdb5" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "972" || (echo "BASE DOI: data.js khong con 972 bai - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "998" || (echo "BASE DOI: sitemap khong con 998 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip viec-lam-0112 package
+        run: |
+          unzip -o mclivestream-viec-lam-0112-deploy.zip
+          echo "--- verify viec-lam-0112 (4 bai) ---"
+          for slug in viec-lam-livestream-part-time-tet-chot-ca-sau-12-12 host-live-my-tuyen-gap-sau-black-friday-1850-35-usd-gio tiktok-shop-11-11-gmv-gap-19-lan-mau-live-12-12-hoc-gi tuyen-idol-douyin-khong-can-kinh-nghiem-4-dau-hieu-tin-that; do
+            test -f "bai-viet/$slug.html" || (echo "THIEU bai-viet/$slug.html"; exit 1)
+            test -f "images/bai-viet/$slug.jpg" || (echo "THIEU images/bai-viet/$slug.jpg"; exit 1)
+            test -f "images/bai-viet/$slug-og.jpg" || (echo "THIEU images/bai-viet/$slug-og.jpg"; exit 1)
+            grep -q "bai-viet/$slug.html" js/data.js || (echo "THIEU $slug trong data.js"; exit 1)
+            grep -q "<loc>https://vieclamlivestream.online/bai-viet/$slug.html</loc>" sitemap.xml || (echo "THIEU $slug trong sitemap"; exit 1)
+          done
+          echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
+          echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '<loc>' sitemap.xml)" = "1002" || (echo "SAI TONG sitemap, phai 1002"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "976" || (echo "SAI TONG data.js, phai 976"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-viec-lam-0112-deploy.zip || rm -f mclivestream-viec-lam-0112-deploy.zip
+          git add bai-viet images js/data.js sitemap.xml
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy articles-viec-lam-2026-12-01: 4 bai moi (SEO V2)"
+            git pull --rebase || (echo "REBASE CONFLICT - dung lai de rebuild"; exit 1)
+            git push
+          fi
