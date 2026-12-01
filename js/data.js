@@ -22705,6 +22705,66 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Shopify Black Friday 2026: nhà bán đạt 7,6 tỷ USD toàn cầu ngày 27/11/2026, tăng 21% (+23% theo tiền tệ không đổi), đỉnh 6,8 triệu USD/phút lúc 12:01 ET, giỏ trung bình 120,09 USD (Shopify qua Seeking Alpha 28/11/2026); AI mua hộ tăng 3,3 lần, lưu lượng từ AI tăng 5,7 lần; tổng BFCM 2026 dự kiến công bố ngày 01–02/12/2026."
+  },
+  {
+   "title": "Chuẩn bị Tết cho shop nhỏ: 3 mốc sau Cyber Monday",
+   "cat": "Đời Sống",
+   "source": "Reuters qua Devdiscourse",
+   "date": "2026-12-01",
+   "url": "https://www.devdiscourse.com/article/international/4014301-cyber-monday-sales-reach-up-to-156-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets",
+   "page": "bai-viet/chuan-bi-tet-cho-shop-nho-3-moc-sau-cyber-monday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/chuan-bi-tet-cho-shop-nho-3-moc-sau-cyber-monday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Chuẩn bị Tết cho shop nhỏ bắt đầu từ 3 mốc đếm ngược sau Cyber Monday 30/11/2026 — ngày mua sắm online lớn nhất nước Mỹ, được Adobe dự báo đạt tới 15,6 tỷ USD, theo Reuters ngày 30/11/2026."
+  },
+  {
+   "title": "Du lịch 2027: 81% chọn điểm đến theo cảm xúc",
+   "cat": "Đời Sống",
+   "source": "Travel Daily Media (theo Booking.com)",
+   "date": "2026-12-01",
+   "url": "https://www.traveldailymedia.com/booking-com-reveals-2027-travel-trends/",
+   "page": "bai-viet/du-lich-2027-81-phan-tram-chon-diem-den-theo-cam-xuc.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/du-lich-2027-81-phan-tram-chon-diem-den-theo-cam-xuc.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Du lịch 2027 sẽ chọn điểm đến theo cảm xúc muốn có chứ không theo tên địa danh: 81% du khách toàn cầu nói họ chọn điểm đến dựa trên cảm xúc, theo khảo sát của Booking.com công bố ngày 14/10/2026 với 28.230 người ở 32 quố"
+  },
+  {
+   "title": "Giá cà phê tháng 12 2026: hạt rẻ, ly vẫn đắt",
+   "cat": "Đời Sống",
+   "source": "Lumiras Coffee",
+   "date": "2026-12-01",
+   "url": "https://www.lumirascoffee.com/blog/from-scarcity-to-surplus-the-coffee-cycle-has-turned-here-s-what-that-means-for-gulf-buyers/",
+   "page": "bai-viet/gia-ca-phe-thang-12-2026-hat-re-ly-van-dat.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/gia-ca-phe-thang-12-2026-hat-re-ly-van-dat.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Giá cà phê tháng 12 2026 đang ở thế lạ: hạt arabica kỳ hạn trên sàn ICE chỉ còn 280,20 cent/pound vào ngày 12/11/2026, giảm 36% so với kỷ lục 440,85 cent hồi tháng 02/2025, nhưng ly cà phê ngoài quán vẫn giữ giá cao."
+  },
+  {
+   "title": "Giá cây thông Noel 2026: cây thật 84 USD, cây giả tăng 15%",
+   "cat": "Đời Sống",
+   "source": "Original Pricing",
+   "date": "2026-12-01",
+   "url": "https://originalpricing.com/christmas-tree-prices-2026/",
+   "page": "bai-viet/gia-cay-thong-noel-2026-cay-that-84-usd-cay-gia-tang-15-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/gia-cay-thong-noel-2026-cay-that-84-usd-cay-gia-tang-15-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Giá cây thông Noel 2026 ở Mỹ đang ở mức dễ chịu hơn nhiều người tưởng: cây thật tự chặt có giá trung vị 12 USD mỗi foot, tức khoảng 84 USD cho cây cao 7 foot, theo tổng hợp giá của 339 trang trại do PickingFarms đọc ngày"
+  },
+  {
+   "title": "Quán cafe check-in đẹp Cafe Ink Đà Nẵng",
+   "cat": "Đời Sống",
+   "source": "Cafe Ink (Instagram chính thức)",
+   "date": "2026-12-01",
+   "url": "https://www.instagram.com/cafeink.dng",
+   "page": "bai-viet/quan-cafe-check-in-dep-cafe-ink-da-nang.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/quan-cafe-check-in-dep-cafe-ink-da-nang.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Quán cafe check-in đẹp Cafe Ink Đà Nẵng nằm trong một con hẻm ở 294/43 Điện Biên Phủ, quận Thanh Khê, thành phố Đà Nẵng: bước qua lối đi đá và gỗ xuyên qua hàng cây xanh là một khu vườn nhỏ tách biệt hẳn với phố xá ồn ào"
   }
 ],
  "lots": [
