@@ -148,6 +148,7 @@
    articles-xu-huong-2026-11-29 adds 4 Xu hướng articles (29/11/2026, Sunday): 1 seasonal keyword "xu hướng kinh doanh sau Tết" #6/10 VONG 2 (deep, goc moi: lan song doi tra 19% + mua thu hai Q5; Clever Wholesale 27/11/2026 + Debutify 13/11/2026) + 2 chu de tuan "thi truong my pham" (Aju Press 25/11/2026: K-beauty 13,65 ty USD +34,6%, My vuot Trung Quoc; McKinsey 23/11/2026: nuoc hoa vuot son phan, Gen Z phoi mui) + 1 xoay vong Zalo #2 "xu huong mua hang moi" (Adobe 28/11/2026: Black Friday 13,1 ty USD, AI +100%, chot don tot hon 68%). 0/4 bai dung bao Viet lam nguon chinh. Total 912 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix; link boxes (H3 + 2 links before sig).
    articles-xu-huong-2026-11-30 adds 4 Xu hướng articles (30/11/2026, Monday): 1 seasonal keyword "xu hướng tìm kiếm cuối năm" #7/10 VONG 2 (deep, goc moi: sau Black Friday, 10 mon Google Holiday 100 mon nao con sale Cyber Monday 30/11 + khung gio mua tot nhat; Google 09/11/2026 qua TMJ4 20/11/2026 + Adobe 25/11/2026) + 1 tin moi "xu huong mua sam do cu" (ThredUp 26/10/2026 + CNBC 26/11/2026: 62% nguoi My mua do cu, 37% ngan sach qua; eBay Recommerce 10/2026; ThredUp Q3 don +17,4% nhung don moi chi 21,68 USD) + 1 tin moi "xu huong mua sam TikTok Shop" (Tubefilter 23/11/2026: Whatnot + Meta thach thuc; TikTok Newsroom 14/10/2026: BFCM 11-30/11, hang xa xi cu gap 2,5 lan, 82% Gen Z tin thuong hieu lon) + 1 tin moi "xu huong mua sam tren dien thoai" (Adobe 28/09/2026 cap nhat 25/11/2026: mobile 57,4% chi tieu le, 158,1 ty USD +8,9%; Cyber Monday hom nay 15,1 ty USD). 0/4 bai dung bao Viet lam nguon chinh. Total 945 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix; link boxes (H3 + 2 links before sig).
    articles-xu-huong-2026-12-01 adds 4 Xu hướng articles (01/12/2026, Tuesday): 1 seasonal keyword "xu hướng bán hàng Giáng sinh" #8/10 VONG 2 (deep, goc moi: sau Cyber Monday, lich mua thang 12 theo 4 giai doan + han chot giao hang 17-19/12; Adobe 28/09/2026 + Google When to Buy Guide + USPS + NRF) + 1 tin moi "xu huong mua sam ung ho shop nho" (Small Business Saturday 28/11/2026: Amex 88% + QuickBooks 118 ty USD) + 1 tin moi "xu huong san sale 12.12" (SEORCE 04/11/2026: Harbolnas 10-16/12 muc tieu 40.000 ty rupiah, 81% mua sale ngay doi; TikTok Shop 31% vs Lazada 9%) + 1 tin moi "xu huong mua hang xa xi cu" (The RealReal 08/2026 + FMI: tui Gucci Jackie tang gap 10 lan, thi truong 9,8 ty USD). 0/4 bai dung bao Viet lam nguon chinh. Total 996 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix; link boxes (H3 + 2 links before sig).
+   articles-xu-huong-2026-12-02 adds 4 Xu hướng articles (02/12/2026, Wednesday): 1 seasonal keyword "xu hướng livestream 2027" #9/10 VONG 2 (deep, goc moi: sau Black Friday 2026, live thanh kenh chinh o My + host ao/ban sao so + Gen Z; KHAC V1 16/11 "22 ty USD" + 27/11 "live ve web rieng") + 1 tin moi "xu huong mua sam bang AI" (NiCE/Metrigy 24/11/2026: tro ly AI ca nhan mua ho, 82,7%; KHAC bai 16/11 "mua sam bang AI" — bai nay ve AGENT mua ho) + 1 tin moi "xu huong tra hang sau le" (Happy Returns 25/11/2026: 19% doanh so le se quay lai) + 1 tin moi "xu huong tu thuong" (Deloitte 23/11/2026: 73% Gen Z tu thuong, 268 USD). 0/4 bai dung bao Viet lam nguon chinh. Total 1041 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix; link boxes (H3 + 2 links before sig).
    v329 adds 4 Livestream articles (18/11/2026, Wednesday): 1 seasonal keyword "livestream bán giỏ quà Tết" #8/10 (deep, gift sets 275M USD/7 days + 8,444 units 1 live, Zalo rotation topic #1, added LAST) + 3 cluster B keywords "livestream Shopee" (STT 31, 330K SGD 1 live + watch time 5X), "mẹo livestream chốt đơn" (STT 32, 15 tips Stremify), "cách livestream trên Facebook bán hàng" (STT 35, 2 ways after Meta ended Live Shopping 01/10/2022). Total 382 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix.\
    v330 adds 4 Hang hoa articles (18/11/2026, Wednesday): 1 seasonal keyword "đặc sản vùng miền Tết" #5/10 (3050 words, deep) + 2 cluster D keywords "nhập hàng Quảng Châu" STT 64 (2874 words) + "nguồn hàng giá sỉ" STT 65 (3240 words) + 1 news/invention "muỗng sữa chua Marna" (2276 words, SoraNews24 09/11/2026). WRITTEN 17/11 (v317 prep), DEPLOYED 18/11 (browser publish stuck 17/11). SEO V2 titles: core <=60 + suffix. A1 factual fix 18/11: source date 21/01->12/01 + gift-set comparison year Tet 2025->Tet 2024 (live source check). Total 398 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST).\
    v348 adds 4 Livestream articles (19/11/2026, Thursday): 1 cluster B keyword "livestream bán hàng hiệu quả" (STT 27, cao, deep, McKinsey 30% + VTEX 28/10/2026) + 1 seasonal keyword "livestream bán hàng Giáng sinh" #9/10 (deep, TokConnect 26/10/2026, added LAST) + 2 news keywords "livestream TikTok bán hàng" (STT 30, cao, TikTok Shop Plus 10/11/2026) + "cách giữ chân người xem livestream" (STT 37, Douyin Double 11 +98%, TheRedScroll 13/11/2026). Total 432 articles. Articles-only deploy: sw.js NOT touched (data.js is NETWORK-FIRST). SEO V2 titles: core <=60 + suffix.\
@@ -23051,7 +23052,55 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Tai nghe nấm Kinoko bán hết 3.500 chiếc trong 10 phút đầu năm 2024 và mẫu Pro 2027 đang gọi vốn từ 01/11 tới 13/12/2026, giá từ 29.800 yên."
+  },,
+  {
+   "title": "Xu hướng livestream 2027: live bán hàng lên ngôi",
+   "cat": "Xu hướng",
+   "source": "Mordor Intelligence",
+   "date": "2026-12-02",
+   "url": "https://www.mordorintelligence.com/industry-reports/social-commerce-market",
+   "page": "bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Xu huong livestream 2027: thuong mai xa hoi 2,72 nghin ty USD nam 2027 (Mordor 10/2026); TikTok Shop My Le Ta on +332%, Shopify BFCM 18,1 ty USD; host ao/ban sao so live 24/7; Gen Z 47% mua live nhieu hon (Censuswide 10/2026); shop Viet lich live 4 tuan toi 12.12 va Tet."
   },
+  {
+   "title": "Xu hướng mua sắm bằng AI: trợ lý ảo chọn hàng",
+   "cat": "Xu hướng",
+   "source": "NiCE qua Metrigy",
+   "date": "2026-12-02",
+   "url": "https://www.nice.com/blog/holiday-shopping-is-putting-personal-ai-agents-to-work",
+   "page": "bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Xu huong mua sam bang AI: 82,7% nguoi da dung tro ly AI se nho AI mua sam le 2026; chi 3,3% de AI tu quyet; 49% se thu thuong hieu la do AI goi y; 50% da dung tro ly AI, 22,7% dung thuong xuyen (Metrigy 03-10/11/2026, NiCE 24/11/2026) — shop Viet viet mo ta san pham de AI doc duoc."
+  },
+  {
+   "title": "Xu hướng trả hàng sau lễ: 19% đơn sẽ quay lại",
+   "cat": "Xu hướng",
+   "source": "Supply Chain 24/7",
+   "date": "2026-12-02",
+   "url": "https://www.supplychain247.com/article/holiday-returns-fraud-happy-returns-2026",
+   "page": "bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Xu huong tra hang sau le: nha ban le My du bao 19% doanh so le se bi tra lai, tang tu 17% hai mua truoc; online 18% vs cua hang 9%; 69% lo gian lan tra hang tang; song dinh du kien thu Hai 04/01/2027; ~192 ty USD hang quay lai kho (tinh toan Ver2Solution tu du bao NRF 1,013 nghin ty USD ngay 15/10/2026; Happy Returns 25/11/2026)."
+  },
+  {
+   "title": "Xu hướng tự thưởng: Gen Z mua quà cho chính mình",
+   "cat": "Xu hướng",
+   "source": "Deloitte qua PR Newswire",
+   "date": "2026-12-02",
+   "url": "https://www.prnewswire.com/news-releases/deloitte-participation-in-black-friday-cyber-monday-shopping-expected-to-hit-10-year-high-302947335.html",
+   "page": "bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Xu huong tu thuong: 73% Gen Z mua qua cho chinh minh dip Black Friday, chi trung binh 268 USD; 51% nguoi mua tu thuong, 208 USD; 87% tham gia BFCM cao nhat 10 nam; 51% uu tien qua vat chat vs 21% trai nghiem (Deloitte 23/11/2026; EY-Parthenon 29/10/2026) — shop Viet xep goc tu thuong 99.000-299.000 dong."
+  }
 ],
  "lots": [
    {
