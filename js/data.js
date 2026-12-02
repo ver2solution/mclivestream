@@ -22906,6 +22906,54 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Thị trường thương mại điện tử Việt Nam đạt 32 tỷ USD năm 2026, tăng 22% so với 2025, nhanh nhất Đông Nam Á (e-Conomy SEA 2026, 05/11/2026), dự báo 61 tỷ USD tới 2030 và 144 tỷ USD tới 2035; quý 3/2026 TikTok Shop tăng 75,9% so với Shopee tăng 26,4%, khoảng cách thị phần chỉ còn 1,7 điểm phần trăm (Metric, quý 3/2026)."
+  },
+  {
+   "title": "Tổng kết thị trường livestream 2026: 40 triệu USD",
+   "cat": "Phân tích",
+   "source": "Deviantly",
+   "date": "2026-12-02",
+   "url": "https://deviantly.ai/trending",
+   "page": "bai-viet/tong-ket-thi-truong-livestream-2026-40-trieu-usd.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tong-ket-thi-truong-livestream-2026-40-trieu-usd.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Tổng kết thị trường livestream 2026 (vòng 3, 02/12/2026): TikTok Shop Mỹ 7 ngày 25/11–01/12 đạt 40,01 triệu USD top 20 sản phẩm (813.991 đơn); medicube là shop lớn nhất với 789.199 đơn 7 ngày và 47,27 triệu USD trong 4 ngày Black Friday–Cyber Monday; live commerce Mỹ cả năm 19,76 tỷ USD (+35%); Việt Nam 9 tháng 442.000 tỷ đồng (+44,47%); còn 10 ngày tới 12.12 và 66 ngày tới Tết."
+  },
+  {
+   "title": "Mua trước trả sau lập kỷ lục 1,10 tỷ USD",
+   "cat": "Phân tích",
+   "source": "Adobe",
+   "date": "2026-12-02",
+   "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record.html",
+   "page": "bai-viet/mua-truoc-tra-sau-lap-ky-luc-110-ty-usd-cyber-monday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/mua-truoc-tra-sau-lap-ky-luc-110-ty-usd-cyber-monday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mua trước trả sau (kỷ lục, 01/12/2026): 1,10 tỷ USD ngày Cyber Monday 30/11/2026, tăng 6,0%, mức cao nhất trong một ngày; Black Friday 800 triệu USD; 01–22/11 đã 6,1 tỷ USD; khách dùng trả sau nhiều nhất cho điện tử, quần áo, tạp hóa, đồ chơi và nội thất (khảo sát Adobe tháng 11/2026)."
+  },
+  {
+   "title": "Dropship TikTok Shop Mỹ: 57.556 đơn không thương hiệu",
+   "cat": "Phân tích",
+   "source": "Deviantly",
+   "date": "2026-12-02",
+   "url": "https://deviantly.ai/trending/dropship",
+   "page": "bai-viet/dropship-tiktok-shop-my-57556-don-khong-thuong-hieu.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/dropship-tiktok-shop-my-57556-don-khong-thuong-hieu.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Dropship TikTok Shop Mỹ 25/11–01/12/2026 (Deviantly, dữ liệu tới 07:00 UTC 01/12): top 20 không thương hiệu bán 568.926 đơn, 23,82 triệu USD; nước hương thảo Bare Anatomy dẫn đầu 57.556 đơn với 1.802 creator; 7/20 sản phẩm đang lên, tăng từ 20% số đơn mỗi ngày; giá bán 6,71–49,97 USD, riêng Nex Playground 388,70 USD."
+  },
+  {
+   "title": "Tâm lý mua hàng livestream: khan hiếm hay xã hội?",
+   "cat": "Phân tích",
+   "source": "Behavioral Sciences (MDPI)",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.3390/bs16071250",
+   "page": "bai-viet/tam-ly-mua-hang-livestream-khan-hiem-hay-bang-chung-xa-hoi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tam-ly-mua-hang-livestream-khan-hiem-hay-bang-chung-xa-hoi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Tâm lý mua hàng livestream (nghiên cứu 2026): khan hiếm tạo cảm giác gấp gáp mạnh, nhưng ảnh hưởng xã hội thắng khan hiếm trong mua bốc đồng trên live (hệ số 0,480 so với 0,392, Effendi 27/07/2026); ý định mua: bằng chứng xã hội 4,44 điểm, người nổi tiếng 4,37 điểm, khan hiếm 4,27 điểm (Oxford JSS 07/2026); dùng cả hai đòn cùng lúc, nhưng không bịa khan hiếm giả."
   }
 ],
  "lots": [
