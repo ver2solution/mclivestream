@@ -22859,6 +22859,54 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "TikTok Shop Black Friday: doanh số Mỹ ngày Lễ Tạ ơn 26/11/2026 tăng 332% so với cùng kỳ (Salesforce qua Scommerce, 01/12/2026); 48,4 triệu đơn vị bán ra 26/10–08/11/2026, tăng 65,7% (FastMoss); tuần 02–08/11/2026 bán bằng 87,5% cả tuần Black Friday 2025; TikTok Shop Anh: Black Friday lớn nhất từ trước tới nay."
   },
+  {
+   "title": "Thị trường áo dài Tết 2026: đặt may trước 10/12",
+   "cat": "Thị trường",
+   "source": "CafeBiz",
+   "date": "2026-12-02",
+   "url": "https://cafebiz.vn/nguoi-viet-chi-gan-300-ty-dong-mua-ao-dai-tet-176260205201048838.chn",
+   "page": "bai-viet/thi-truong-ao-dai-tet-2026-dat-may-truoc-10-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thi-truong-ao-dai-tet-2026-dat-may-truoc-10-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thị trường áo dài Tết 2026: Shopee bán 296 tỷ đồng áo dài trong 9 tuần trước Tết 2025 (Metric qua CafeBiz, 05/02/2026), tăng 39%; TikTok Shop hơn 4,8 triệu đơn áo dài mùa Tết 2026 (Kenh14, 12/02/2026); phân khúc 200.000–350.000 đồng bán chạy nhất; chốt đơn đặt may trước 10/12/2026, mua trong Grand Sale 01/12/2026–05/01/2027 và TikTok Shop 12.12 từ 03/12 tới 15/12/2026."
+  },
+  {
+   "title": "TikTok Shop 12.12 mở 3/12: ngày đỉnh là 13/12",
+   "cat": "Thị trường",
+   "source": "Kolvant",
+   "date": "2026-12-02",
+   "url": "https://kolvant.com/news/tiktok-shop-news-nov-25-2026/",
+   "page": "bai-viet/tiktok-shop-12-12-viet-nam-mo-3-12-ngay-dinh-13-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tiktok-shop-12-12-viet-nam-mo-3-12-ngay-dinh-13-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "TikTok Shop 12.12 Việt Nam mở cửa ngày 03/12/2026 tới ngày 15/12/2026 — 13 ngày, dài nhất Đông Nam Á (Kolvant, 25/11/2026); ngày bán đỉnh của mùa 12.12 năm 2025 là 13/12, tức ngày sau ngày sale (Ecomobi / Kalodata, 07/11/2026); GMV tháng 12/2025 đạt 21,66 nghìn tỷ đồng, cao hơn tháng 11/2025 là 19,20 nghìn tỷ đồng — số 2025, đã cũ; shop nên giữ hàng và host cho ngày 13/12/2026."
+  },
+  {
+   "title": "Shopee 12.12: Siêu Sale Sinh Nhật tới 13/12",
+   "cat": "Thị trường",
+   "source": "Shopee Việt Nam",
+   "date": "2026-12-02",
+   "url": "https://shopee.vn/m/ma-giam-gia?referer=at-kol-new",
+   "page": "bai-viet/shopee-12-12-sieu-sale-sinh-nhat-30-11-den-13-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/shopee-12-12-sieu-sale-sinh-nhat-30-11-den-13-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Shopee 12.12 Siêu Sale Sinh Nhật chạy từ 30/11 tới hết 13/12/2026, deal sốc giảm tới 90%, freeship 0Đ, voucher ShopeeVIP giảm tới 12 triệu đồng mỗi ngày, cơ hội trúng 200 chuyến du lịch Singapore; đỉnh sale là thứ Bảy 12/12/2026 với khung giờ vàng 0H, 12H, 20H; sau 12.12 còn sale giữa tháng 15/12 và sale lương về 25/12."
+  },
+  {
+   "title": "Thị trường thương mại điện tử Việt Nam 2026: 32 tỷ USD",
+   "cat": "Thị trường",
+   "source": "e-Conomy SEA 2026",
+   "date": "2026-12-02",
+   "url": "https://www.vietnam-briefing.com/news/vietnam-digital-economy-2026.html",
+   "page": "bai-viet/thi-truong-thuong-mai-dien-tu-viet-nam-32-ty-usd-2026-tiktok-bam-sat-shopee.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/thi-truong-thuong-mai-dien-tu-viet-nam-32-ty-usd-2026-tiktok-bam-sat-shopee.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Thị trường thương mại điện tử Việt Nam đạt 32 tỷ USD năm 2026, tăng 22% so với 2025, nhanh nhất Đông Nam Á (e-Conomy SEA 2026, 05/11/2026), dự báo 61 tỷ USD tới 2030 và 144 tỷ USD tới 2035; quý 3/2026 TikTok Shop tăng 75,9% so với Shopee tăng 26,4%, khoảng cách thị phần chỉ còn 1,7 điểm phần trăm (Metric, quý 3/2026)."
+  }
 ],
  "lots": [
    {
