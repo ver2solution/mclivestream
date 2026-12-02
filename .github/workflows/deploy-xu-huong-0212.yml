@@ -1,0 +1,75 @@
+name: Deploy articles-xu-huong-2026-12-02 (4 bai Xu huong 02/12/2026)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-xu-huong-0212.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-xu-huong-0212:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          test "$(md5sum js/data.js | cut -d' ' -f1)" = "442ac0ff5e5ecb3f7b82445bdc8f54f3" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1037" || (echo "BASE DOI: data.js khong con 1037 bai - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "1063" || (echo "BASE DOI: sitemap khong con 1063 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip xu-huong-0212 package
+        run: |
+          test "$(stat -c %s mclivestream-xu-huong-0212-deploy.zip)" = "1611230" || (echo "SAI KICH THUOC zip tai ve, phai 1611230"; exit 1)
+          unzip -o mclivestream-xu-huong-0212-deploy.zip
+          echo "--- verify xu-huong-0212 (4 bai) ---"
+          for slug in xu-huong-livestream-2027-live-ban-hang-len-ngoi xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh; do
+            test -f "bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi.html" || (echo "THIEU bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi.html"; exit 1)
+            test -f "images/bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi.jpg" || (echo "THIEU images/bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi.jpg"; exit 1)
+            test -f "images/bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi-og.jpg" || (echo "THIEU images/bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi-og.jpg"; exit 1)
+            grep -q "bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi.html" js/data.js || (echo "THIEU xu-huong-livestream-2027-live-ban-hang-len-ngoi trong data.js"; exit 1)
+            grep -q "<loc>https://vieclamlivestream.online/bai-viet/xu-huong-livestream-2027-live-ban-hang-len-ngoi.html</loc>" sitemap.xml || (echo "THIEU xu-huong-livestream-2027-live-ban-hang-len-ngoi trong sitemap"; exit 1)
+            test -f "bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang.html" || (echo "THIEU bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang.html"; exit 1)
+            test -f "images/bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang.jpg" || (echo "THIEU images/bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang.jpg"; exit 1)
+            test -f "images/bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang-og.jpg" || (echo "THIEU images/bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang-og.jpg"; exit 1)
+            grep -q "bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang.html" js/data.js || (echo "THIEU xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang trong data.js"; exit 1)
+            grep -q "<loc>https://vieclamlivestream.online/bai-viet/xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang.html</loc>" sitemap.xml || (echo "THIEU xu-huong-mua-sam-bang-ai-tro-ly-ao-chon-hang trong sitemap"; exit 1)
+            test -f "bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai.html" || (echo "THIEU bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai.html"; exit 1)
+            test -f "images/bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai.jpg" || (echo "THIEU images/bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai.jpg"; exit 1)
+            test -f "images/bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai-og.jpg" || (echo "THIEU images/bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai-og.jpg"; exit 1)
+            grep -q "bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai.html" js/data.js || (echo "THIEU xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai trong data.js"; exit 1)
+            grep -q "<loc>https://vieclamlivestream.online/bai-viet/xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai.html</loc>" sitemap.xml || (echo "THIEU xu-huong-tra-hang-sau-le-19-phan-tram-don-quay-lai trong sitemap"; exit 1)
+            test -f "bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh.html" || (echo "THIEU bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh.html"; exit 1)
+            test -f "images/bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh.jpg" || (echo "THIEU images/bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh.jpg"; exit 1)
+            test -f "images/bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh-og.jpg" || (echo "THIEU images/bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh-og.jpg"; exit 1)
+            grep -q "bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh.html" js/data.js || (echo "THIEU xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh trong data.js"; exit 1)
+            grep -q "<loc>https://vieclamlivestream.online/bai-viet/xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh.html</loc>" sitemap.xml || (echo "THIEU xu-huong-tu-thuong-gen-z-mua-qua-cho-chinh-minh trong sitemap"; exit 1)
+          done
+          echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
+          echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '<loc>' sitemap.xml)" = "1067" || (echo "SAI TONG sitemap, phai 1067"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1041" || (echo "SAI TONG data.js, phai 1041"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-xu-huong-0212-deploy.zip || rm -f mclivestream-xu-huong-0212-deploy.zip
+          git rm -q .github/workflows/deploy-xu-huong-0212.yml
+          git add bai-viet images js/data.js sitemap.xml
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy articles-xu-huong-2026-12-02: 4 bai Xu huong 02/12/2026 (xu huong livestream 2027 vong 2 deep + mua sam bang AI + tra hang sau le + tu thuong); SEO V2"
+            git fetch origin main
+            git rebase origin/main || (echo "REBASE CONFLICT: mot cron khac da deploy xong trong luc chay, DUNG LAI de rebuild"; exit 1)
+            test "$(grep -c '<loc>' sitemap.xml)" = "1067" || (echo "SAI TONG sitemap sau rebase, phai 1067"; exit 1)
+            test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1041" || (echo "SAI TONG data.js sau rebase, phai 1041"; exit 1)
+            node --check js/data.js || (echo "data.js LOI CU PHAP sau rebase"; exit 1)
+            git push
+          fi
