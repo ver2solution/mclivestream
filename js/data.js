@@ -23278,7 +23278,18 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "AliExpress 12.12 tâm điểm ngày 12/12/2026, thứ Bảy, với warm-up vài ngày trước, coupon toàn sàn, giảm giá cửa hàng và Choice deals (Refundy 27/11/2026); vận chuyển tiêu chuẩn 1–3 tuần nên đơn đặt 12/12/2026 khó về kịp Giáng sinh 25/12/2026, chỉ kho local 3–7 ngày về khoảng 15–19/12/2026 mới chắc chắn; 12.12 là lúc test sản phẩm cho tháng 01–02/2027 và đặt mẫu giá rẻ, với cashback tối đa 11% trên số tiền đã trả (Refundy 27/11/2026)."
-  }
+  },
+  {
+   "title": "7 mẹo livestream chốt đơn nhanh học từ Black Friday 2026",
+   "cat": "Phân tích",
+   "source": "Vieclamlivestream",
+   "date": "2026-12-02",
+   "url": null,
+   "page": "bai-viet/7-meo-livestream-ban-hang-chot-don-nhanh-hoc-black-friday-cyber-monday-2026.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/7-meo-livestream-ban-hang-chot-don-nhanh-hoc-black-friday-cyber-monday-2026.jpg",
+   "pinned": false,
+   "takeaway": "Cyber Monday 2026 chốt 15,6 tỷ USD, kỷ lục mới. Xem ngay 7 mẹo livestream bán hàng chốt đơn cho chủ shop Việt: mở giỏ sớm, live dài, giá sốc, AI và trả góp."
+  },
 ],
  "lots": [
    {
