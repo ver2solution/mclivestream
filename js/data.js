@@ -23229,6 +23229,54 @@ window.V20_DATA = {
    "img": "https://vieclamlivestream.online/images/bai-viet/cyber-monday-156-ty-usd-ky-luc-ai-dan-duong-mua-sam.jpg",
    "pinned": false,
    "takeaway": "Cyber Monday 30/11/2026 đạt 15,6 tỷ USD, kỷ lục mới (+9,5%): điện tử 4,2 tỷ USD, mua bằng điện thoại 59% (9,2 tỷ USD), lưu lượng AI tăng 91%; giờ vàng 20h–22h đạt 17,5 triệu USD/phút."
+  },
+  {
+   "title": "Nhập hàng Trung Quốc 12.12: 3 kênh, giá về tay",
+   "cat": "Đang hot",
+   "source": "Ebrun",
+   "date": "2026-12-02",
+   "url": "https://english.ebrun.com/20261125/722997.shtml",
+   "page": "bai-viet/nhap-hang-trung-quoc-12-12-3-kenh-gia-ve-tay.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/nhap-hang-trung-quoc-12-12-3-kenh-gia-ve-tay.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Nhập hàng Trung Quốc đợt 12.12: Taobao-Tmall mở bán 20:00 ngày 06/12 tới 23:59 ngày 25/12/2026, 2 giai đoạn (06–14/12 Carnival; 15–25/12 Gift Season), đăng ký gian hàng tới 19:59 ngày 06/12 (Ebrun 25/11/2026); 1688 rẻ nhất nhưng cần tiếng Trung, tài khoản Trung Quốc hoặc WorldFirst và agent/forwarder (Vinasources 01/12/2026); AliExpress 12.12 quanh ngày 12/12/2026, giao tiêu chuẩn 12–20 ngày (Refundy 27/11/2026); ba lô 10,00 USD về tay 18,33 USD, thuế 5,51 USD chiếm 30% giá về tay (Importivity 01/11/2026); đặt trước 10/12/2026 để kịp Tết 06/02/2027."
+  },
+  {
+   "title": "Cyber Week 2026: 220 triệu người mua, vượt dự báo",
+   "cat": "Đang hot",
+   "source": "Reuters",
+   "date": "2026-12-02",
+   "url": "https://www.lapost.com/content/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says",
+   "page": "bai-viet/cyber-week-2026-220-trieu-nguoi-mua-vuot-du-bao.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cyber-week-2026-220-trieu-nguoi-mua-vuot-du-bao.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Cyber Week 2026: khoảng 220 triệu người Mỹ mua sắm 5 ngày Lễ Tạ ơn–Cyber Monday, vượt dự báo 182,7 triệu và vượt 203 triệu của năm 2025; chi tiêu trung bình 346,73 USD/người, cao nhất từ 2019; 154,3 triệu mua tại cửa hàng, 132 triệu mua online (NRF qua Reuters 01/12/2026); Black Friday 27/11/2026 đạt 13,1 tỷ USD online (+11,1%, Adobe qua Reuters 28/11/2026); Cyber Monday 30/11/2026 đạt 15,6 tỷ USD (Adobe 01/12/2026)."
+  },
+  {
+   "title": "Walmart Cyber Monday tới 02/12: AI Sparky bán hộ",
+   "cat": "Đang hot",
+   "source": "Walmart",
+   "date": "2026-12-02",
+   "url": "https://corporate.walmart.com/askwalmart/when-are-walmarts-2026-black-friday-and-cyber-monday-deals",
+   "page": "bai-viet/walmart-cyber-monday-2026-toi-02-12-sparky-ai.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/walmart-cyber-monday-2026-toi-02-12-sparky-ai.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Walmart Cyber Monday chạy từ 30/11 tới 02/12/2026, khép lại 3 đợt sale cuối năm (Walmart); quý 3 tài chính 2027 doanh thu 188,84 tỷ USD (+5,2%), TMĐT Mỹ +23% quý thứ 11 liên tiếp trên 20% (Equiscreen 23/11/2026); AI Sparky: lượt dùng tăng 129%, giỏ hàng lớn hơn 40%, giao dưới 30 phút tăng gần gấp 3 lần (ava.fund, cập nhật 20–24/11/2026)."
+  },
+  {
+   "title": "AliExpress 12.12: sale cuối năm, dropship mua gì?",
+   "cat": "Đang hot",
+   "source": "Refundy",
+   "date": "2026-12-02",
+   "url": "https://en.blog.refundy.co/aliexpress-12-12-sale",
+   "page": "bai-viet/aliexpress-12-12-sale-2026-dropship-thu-san-pham.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/aliexpress-12-12-sale-2026-dropship-thu-san-pham.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "AliExpress 12.12 tâm điểm ngày 12/12/2026, thứ Bảy, với warm-up vài ngày trước, coupon toàn sàn, giảm giá cửa hàng và Choice deals (Refundy 27/11/2026); vận chuyển tiêu chuẩn 1–3 tuần nên đơn đặt 12/12/2026 khó về kịp Giáng sinh 25/12/2026, chỉ kho local 3–7 ngày về khoảng 15–19/12/2026 mới chắc chắn; 12.12 là lúc test sản phẩm cho tháng 01–02/2027 và đặt mẫu giá rẻ, với cashback tối đa 11% trên số tiền đã trả (Refundy 27/11/2026)."
   }
 ],
  "lots": [
