@@ -1,0 +1,62 @@
+name: "Deploy viec-lam-0212 (4 bai Viec Lam 02/12/2026)"
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-viec-lam-0212.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  deploy-viec-lam-0212:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          for slug in tuyen-mau-live-ban-ao-dai-tet-lich-3-dot-12-12-giang-sinh-tet cyber-monday-156-ty-usd-shop-tuyen-host-live-cho-12-12 tin-tuyen-host-live-thang-12-5-viec-moi-luong-20-usd-gio viec-lam-thoi-vu-my-thang-12-470400-nguoi-da-tuyen; do
+            if grep -qF "$slug" js/data.js; then echo "viec-lam-0212 DA DEPLOY ROI ($slug) - dung"; exit 1; fi
+          done
+          test "$(md5sum js/data.js | cut -d' ' -f1)" = "5f65b25cca0fb906f233fa8df6bff44d" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1013" || (echo "BASE DOI: data.js khong con 1013 bai - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "1039" || (echo "BASE DOI: sitemap khong con 1039 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip viec-lam-0212 package
+        run: |
+          unzip -o mclivestream-viec-lam-0212-deploy.zip
+          echo "--- verify viec-lam-0212 (4 bai) ---"
+          for slug in tuyen-mau-live-ban-ao-dai-tet-lich-3-dot-12-12-giang-sinh-tet cyber-monday-156-ty-usd-shop-tuyen-host-live-cho-12-12 tin-tuyen-host-live-thang-12-5-viec-moi-luong-20-usd-gio viec-lam-thoi-vu-my-thang-12-470400-nguoi-da-tuyen; do
+            test -f "bai-viet/$slug.html" || (echo "THIEU bai-viet/$slug.html"; exit 1)
+            test -f "images/bai-viet/$slug.jpg" || (echo "THIEU images/bai-viet/$slug.jpg"; exit 1)
+            test -f "images/bai-viet/$slug-og.jpg" || (echo "THIEU images/bai-viet/$slug-og.jpg"; exit 1)
+            grep -q "bai-viet/$slug.html" js/data.js || (echo "THIEU $slug trong data.js"; exit 1)
+            grep -q "<loc>https://vieclamlivestream.online/bai-viet/$slug.html</loc>" sitemap.xml || (echo "THIEU $slug trong sitemap"; exit 1)
+          done
+          echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
+          echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '<loc>' sitemap.xml)" = "1043" || (echo "SAI TONG sitemap, phai 1043"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1017" || (echo "SAI TONG data.js, phai 1017"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-viec-lam-0212-deploy.zip || rm -f mclivestream-viec-lam-0212-deploy.zip
+          git add bai-viet images js/data.js sitemap.xml
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy articles-viec-lam-2026-12-02: 4 bai moi (SEO V2)"
+            git pull --rebase || (echo "REBASE CONFLICT - dung lai de rebuild"; exit 1)
+            git push
+          fi
+      - name: Cleanup temp workflow file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase || (echo "REBASE CONFLICT o buoc cleanup - de workflow lai, xoa sau"; exit 0)
+          git rm -q .github/workflows/deploy-viec-lam-0212.yml || (echo "khong thay workflow de xoa"; exit 0)
+          git commit -m "Cleanup deploy-viec-lam-0212 workflow" || (echo "khong co gi de commit"; exit 0)
+          git push || (echo "push cleanup that bai - de workflow lai, xoa sau"; exit 0)
