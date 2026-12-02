@@ -22766,7 +22766,51 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Quán cafe check-in đẹp Cafe Ink Đà Nẵng nằm trong một con hẻm ở 294/43 Điện Biên Phủ, quận Thanh Khê, thành phố Đà Nẵng: bước qua lối đi đá và gỗ xuyên qua hàng cây xanh là một khu vườn nhỏ tách biệt hẳn với phố xá ồn ào"
-  }
+  },
+  {
+   "title": "Tuyển mẫu live bán áo dài Tết: lịch 3 đợt tới 6/2/2027",
+   "cat": "Việc Làm",
+   "source": "DeepSFinance + Advertising Vietnam",
+   "date": "2026-12-02",
+   "url": "https://vieclamlivestream.online/bai-viet/tuyen-mau-live-ban-ao-dai-tet-lich-3-dot-12-12-giang-sinh-tet.html",
+   "page": "bai-viet/tuyen-mau-live-ban-ao-dai-tet-lich-3-dot-12-12-giang-sinh-tet.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tuyen-mau-live-ban-ao-dai-tet-lich-3-dot-12-12-giang-sinh-tet.jpg",
+   "pinned": false,
+   "takeaway": "Áo dài bán 2,8 triệu đơn quý 4/2025 trên TikTok Shop, shop Cocobebe tăng live từ 8–10 lên 15–20 phiên/tháng từ tháng 12/2026. Mẫu áo dài Tết chốt ca theo lịch 3 đợt: 12.12 (3–15/12/2026), Giáng sinh tới 5/1/2027, Tết tới 6/2/2027 — chốt ca 12.12 trước 6/12/2026, chốt ca Tết trước 20/12/2026."
+  },
+  {
+   "title": "Cyber Monday 15,6 tỷ USD: shop tuyển host live cho 12.12",
+   "cat": "Việc Làm",
+   "source": "Adobe Newsroom",
+   "date": "2026-12-02",
+   "url": "https://vieclamlivestream.online/bai-viet/cyber-monday-156-ty-usd-shop-tuyen-host-live-cho-12-12.html",
+   "page": "bai-viet/cyber-monday-156-ty-usd-shop-tuyen-host-live-cho-12-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cyber-monday-156-ty-usd-shop-tuyen-host-live-cho-12-12.jpg",
+   "pinned": false,
+   "takeaway": "Cyber Monday 30/11/2026 chốt 15,6 tỷ USD, tăng 9,5%, lần đầu vượt 15 tỷ USD/ngày (Adobe, 1/12/2026). Mùa lễ còn hơn 30 ngày nữa trong tháng 12/2026: mẫu live nộp hồ sơ ca 12.12 trước ngày 3/12/2026, ưu tiên ca tối 13/12/2026, và quay video demo có trải nghiệm thật để thắng AI mua hộ tăng 91%."
+  },
+  {
+   "title": "Tin tuyển host live tháng 12: 5 việc mới, lương 20 USD/giờ",
+   "cat": "Việc Làm",
+   "source": "Backstage + Jooble + Talent.com",
+   "date": "2026-12-02",
+   "url": "https://vieclamlivestream.online/bai-viet/tin-tuyen-host-live-thang-12-5-viec-moi-luong-20-usd-gio.html",
+   "page": "bai-viet/tin-tuyen-host-live-thang-12-5-viec-moi-luong-20-usd-gio.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tin-tuyen-host-live-thang-12-5-viec-moi-luong-20-usd-gio.jpg",
+   "pinned": false,
+   "takeaway": "5 tin tuyển host live mới đăng 28/11–1/12/2026: làm từ xa 4–8 giờ/tuần (Remote Writer Global, 1/12/2026), Whatnot + TikTok 15–25 giờ/tuần (Thedealsdepot, cập nhật 1/12/2026), 150 USD/3 buổi thử (LIV More, 28/11/2026), đấu giá Y2K (LiveLab) và mỹ phẩm 20 USD/giờ (PCA). 3/5 tin không cần kinh nghiệm — nộp sớm để kịp ca 12.12."
+  },
+  {
+   "title": "Việc làm thời vụ Mỹ tháng 12: 470.400 người đã tuyển",
+   "cat": "Việc Làm",
+   "source": "Hiloker + Retail Dive + UPS",
+   "date": "2026-12-02",
+   "url": "https://vieclamlivestream.online/bai-viet/viec-lam-thoi-vu-my-thang-12-470400-nguoi-da-tuyen.html",
+   "page": "bai-viet/viec-lam-thoi-vu-my-thang-12-470400-nguoi-da-tuyen.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/viec-lam-thoi-vu-my-thang-12-470400-nguoi-da-tuyen.jpg",
+   "pinned": false,
+   "takeaway": "Nhà tuyển Mỹ đã công bố 470.400 việc thời vụ tới tháng 10/2026, tăng 26% (Challenger, 1/12/2026). Amazon 300.000 người (20 USD/giờ), UPS 100.000 người (21 USD/giờ, nhận việc trong 7 phút), FedEx 70.000, USPS 10.000 — nộp trực tiếp trên cổng hãng trong tuần này, ngày 2/12/2026, vì cửa tuyển hẹp dần từng tuần trong tháng 12/2026."
+  },
 ],
  "lots": [
    {
