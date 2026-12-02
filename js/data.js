@@ -23100,7 +23100,31 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Xu huong tu thuong: 73% Gen Z mua qua cho chinh minh dip Black Friday, chi trung binh 268 USD; 51% nguoi mua tu thuong, 208 USD; 87% tham gia BFCM cao nhat 10 nam; 51% uu tien qua vat chat vs 21% trai nghiem (Deloitte 23/11/2026; EY-Parthenon 29/10/2026) — shop Viet xep goc tu thuong 99.000-299.000 dong."
-  }
+  },
+  {
+   "title": "Mẹo livestream nghìn đơn: 4,3 triệu USD trong 1 ngày",
+   "cat": "Livestream",
+   "source": "Modern Retail / Retail Gazette",
+   "date": "2026-12-02",
+   "url": "https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/",
+   "page": "bai-viet/meo-livestream-nghin-don-black-friday-tiktok-shop-my.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/meo-livestream-nghin-don-black-friday-tiktok-shop-my.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Mẹo livestream nghìn đơn từ Black Friday TikTok Shop Mỹ: Medicube bán 4,3 triệu USD ngày 27/11/2026 nhờ demo trước–sau (Charm qua Modern Retail, 01/12/2026); Studs tăng 1.018% nhờ hàng archive; Fashionphile giữ live liên tục, doanh thu cuối tuần cao hơn 219% so với riêng Black Friday; TikTok Shop live từ cửa hàng thật ở phố Oxford 30/11–06/12/2026."
+  },
+  {
+   "title": "Phân tích live doanh thu cao: Medicube 51,8 triệu USD",
+   "cat": "Dòng tiền",
+   "source": "Modern Retail / Deviantly",
+   "date": "2026-12-02",
+   "url": "https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/",
+   "page": "bai-viet/phan-tich-live-doanh-thu-cao-medicube-518-trieu-usd.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/phan-tich-live-doanh-thu-cao-medicube-518-trieu-usd.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Phân tích live doanh thu cao: Medicube bán 51,8 triệu USD trên TikTok Shop Mỹ 11–28/11/2026, gấp 2,8 lần shop đứng thứ hai Comfrt 18,8 triệu USD (Charm qua Modern Retail, 01/12/2026); Deviantly đối chiếu: 558.840 đơn, ước tính 47,27 triệu USD, trong 4 ngày 27–30/11/2026. Thắng nhờ sản phẩm demo được bằng hình trước–sau, ngành làm đẹp dẫn đầu, và live đều cả đợt sale."
+  },
 ],
  "lots": [
    {
