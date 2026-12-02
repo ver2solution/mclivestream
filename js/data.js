@@ -23125,6 +23125,66 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Phân tích live doanh thu cao: Medicube bán 51,8 triệu USD trên TikTok Shop Mỹ 11–28/11/2026, gấp 2,8 lần shop đứng thứ hai Comfrt 18,8 triệu USD (Charm qua Modern Retail, 01/12/2026); Deviantly đối chiếu: 558.840 đơn, ước tính 47,27 triệu USD, trong 4 ngày 27–30/11/2026. Thắng nhờ sản phẩm demo được bằng hình trước–sau, ngành làm đẹp dẫn đầu, và live đều cả đợt sale."
   },
+  {
+   "title": "Nghỉ Tết shop online: treo biển nghỉ, giữ khách ra sao",
+   "cat": "Đời Sống",
+   "source": "Vietnam Briefing",
+   "date": "2026-12-02",
+   "url": "https://www.vietnam-briefing.com/news/2027-vietnam-public-holidays.html/",
+   "page": "bai-viet/nghi-tet-shop-online-treo-bien-nghi-hen-giao-giu-khach.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/nghi-tet-shop-online-treo-bien-nghi-hen-giao-giu-khach.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Nghỉ Tết shop online là bài toán giữ khách, không phải bài toán đóng cửa: kỳ nghỉ Tết Nguyên đán 2027 kéo dài 7 ngày, từ 04 đến 10/02/2027, với mùng 1 rơi vào thứ Bảy 06/02/2027, theo Thông báo 11483/TB-BNV ngày 09/10/20"
+  },
+  {
+   "title": "Du lịch 2027 giá rẻ: Bilbao, Việt Nam vào top hot",
+   "cat": "Đời Sống",
+   "source": "Travel And Tour World (theo Skyscanner)",
+   "date": "2026-12-02",
+   "url": "https://www.travelandtourworld.com/news/article/x4oig375o6la/",
+   "page": "bai-viet/du-lich-2027-gia-re-bilbao-viet-nam-vao-top-diem-den-hot.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/du-lich-2027-gia-re-bilbao-viet-nam-vao-top-diem-den-hot.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Du lịch 2027 giá rẻ bắt đầu từ Bilbao, Tây Ban Nha: vé máy bay tới thành phố này giảm 66% và giá khách sạn giảm 63%, theo báo cáo Skyscanner Travel Trends 2027 được Travel And Tour World đăng ngày 30/10/2026."
+  },
+  {
+   "title": "Quà Giáng sinh 2026: 50% tặng trải nghiệm thay đồ vật",
+   "cat": "Đời Sống",
+   "source": "Deloitte",
+   "date": "2026-12-02",
+   "url": "https://www.deloitte.com/us/en/insights/industry/retail-distribution/holiday-retail-sales-consumer-survey.html",
+   "page": "bai-viet/qua-giang-sinh-2026-50-phan-tram-tang-trai-nghiem.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/qua-giang-sinh-2026-50-phan-tram-tang-trai-nghiem.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Quà Giáng sinh 2026 đang đổi hướng rõ rệt: một nửa người tiêu dùng Mỹ dự định tặng trải nghiệm thay vì đồ vật, theo khảo sát 4.000 người của Deloitte thực hiện từ ngày 26/08 đến ngày 10/09/2026."
+  },
+  {
+   "title": "Du lịch lễ cuối năm 2026: vé máy bay 800 USD",
+   "cat": "Đời Sống",
+   "source": "AAA qua WiseVoter",
+   "date": "2026-12-02",
+   "url": "https://wisevoter.com/world/us/2026/11/16/holiday-flights-cost-800-ground-stop",
+   "page": "bai-viet/du-lich-le-cuoi-nam-2026-ve-may-bay-800-usd.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/du-lich-le-cuoi-nam-2026-ve-may-bay-800-usd.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Du lịch lễ cuối năm 2026 đang đắt đỏ hơn nhiều người tưởng: vé máy bay nội địa Mỹ trung bình 800 USD khứ hồi, cao hơn 17% so với kỳ vọng năm ngoái, theo AAA công bố ngày 16/11/2026."
+  },
+  {
+   "title": "Quán cafe check-in đẹp Tranquil Hà Nội",
+   "cat": "Đời Sống",
+   "source": "Tranquil Books & Coffee (Facebook chính thức)",
+   "date": "2026-12-02",
+   "url": "https://www.facebook.com/cafetranquil/",
+   "page": "bai-viet/quan-cafe-check-in-dep-tranquil-ha-noi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/quan-cafe-check-in-dep-tranquil-ha-noi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Quán cafe check-in đẹp Tranquil Hà Nội nằm ở 5 Nguyễn Quang Bích, Cửa Đông, Hoàn Kiếm, Hà Nội — một quán cafe sách yên tĩnh giữa lòng phố cổ, nổi bật với kệ sách cao chạm trần, tông nâu trầm và lò sưởi ấm áp."
+  }
 ],
  "lots": [
    {
