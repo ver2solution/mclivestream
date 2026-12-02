@@ -23003,7 +23003,55 @@ window.V20_DATA = {
    "imgSelf": false,
    "pinned": false,
    "takeaway": "Quảng cáo trong ChatGPT đạt 110,6 triệu USD tháng 10/2026 trên 24 quốc gia (AdClarity; Mỹ 70,7 triệu USD, tăng 127% so với tháng 4/2026), nhưng con số tăng gấp 3 gây hiểu lầm vì AdClarity tự công bố 109 triệu USD cho tháng 4/2026 — tháng 10 chỉ hơn 1,6 triệu USD (ADOTAT, 24/11/2026); CPC gợi ý 3–5 USD, đấu thầu Target CPA/Target CPC từ 09/11/2026."
-  }
+  },
+  {
+   "title": "Đồ gia dụng bán chạy Tết: 4 món thắng Cyber Monday",
+   "cat": "Hàng hoá",
+   "source": "Adobe",
+   "date": "2026-12-02",
+   "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record.html",
+   "page": "bai-viet/do-gia-dung-ban-chay-tet-4-mon-thang-cyber-monday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/do-gia-dung-ban-chay-tet-4-mon-thang-cyber-monday.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Cyber Monday 30/11/2026 đạt kỷ lục 15,6 tỷ USD (+9,5%) với 4 món gia dụng thắng lớn, trong khi thị trường Việt quý 3/2026 đã đạt 7.966,7 tỷ đồng (+51,4%) — shop nhập đúng 4 công năng này và live demo trước 12.12 sẽ đón 66 ngày còn lại tới Tết 06/02/2027."
+  },
+  {
+   "title": "Gacha SpongeBob mắt rưng rưng: 400 yên, ra mắt tháng 12",
+   "cat": "Hàng hoá",
+   "source": "Toy People",
+   "date": "2026-12-02",
+   "url": "https://www.toy-people.com/en/?p=117205",
+   "page": "bai-viet/gacha-spongebob-mat-rung-rung-400-yen-thang-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/gacha-spongebob-mat-rung-rung-400-yen-thang-12.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Bộ gacha SpongeBob mắt rưng rưng giá 400 yên/lần quay, ra mắt đầu tháng 12/2026 tại Nhật, là món nhỏ shop Việt nên nhập thử lô nhỏ để làm video unbox và quà Tết."
+  },
+  {
+   "title": "Trả hàng sau lễ: 849,9 tỷ USD và hạn trả tới 31/1",
+   "cat": "Hàng hoá",
+   "source": "TheStreet",
+   "date": "2026-12-02",
+   "url": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
+   "page": "bai-viet/tra-hang-sau-le-8499-ty-usd-han-tra-toi-31-1.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tra-hang-sau-le-8499-ty-usd-han-tra-toi-31-1.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "NRF ước tính 15,8% doanh số cả năm 2026 của hãng bán lẻ Mỹ sẽ bị trả lại, tổng 849,9 tỷ USD, theo TheStreet ngày 30/11/2026 — và shop Việt bán Tết nên chuẩn bị chính sách đổi trả ngay từ bây giờ."
+  },
+  {
+   "title": "Tai nghe nấm Kinoko: 29.800 yên, dịch 144 ngôn ngữ",
+   "cat": "Hàng hoá",
+   "source": "SoraNews24",
+   "date": "2026-12-02",
+   "url": "https://soranews24.com/2026/10/28/japanese-snack-lovers-may-soon-be-spore-ting-the-latest-crowdfunded-confectionery-tech/amp/",
+   "page": "bai-viet/tai-nghe-nam-kinoko-29800-yen-dich-144-ngon-ngu.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tai-nghe-nam-kinoko-29800-yen-dich-144-ngon-ngu.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Tai nghe nấm Kinoko bán hết 3.500 chiếc trong 10 phút đầu năm 2024 và mẫu Pro 2027 đang gọi vốn từ 01/11 tới 13/12/2026, giá từ 29.800 yên."
+  },
 ],
  "lots": [
    {
