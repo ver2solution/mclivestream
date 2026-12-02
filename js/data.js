@@ -22811,6 +22811,54 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Nhà tuyển Mỹ đã công bố 470.400 việc thời vụ tới tháng 10/2026, tăng 26% (Challenger, 1/12/2026). Amazon 300.000 người (20 USD/giờ), UPS 100.000 người (21 USD/giờ, nhận việc trong 7 phút), FedEx 70.000, USPS 10.000 — nộp trực tiếp trên cổng hãng trong tuần này, ngày 2/12/2026, vì cửa tuyển hẹp dần từng tuần trong tháng 12/2026."
   },
+  {
+   "title": "Livestream xuyên Tết: bán trước Tết, live gắn kết",
+   "cat": "Livestream",
+   "source": "GMA / MarketingToChina",
+   "date": "2026-12-02",
+   "url": "https://marketingtochina.com/5-tips-for-a-successful-chinese-new-year-campaign/",
+   "page": "bai-viet/livestream-xuyen-tet-ban-truoc-tet-live-gan-ket-trong-tet.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/livestream-xuyen-tet-ban-truoc-tet-live-gan-ket-trong-tet.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Livestream xuyên Tết vòng 3: tiền bán trước Tết, tuần nghỉ 04–10/02/2027 chỉ live sum họp và hồng bao (GMA, tháng 11/2026); 89,7% Gen Z mua Tết qua livestream và gợi ý KOL (The Paper); hạn chót giao hàng trước Tết là 02/02/2027, quan trọng hơn mức giảm giá (Hoàng Bảo Minh, 29/11/2026); host giỏi được đặt kín từ tháng 12, chốt booking 8–10 tuần trước Tết."
+  },
+  {
+   "title": "Cyber Monday 2026: chốt 15,6 tỷ USD, AI dẫn khách",
+   "cat": "Livestream",
+   "source": "Adobe",
+   "date": "2026-12-02",
+   "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record.html",
+   "page": "bai-viet/cyber-monday-2026-chot-156-ty-usd-ai-dan-khach-mua.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/cyber-monday-2026-chot-156-ty-usd-ai-dan-khach-mua.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Cyber Monday 2026 chốt 15,6 tỷ USD, tăng 9,5%, ngày mua online lớn nhất lịch sử Mỹ, lần đầu vượt 15 tỷ USD (Adobe, 01/12/2026); lưu lượng từ AI tăng 91%, người mua qua AI mua cao hơn 72%; giờ vàng 20h–22h đạt 17,5 triệu USD mỗi phút; mobile chiếm 59%, tương đương 9,2 tỷ USD; Cyber Week đạt 48,6 tỷ USD."
+  },
+  {
+   "title": "Shopify BFCM 2026: 18,1 tỷ USD, tăng 24%",
+   "cat": "Livestream",
+   "source": "Shopify",
+   "date": "2026-12-02",
+   "url": "https://www.shopify.com/news/bfcm-data-2026",
+   "page": "bai-viet/shopify-bfcm-2026-181-ty-usd-tang-24-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/shopify-bfcm-2026-181-ty-usd-tang-24-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Shopify BFCM 2026 đạt 18,1 tỷ USD, tăng 24% so với cùng kỳ (Shopify, 01/12/2026); hơn 94 triệu người mua; đỉnh 6,8 triệu USD mỗi phút lúc 12:01 EST ngày Black Friday; giỏ trung bình 118,11 USD; Shop Pay tăng 44%, dùng cho 46% số đơn; đơn từ kênh AI tăng 6,6 lần; hơn 127.600 merchant có ngày bán tốt nhất."
+  },
+  {
+   "title": "TikTok Shop Black Friday: Lễ Tạ ơn tăng 332%",
+   "cat": "Livestream",
+   "source": "Scommerce",
+   "date": "2026-12-02",
+   "url": "https://www.scommerce.com/tiktok-shop-black-friday-2/",
+   "page": "bai-viet/tiktok-shop-black-friday-le-ta-on-tang-332-phan-tram.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/tiktok-shop-black-friday-le-ta-on-tang-332-phan-tram.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "TikTok Shop Black Friday: doanh số Mỹ ngày Lễ Tạ ơn 26/11/2026 tăng 332% so với cùng kỳ (Salesforce qua Scommerce, 01/12/2026); 48,4 triệu đơn vị bán ra 26/10–08/11/2026, tăng 65,7% (FastMoss); tuần 02–08/11/2026 bán bằng 87,5% cả tuần Black Friday 2025; TikTok Shop Anh: Black Friday lớn nhất từ trước tới nay."
+  },
 ],
  "lots": [
    {
