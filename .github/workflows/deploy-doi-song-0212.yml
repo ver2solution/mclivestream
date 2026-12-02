@@ -1,0 +1,54 @@
+name: "Deploy doi-song-0212 (5 bai Doi Song 02/12/2026)"
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-doi-song-0212.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-doi-song-0212:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '\"page\": \"bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          if grep -qF 'nghi-tet-shop-online-treo-bien-nghi-hen-giao-giu-khach' js/data.js; then echo "doi-song-0212 DA DEPLOY ROI - dung"; exit 1; fi
+          test "$(md5sum js/data.js | cut -d' ' -f1)" = "b45f1b8f819ee22e0446b283566229d4" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '\"page\": \"bai-viet/' js/data.js)" = "1043" || (echo "BASE DOI: data.js khong con 1043 bai - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "1069" || (echo "BASE DOI: sitemap khong con 1069 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip doi-song-0212 package
+        run: |
+          unzip -o mclivestream-doi-song-0212-deploy.zip
+          echo "--- verify doi-song-0212 (5 bai) ---"
+          for slug in nghi-tet-shop-online-treo-bien-nghi-hen-giao-giu-khach du-lich-2027-gia-re-bilbao-viet-nam-vao-top-diem-den-hot qua-giang-sinh-2026-50-phan-tram-tang-trai-nghiem du-lich-le-cuoi-nam-2026-ve-may-bay-800-usd quan-cafe-check-in-dep-tranquil-ha-noi; do
+            test -f "bai-viet/$slug.html" || (echo "THIEU bai-viet/$slug.html"; exit 1)
+            test -f "images/bai-viet/$slug.jpg" || (echo "THIEU images/bai-viet/$slug.jpg"; exit 1)
+            test -f "images/bai-viet/$slug-og.jpg" || (echo "THIEU images/bai-viet/$slug-og.jpg"; exit 1)
+            grep -q "bai-viet/$slug.html" js/data.js || (echo "THIEU $slug trong data.js"; exit 1)
+            grep -q "<loc>https://vieclamlivestream.online/bai-viet/$slug.html</loc>" sitemap.xml || (echo "THIEU $slug trong sitemap"; exit 1)
+          done
+          echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
+          echo "data.js article pages: $(grep -c '\"page\": \"bai-viet/' js/data.js)"
+          test "$(grep -c '<loc>' sitemap.xml)" = "1074" || (echo "SAI TONG sitemap, phai 1074"; exit 1)
+          test "$(grep -c '\"page\": \"bai-viet/' js/data.js)" = "1048" || (echo "SAI TONG data.js, phai 1048"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-doi-song-0212-deploy.zip || rm -f mclivestream-doi-song-0212-deploy.zip
+          git add bai-viet images js/data.js sitemap.xml
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy articles-doi-song-2026-12-02: 5 bai moi (SEO V2) - nghi-tet-shop-online-treo-bien-nghi-hen-giao-giu-khach, du-lich-2027-gia-re-bilbao-viet-nam-vao-top-diem-den-hot, qua-giang-sinh-2026-50-phan-tram-tang-trai-nghiem, du-lich-le-cuoi-nam-2026-ve-may-bay-800-usd, quan-cafe-check-in-dep-tranquil-ha-noi"
+            git push
+          fi
