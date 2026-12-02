@@ -1,0 +1,55 @@
+name: "Deploy dong-tien-0212 (4 bai Dong tien 02/12/2026)"
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-dong-tien-0212.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-dong-tien-0212:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Guard base counts (chong ghi de cron khac)
+        run: |
+          echo "data.js article pages truoc unzip: $(grep -c '"page": "bai-viet/' js/data.js)"
+          echo "sitemap urls truoc unzip: $(grep -c '<loc>' sitemap.xml)"
+          if grep -qF 'ke-hoach-tai-chinh-shop-cuoi-nam-tien-that-sau-cyber-week' js/data.js; then echo "dong-tien-0212 DA DEPLOY ROI - dung"; exit 1; fi
+          test "$(md5sum js/data.js | cut -d' ' -f1)" = "1113ab1a585cc53df387f37fedf5242b" || (echo "BASE DOI: data.js md5 doi - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1048" || (echo "BASE DOI: data.js khong con 1048 bai - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+          test "$(grep -c '<loc>' sitemap.xml)" = "1074" || (echo "BASE DOI: sitemap khong con 1074 URL - mot cron khac da deploy, DUNG LAI de rebuild"; exit 1)
+      - name: Unzip dong-tien-0212 package
+        run: |
+          unzip -o mclivestream-dong-tien-0212-deploy.zip
+          echo "--- verify dong-tien-0212 (4 bai) ---"
+          for slug in ke-hoach-tai-chinh-shop-cuoi-nam-tien-that-sau-cyber-week vang-thung-3600-usd-fed-tang-lai-suat-thang-12 shopee-lazada-tiktok-shop-thai-lan-ha-phi-san-12-2026 cyber-monday-156-ty-usd-ky-luc-ai-dan-duong-mua-sam; do
+            test -f "bai-viet/$slug.html" || (echo "THIEU bai-viet/$slug.html"; exit 1)
+            test -f "images/bai-viet/$slug.jpg" || (echo "THIEU images/bai-viet/$slug.jpg"; exit 1)
+            test -f "images/bai-viet/$slug-og.jpg" || (echo "THIEU images/bai-viet/$slug-og.jpg"; exit 1)
+            grep -q "bai-viet/$slug.html" js/data.js || (echo "THIEU $slug trong data.js"; exit 1)
+            grep -q "<loc>https://vieclamlivestream.online/bai-viet/$slug.html</loc>" sitemap.xml || (echo "THIEU $slug trong sitemap"; exit 1)
+          done
+          echo "sitemap urls: $(grep -c '<loc>' sitemap.xml)"
+          echo "data.js article pages: $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '<loc>' sitemap.xml)" = "1078" || (echo "SAI TONG sitemap, phai 1078"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1052" || (echo "SAI TONG data.js, phai 1052"; exit 1)
+          node --check js/data.js || (echo "data.js LOI CU PHAP"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q mclivestream-dong-tien-0212-deploy.zip || rm -f mclivestream-dong-tien-0212-deploy.zip
+          git rm -q .github/workflows/deploy-dong-tien-0212.yml || rm -f .github/workflows/deploy-dong-tien-0212.yml
+          git add bai-viet images js/data.js sitemap.xml
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy dong-tien-0212: 4 bai Dong tien 02/12/2026 — ke-hoach-tai-chinh-shop-cuoi-nam-tien-that-sau-cyber-week vang-thung-3600-usd-fed-tang-lai-suat-thang-12 shopee-lazada-tiktok-shop-thai-lan-ha-phi-san-12-2026 cyber-monday-156-ty-usd-ky-luc-ai-dan-duong-mua-sam"
+            git push
+          fi
