@@ -1,0 +1,78 @@
+name: Deploy data 2026-12-03 kiot
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-data-2026-12-03-kiot.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-data-2026-12-03-kiot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Unzip data 2026-12-03 kiot package
+        run: |
+          # 03/12 kiot (muc 3/ngay): +3 kiot (kiot-406..408) — LAN 2, REBASE sau
+          # deploy bu-lao-dong-tu-do chen ngang land trong luc cho lease (live doi
+          # 18408440 -> 87cc1325: +18 viec fl-330..347, +9 nguoi fp-062..070,
+          # +24 muc moi 8 tieu muc, 371 -> 395; kiot/models/shops/lots/factories/
+          # articles KHONG doi). Nen moi 87cc1325 (273 mau / 342 shop / 402 lo /
+          # 477 xuong / 405 kiot / 1061 bai / 347 viec / 70 nguoi / 395 muc moi).
+          # Goi lan 1 tren nen 18408440 (staging c68674d0, zip 78b06fcb) DA HUY,
+          # TUYET DOI khong deploy lai (se xoa 18 viec + 9 nguoi + 24 muc moi).
+          # Nguon: sitemap sangnhuong.top (qua browser.open — curl VM bi chan 000
+          # tro lai tu 03/12, nhu 28/11), 3 tin MOI id 920/921/922, deu dang
+          # 03/12/2026 (Published UTC 02/12 19:56-20:17): #922 spa cao cap
+          # Cityland Park Hills Go Vap 300 trieu (thue 40tr), #921 mat bang kinh
+          # doanh 160m2 Nguyen Trai Q1 600 trieu (thue 40tr), #920 truong mam non
+          # 600m2 Le Thi Rieng Q12 250 trieu (thue 50tr). Gia + ngay da kiem chung
+          # qua browser.open tung trang chi tiet (truong gia "Gia sang toan bo" +
+          # mo ta khop). Dedupe 4 khoa SACH; khoa long gia+dientich #922 trung 6
+          # tin live (deu area null, khac loai hinh/dia chi/ngay/thue) da kiem tay:
+          # KHONG trung. Pool 43 ung vien cu (27/11) van con (#907/#906/#905 tiep
+          # theo). ANH: 0/3 — sangnhuong.top chan IP egress VM nen og:image khong
+          # tai duoc (nhu 28/11, kiot-391..393); de trong img, NO backfill
+          # kiot-406/407/408. Staging sha fed98397 (lan 2, rebase), kiot 405 -> 408.
+          LIVE_SHA="$(curl -s https://vieclamlivestream.online/js/data.js | sha256sum | cut -d' ' -f1)"
+          echo "live data.js sha: $LIVE_SHA"
+          test "$LIVE_SHA" = "87cc1325d174706af818687a9f0c3ce8da3b82c70161cc9129c8f4f021c6393d" || (echo "LIVE data.js changed since package built (another deploy landed?) - aborting to avoid clobber"; exit 1)
+          unzip -o mclivestream-data-2026-12-03-kiot-deploy.zip
+          ls -l js/data.js
+          sha256sum js/data.js
+          test "$(sha256sum js/data.js | cut -d' ' -f1)" = "fed98397dd582bbabdcbd5af7bd138b1f4c73ef4c8e195fbebbb3c135c171ad1" || (echo "BAD data.js sha256"; exit 1)
+          echo "models: $(grep -c '"id": "th-' js/data.js)"
+          echo "shops: $(grep -c '"id": "sh-' js/data.js)"
+          echo "lots: $(grep -c '"id": "lot-' js/data.js)"
+          echo "factories: $(grep -c '"id": "fac-' js/data.js)"
+          echo "kiots: $(grep -c '"id": "kiot-' js/data.js)"
+          echo "articles (grep page): $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '"id": "th-' js/data.js)" = "273" || (echo "BAD models count"; exit 1)
+          test "$(grep -c '"id": "sh-' js/data.js)" = "342" || (echo "BAD shops count"; exit 1)
+          test "$(grep -c '"id": "lot-' js/data.js)" = "402" || (echo "BAD lots count"; exit 1)
+          test "$(grep -c '"id": "fac-' js/data.js)" = "477" || (echo "BAD factories count"; exit 1)
+          test "$(grep -c '"id": "kiot-' js/data.js)" = "408" || (echo "BAD kiots count"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1057" || (echo "BAD articles grep count"; exit 1)
+          test "$(node -e "global.window={};eval(require('fs').readFileSync('js/data.js','utf8'));console.log(window.V20_DATA.articles.length)")" = "1061" || (echo "BAD articles parsed count"; exit 1)
+          missing=0
+          for f in $(grep -o 'images/kiot/kiot-[0-9]*\.jpg' js/data.js | sort -u); do
+            [ -f "$f" ] || { echo "THIEU ANH: $f"; missing=$((missing+1)); }
+          done
+          echo "anh kiot thieu: $missing"
+          [ "$missing" -eq 0 ]
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A js/data.js images/kiot/
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy data 2026-12-03 kiot (lan 2, rebase): 408 kiot (3 moi kiot-406..408: spa cao cap Cityland Park Hills Go Vap 300 trieu, mat bang kinh doanh 160m2 Nguyen Trai Q1 600 trieu, truong mam non 600m2 Le Thi Rieng Q12 250 trieu), 273 mau / 342 shop / 402 lo / 477 xuong / 1061 bai / 395 muc moi 8 tieu muc"
+            git push
+          fi
