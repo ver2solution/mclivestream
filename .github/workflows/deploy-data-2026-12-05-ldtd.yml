@@ -1,0 +1,58 @@
+name: Deploy data 2026-12-05 ldtd
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-data-2026-12-05-ldtd.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-data-2026-12-05-ldtd:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Guard live data.js unchanged (v233/v234)
+        run: |
+          curl -s -o /tmp/live-data.js https://vieclamlivestream.online/js/data.js
+          LIVE_SHA="$(sha256sum /tmp/live-data.js | cut -d' ' -f1)"
+          echo "live sha: $LIVE_SHA"
+          test "$LIVE_SHA" = "d1ddb49514b12d1ab8c3983db13d81239de75ef2c51c7b934f046398eb44066b" || (echo "LIVE CHANGED since staging base — STOP, rebase first"; exit 1)
+      - name: Unzip data 2026-12-05 ldtd package
+        run: |
+          unzip -o mclivestream-data-2026-12-05-ldtd-deploy.zip
+          ls -l js/data.js
+          sha256sum js/data.js
+          test "$(sha256sum js/data.js | cut -d' ' -f1)" = "394cdafbec26dc5d092e32aa8641e19a20acaacb23879668e54b22b9ab74d6d3" || (echo "BAD data.js sha256"; exit 1)
+          echo "models: $(grep -c '"id": "th-' js/data.js)"
+          echo "shops: $(grep -c '"id": "sh-' js/data.js)"
+          echo "lots: $(grep -c '"id": "lot-' js/data.js)"
+          echo "factories: $(grep -c '"id": "fac-' js/data.js)"
+          echo "kiots: $(grep -c '"id": "kiot-' js/data.js)"
+          echo "freelance jobs: $(grep -c '"id":"fl-' js/data.js)"
+          echo "freelance people: $(grep -c '"id":"fp-' js/data.js)"
+          echo "articles (grep page): $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '"id": "th-' js/data.js)" = "273" || (echo "BAD models count"; exit 1)
+          test "$(grep -c '"id": "sh-' js/data.js)" = "342" || (echo "BAD shops count"; exit 1)
+          test "$(grep -c '"id": "lot-' js/data.js)" = "435" || (echo "BAD lots count"; exit 1)
+          test "$(grep -c '"id": "fac-' js/data.js)" = "492" || (echo "BAD factories count"; exit 1)
+          test "$(grep -c '"id": "kiot-' js/data.js)" = "414" || (echo "BAD kiots count"; exit 1)
+          test "$(grep -c '"id":"fl-' js/data.js)" = "489" || (echo "BAD freelance jobs count"; exit 1)
+          test "$(grep -c '"id":"fp-' js/data.js)" = "105" || (echo "BAD freelance people count"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1058" || (echo "BAD articles grep count"; exit 1)
+          test "$(node -e "global.window={};eval(require('fs').readFileSync('js/data.js','utf8'));console.log(window.V20_DATA.articles.length)")" = "1062" || (echo "BAD articles parsed count"; exit 1)
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/data.js
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy data 2026-12-05 ldtd: 49 tin lao-dong-tu-do 05/12 (36 viec fl-454..489 + 13 nguoi fp-094..106), 489 viec / 105 nguoi"
+            git push
+          fi
