@@ -1,0 +1,85 @@
+name: Deploy data 2026-12-05 kiot
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-data-2026-12-05-kiot.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-data-2026-12-05-kiot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Unzip data 2026-12-05 kiot package
+        run: |
+          # 05/12 kiot (muc 3/ngay): +3 kiot (kiot-412..414) — REBASE 2 LAN:
+          # (1) deploy lots chen ngang f4e17136 11:41 (435 lo, lot-425..435) —
+          # goi v1 tren nen 617f7787 (staging 02b0a054) DA HUY, TUYET DOI khong
+          # deploy lai (se xoa 11 lo moi). (2) deploy new-objects chen ngang
+          # da434d11 12:23 (22 muc moi, 441 muc 8 tieu muc) — goi v2 tren nen
+          # 6b9b3417 (staging dfc93828, zip e05ef0fe) DA HUY, TUYET DOI khong
+          # deploy lai (se xoa 22 muc moi). Nen moi bfe56595 (273 mau / 342
+          # shop / 435 lo / 487 xuong / 411 kiot / 1062 bai / 441 muc moi).
+          # Nguon: sitemap sangnhuong.top (qua browser.open — curl VM bi chan 000
+          # ngay thu 3 lien tiep tu 03/12, nhu 28/11), 10 tin MOI id 939-951 dang
+          # 04/12/2026; chon 3: #947 shop do si 392 Le Trong Tan, Tan Phu, 79
+          # trieu (thue 14tr, 43m2); #946 Spa 37B Duong Khue, Tan Phu, 75 trieu
+          # (thue 8tr); #941 nha hang ham ruou KDC Trung Son, Binh Chanh, 2,00 ty
+          # (thue 50tr). Gia + ngay da kiem chung qua browser.open tung trang chi
+          # tiet (truong gia "Gia sang toan bo" + mo ta khop; Published UTC 04/12
+          # 12:14-13:04). #949 mat bang Nguyen Trai Q1 "-2" LOAI (dang lai cua
+          # kiot-407/#921: cung tieu de/gia 600tr/dia chi 215K Nguyen Trai/dien
+          # tich 160m2/thue 40tr; #928 "-1" cung vay — ca 2 loai tru vinh vien).
+          # #951/#950/#942/#940/#939 LOAI (khong co gia so: "Chưa xác nhận" /
+          # "1xx trieu" / "Vài chục triệu"). Dedupe 4 khoa SACH ca 3 tin; #946
+          # khoa long gia+dientich 2 hit da kiem tay KHONG trung (kiot-69 Ben
+          # Tre, kiot-307 Nha Trang — deu area null, khac loai/tinh/thue/ngay).
+          # TP.HCM 275 -> 278. Du phong tuoi: #944 spa Ban Co Q3 80tr + #935
+          # nha hang Tran Quoc Hoan 538tr (04/12).
+          # ANH: 0/3 — sangnhuong.top chan IP egress VM nen og:image khong tai
+          # duoc (nhu 28/11 + 03/12 + 04/12); de trong img, NO backfill
+          # kiot-406..414 (9 kiot). Staging sha a8486a83 (rebase lan 2), kiot
+          # 411 -> 414.
+          LIVE_SHA="$(curl -s https://vieclamlivestream.online/js/data.js | sha256sum | cut -d' ' -f1)"
+          echo "live data.js sha: $LIVE_SHA"
+          test "$LIVE_SHA" = "bfe5659558f82608523e0a9315c022716e0bd30557c5029de60b28236b646971" || (echo "LIVE data.js changed since package built (another deploy landed?) - aborting to avoid clobber"; exit 1)
+          unzip -o mclivestream-data-2026-12-05-kiot-deploy.zip
+          ls -l js/data.js
+          sha256sum js/data.js
+          test "$(sha256sum js/data.js | cut -d' ' -f1)" = "a8486a83c94ffcebdc459c5d4a09e3788f656a98a2be5b0fa58b1047f6d8a1e9" || (echo "BAD data.js sha256"; exit 1)
+          echo "models: $(grep -c '"id": "th-' js/data.js)"
+          echo "shops: $(grep -c '"id": "sh-' js/data.js)"
+          echo "lots: $(grep -c '"id": "lot-' js/data.js)"
+          echo "factories: $(grep -c '"id": "fac-' js/data.js)"
+          echo "kiots: $(grep -c '"id": "kiot-' js/data.js)"
+          echo "articles (grep page): $(grep -c '"page": "bai-viet/' js/data.js)"
+          test "$(grep -c '"id": "th-' js/data.js)" = "273" || (echo "BAD models count"; exit 1)
+          test "$(grep -c '"id": "sh-' js/data.js)" = "342" || (echo "BAD shops count"; exit 1)
+          test "$(grep -c '"id": "lot-' js/data.js)" = "435" || (echo "BAD lots count"; exit 1)
+          test "$(grep -c '"id": "fac-' js/data.js)" = "487" || (echo "BAD factories count"; exit 1)
+          test "$(grep -c '"id": "kiot-' js/data.js)" = "414" || (echo "BAD kiots count"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1058" || (echo "BAD articles grep count"; exit 1)
+          test "$(node -e "global.window={};eval(require('fs').readFileSync('js/data.js','utf8'));console.log(window.V20_DATA.articles.length)")" = "1062" || (echo "BAD articles parsed count"; exit 1)
+          missing=0
+          for f in $(grep -o 'images/kiot/kiot-[0-9]*\.jpg' js/data.js | sort -u); do
+            [ -f "$f" ] || { echo "THIEU ANH: $f"; missing=$((missing+1)); }
+          done
+          echo "anh kiot thieu: $missing"
+          [ "$missing" -eq 0 ]
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A js/data.js images/kiot/
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy data 2026-12-05 kiot (rebase lan 2 sau lots f4e17136 + new-objects da434d11): 414 kiot (3 moi kiot-412..414: shop do si Le Trong Tan Tan Phu 79 trieu, Spa Duong Khue Tan Phu 75 trieu, nha hang ham ruou KDC Trung Son Binh Chanh 2,00 ty), 273 mau / 342 shop / 435 lo / 487 xuong / 1062 bai / 441 muc moi"
+            git push
+          fi
