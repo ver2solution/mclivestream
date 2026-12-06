@@ -45007,7 +45007,52 @@ window.V20_DATA = {
       "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
       "url": "https://thuongninh.thanhhoa.gov.vn/tin-tuc-su-kien/thong-bao-nhu-cau-tuyen-dung-9-849-lao-dong-tai-cac-khu-cong-nghiep-tren-dia-ban-tinh-thanh-hoa-841557",
       "linkText": "Xem trang gốc →"
+    },
+    {
+      "id": "fac-493",
+      "name": "Công Ty TNHH Saitex International Đồng Nai (VN)",
+      "items": "Quần jeans/denim xuất khẩu (thợ may, QC, LĐPT: cắt chỉ, cắt vải, ủi, làm dấu)",
+      "meta": "Đồng Nai — Đường số 13, KCN Amata, Long Bình · MOQ: Không công khai · Số điện thoại 0367332467",
+      "moq": null,
+      "cat": "quan-ao",
+      "prov": "Đồng Nai",
+      "date": "12/11/2026",
+      "dateLabel": "Ngày đăng",
+      "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+      "url": "https://www.vieclamtot.com/viec-lam-thanh-pho-bien-hoa-dong-nai/135798346.htm",
+      "linkText": "Xem trang gốc →",
+      "img": "images/xuong/fac-493.jpg"
+    },
+    {
+      "id": "fac-494",
+      "name": "Công Ty TNHH May Mặc Leader",
+      "items": "Hàng may mặc (công nhân may/học may, trải vải, đóng gói, QC, ủi, cắt vải)",
+      "meta": "Vĩnh Long — Lô II-7, KCN Hòa Phú, Phú Quới · MOQ: Không công khai · Số điện thoại 0939565889",
+      "moq": null,
+      "cat": "quan-ao",
+      "prov": "Vĩnh Long",
+      "date": "16/11/2026",
+      "dateLabel": "Ngày đăng",
+      "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+      "url": "https://vieclamngay.net/viec-lam/tuyen-200-cong-nhan-may-kcn-hoa-phu-xa-phu-quoi-cong-ty-tnhh-may-mac-leader/",
+      "linkText": "Xem trang gốc →"
+    },
+    {
+      "id": "fac-495",
+      "name": "Công Ty Cổ Phần May Mặc Thịnh Phát",
+      "items": "Áo khoác len, đồ tập yoga, áo thun, quần short bơi, áo polo xuất khẩu (công nhân may)",
+      "meta": "Tây Ninh — 343a Đường Nguyễn Thị Lê, Tân An · MOQ: Không công khai · Số điện thoại 0908 056 738",
+      "moq": null,
+      "cat": "quan-ao",
+      "prov": "Tây Ninh",
+      "date": "29/11/2026",
+      "dateLabel": "Ngày đăng",
+      "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+      "url": "https://www.vieclamngay.vn/viec-lam/cong-ty-co-phan-may-mac-thinh-phat-tuyen-cong-nhan-may-mac-di-lam-ngay-cong-ty-co-phan-may-mac-thinh-phat-93e58218-40d5-4ac8-b09a-543a18e0441c",
+      "linkText": "Xem trang gốc →",
+      "img": "images/xuong/fac-495.jpg"
     }
+
 
  ],
  "provinces": [
