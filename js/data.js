@@ -37667,7 +37667,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-spa-cao-cap-tai-cityland-park-hills-go-vap-922.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "TP. Hồ Chí Minh",
-     "img": ""
+     "img": "images/kiot/kiot-406.jpg"
    },
    {
      "id": "kiot-407",
@@ -37684,7 +37684,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-gap-mat-bang-kinh-doanh-160m2-tai-nguyen-trai-quan-1-921.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "TP. Hồ Chí Minh",
-     "img": ""
+     "img": "images/kiot/kiot-407.jpg"
    },
    {
      "id": "kiot-408",
@@ -37701,7 +37701,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-truong-mam-non-600m2-can-goc-duong-le-thi-rieng-quan-12-920.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "TP. Hồ Chí Minh",
-     "img": ""
+     "img": "images/kiot/kiot-408.jpg"
    },
    {
      "id": "kiot-409",
@@ -37718,7 +37718,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-quan-cafe-mat-tien-duong-bui-trong-nghia-trang-dai-936.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "Đồng Nai",
-     "img": ""
+     "img": "images/kiot/kiot-409.jpg"
    },
    {
      "id": "kiot-410",
@@ -37735,7 +37735,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-mat-bang-kinh-doanh-1-600m2-tai-hai-ba-trung-da-lat-929.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "Lâm Đồng",
-     "img": ""
+     "img": "images/kiot/kiot-410.jpg"
    },
    {
      "id": "kiot-411",
@@ -37752,7 +37752,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-quan-cafe-view-dep-duong-khoi-nghia-bac-son-da-lat-927.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "Lâm Đồng",
-     "img": ""
+     "img": "images/kiot/kiot-411.jpg"
    },
    {
      "id": "kiot-412",
@@ -37769,7 +37769,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-shop-do-si-tai-392-le-trong-tan-tan-phu-gia-79-trieu-947.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "TP. Hồ Chí Minh",
-     "img": ""
+     "img": "images/kiot/kiot-412.jpg"
    },
    {
      "id": "kiot-413",
@@ -37786,7 +37786,7 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-spa-tai-37b-duong-khue-phuong-phu-thanh-tan-phu-946.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "TP. Hồ Chí Minh",
-     "img": ""
+     "img": "images/kiot/kiot-413.jpg"
    },
    {
      "id": "kiot-414",
@@ -37803,7 +37803,58 @@ window.V20_DATA = {
      "url": "https://sangnhuong.top/tin/sang-nhuong-nha-hang-ham-ruou-cao-cap-tai-kdc-trung-son-binh-chanh-941.html",
      "linkText": "Xem bài đăng gốc →",
      "prov": "TP. Hồ Chí Minh",
-     "img": ""
+     "img": "images/kiot/kiot-414.jpg"
+   },
+   {
+     "id": "kiot-415",
+     "group": 1,
+     "title": "Sang nhượng mặt bằng kinh doanh 270m2 đường Thủ Khoa Huân, Thuận Giao",
+     "price": "150 triệu",
+     "priceNum": 150000000,
+     "qty": null,
+     "cat": "sang-mat-bang",
+     "meta": "Bình Dương · Cần sang nhượng mặt bằng kinh doanh tại đường Thủ Khoa Huân, Phường Thuận Giao, TP. Thuận An, Bình Dương. · Diện tích 270 m², mặt tiền 10,0 m · thuê 35 triệu/tháng",
+     "date": "04/12/2026",
+     "dateLabel": "Ngày đăng",
+     "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+     "url": "https://sangnhuong.top/tin/sang-nhuong-mat-bang-kinh-doanh-270m2-duong-thu-khoa-huan-thuan-giao-933.html",
+     "linkText": "Xem bài đăng gốc →",
+     "prov": "Bình Dương",
+     "img": "images/kiot/kiot-415.jpg"
+   },
+   {
+     "id": "kiot-416",
+     "group": 1,
+     "title": "Sang nhượng tiệm Spa, Massage, Nail tại Phường Bàn Cờ, Quận 3",
+     "price": "80 triệu",
+     "priceNum": 80000000,
+     "qty": null,
+     "cat": "toan-bo-cua-hang",
+     "meta": "TP. Hồ Chí Minh · Cần sang nhượng gấp toàn bộ tiệm Spa, Massage body, gội đầu và Nail tại địa chỉ 213/12 Nguyễn Thiện Thuật, Phường Bàn Cờ, Quận 3…",
+     "date": "04/12/2026",
+     "dateLabel": "Ngày đăng",
+     "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+     "url": "https://sangnhuong.top/tin/sang-nhuong-tiem-spa-massage-nail-tai-phuong-ban-co-quan-3-944.html",
+     "linkText": "Xem bài đăng gốc →",
+     "prov": "TP. Hồ Chí Minh",
+     "img": "images/kiot/kiot-416.jpg"
+   },
+   {
+     "id": "kiot-417",
+     "group": 1,
+     "title": "Sang nhượng nhà hàng mặt tiền Trần Quốc Hoàn, Tân Bình, full thiết bị",
+     "price": "538 triệu",
+     "priceNum": 538000000,
+     "qty": null,
+     "cat": "toan-bo-cua-hang",
+     "meta": "TP. Hồ Chí Minh · Cần sang nhượng gấp nhà hàng đang kinh doanh ổn định tại đường Trần Quốc Hoàn, Phường Tân Sơn Nhất, Quận Tân Bình. Vị trí đắc địa… · Diện tích Chưa xác nhận, mặt tiền 4,8 m · thuê 28 triệu/tháng",
+     "date": "04/12/2026",
+     "dateLabel": "Ngày đăng",
+     "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+     "url": "https://sangnhuong.top/tin/sang-nhuong-nha-hang-mat-tien-tran-quoc-hoan-tan-binh-full-thiet-bi-935.html",
+     "linkText": "Xem bài đăng gốc →",
+     "prov": "TP. Hồ Chí Minh",
+     "img": "images/kiot/kiot-417.jpg"
    }
  ],
  "factories": [
