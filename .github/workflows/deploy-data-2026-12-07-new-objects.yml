@@ -1,0 +1,46 @@
+name: Deploy data 2026-12-07 new-objects
+
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-data-2026-12-07-new-objects.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-data-2026-12-07-new-objects:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Unzip data 2026-12-07 new-objects package
+        run: |
+          LIVE_SHA="$(curl -s https://vieclamlivestream.online/js/data.js | sha256sum | cut -d' ' -f1)"
+          echo "live data.js sha: $LIVE_SHA"
+          test "$LIVE_SHA" = "49ced6426113f70b5e01508a4fd6b4d66c6b6d17efe65eac0dc6107e2df4f7c7" || (echo "LIVE data.js changed since package built (another deploy landed?) - aborting to avoid clobber; rebase package onto new base first"; exit 1)
+          unzip -o mclivestream-data-2026-12-07-new-objects-deploy.zip
+          ls -l js/data.js
+          sha256sum js/data.js
+          test "$(sha256sum js/data.js | cut -d' ' -f1)" = "7d413e4264f46e6ceb7e2687a9406d4e5f4e59f4812bf99a4df9bb59b3b1d7ea" || (echo "BAD data.js sha256"; exit 1)
+          test "$(grep -c '"id": "th-' js/data.js)" = "273" || (echo "BAD models count"; exit 1)
+          test "$(grep -c '"id": "sh-' js/data.js)" = "342" || (echo "BAD shops count"; exit 1)
+          test "$(grep -c '"id": "lot-' js/data.js)" = "454" || (echo "BAD lots count"; exit 1)
+          test "$(grep -c '"id": "fac-' js/data.js)" = "495" || (echo "BAD factories count"; exit 1)
+          test "$(grep -c '"id": "kiot-' js/data.js)" = "417" || (echo "BAD kiots count"; exit 1)
+          test "$(grep -c '"page": "bai-viet/' js/data.js)" = "1058" || (echo "BAD articles grep count"; exit 1)
+          node -e "global.window={};eval(require('fs').readFileSync('js/data.js','utf8'));const d=window.V20_DATA;const w={articles:1062,classesLive:70,classesMakeup:70,eventsMarketing:72,logistics:75,rentals:70,agencyAds:45,movingServices:44,liveEquipment:42,freelanceJobs:565,freelancePeople:120};let b=0;for(const k of Object.keys(w)){if(d[k].length!==w[k]){console.error('BAD '+k,d[k].length,'!=',w[k]);b++;}else console.log(k,d[k].length,'OK');}const idList=['cl-68', 'cl-69', 'cl-70', 'cm-68', 'cm-69', 'cm-70', 'em-70', 'em-71', 'em-72', 'lg-73', 'lg-74', 'lg-75', 'rt-70', 'rt-71', 'rt-72', 'ag-43', 'ag-44', 'ag-45', 'mv-42', 'mv-43', 'mv-44', 'le-41', 'le-42'];const have=new Set();for(const k of ['classesLive','classesMakeup','eventsMarketing','logistics','rentals','agencyAds','movingServices','liveEquipment'])d[k].forEach(x=>have.add(x.id));for(const id of idList)if(!have.has(id)){console.error('MISSING '+id);b++;}if(b)process.exit(1);console.log('all 23 new ids present');"
+          for f in cl-68 cl-69 cl-70 cm-68 cm-69 cm-70 em-70 em-71 em-72 lg-73 lg-74 lg-75 rt-70 rt-71 rt-72 ag-43 ag-44 ag-45 mv-42 mv-43 mv-44 le-41 le-42; do ls -l images-new/$f.jpg; done
+      - name: Commit deployed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/data.js images-new/cl-68.jpg images-new/cl-69.jpg images-new/cl-70.jpg images-new/cm-68.jpg images-new/cm-69.jpg images-new/cm-70.jpg images-new/em-70.jpg images-new/em-71.jpg images-new/em-72.jpg images-new/lg-73.jpg images-new/lg-74.jpg images-new/lg-75.jpg images-new/rt-70.jpg images-new/rt-71.jpg images-new/rt-72.jpg images-new/ag-43.jpg images-new/ag-44.jpg images-new/ag-45.jpg images-new/mv-42.jpg images-new/mv-43.jpg images-new/mv-44.jpg images-new/le-41.jpg images-new/le-42.jpg
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy data 2026-12-07 new-objects: 23 doi tuong moi (cl-68/69/70, cm-68/69/70, em-70/71/72, lg-73/74/75, rt-70/71/72, ag-43/44/45, mv-42/43/44, le-41/42; 23 anh moi), 488 muc 8 tieu muc / 273 mau / 342 shop / 495 xuong / 417 kiot / 1062 bai viet"
+            git push
+          fi
