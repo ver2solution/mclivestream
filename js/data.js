@@ -45273,6 +45273,62 @@ window.V20_DATA = {
       "url": "https://www.vieclamngay.vn/viec-lam/cong-ty-co-phan-may-mac-thinh-phat-tuyen-cong-nhan-may-mac-di-lam-ngay-cong-ty-co-phan-may-mac-thinh-phat-93e58218-40d5-4ac8-b09a-543a18e0441c",
       "linkText": "Xem trang gốc →",
       "img": "images/xuong/fac-495.jpg"
+    },
+    {
+      "id": "fac-496",
+      "name": "Công Ty Cổ Phần May Xuất Khẩu Long An (LASGE)",
+      "items": "Hàng dệt may xuất khẩu (công nhân may)",
+      "meta": "Tây Ninh — Quốc Lộ 1A, Tân An · MOQ: Không công khai · Số điện thoại 0272 382 6412",
+      "moq": null,
+      "cat": "quan-ao",
+      "prov": "Tây Ninh",
+      "date": "29/11/2026",
+      "dateLabel": "Ngày đăng",
+      "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+      "url": "https://www.vieclamngay.vn/viec-lam/tuyen-100-cong-nhan-may-tan-an-long-an-cong-ty-co-phan-may-xuat-khau-cong-ty-co-phan-may-xuat-khau-long-an-81e681f5-cddb-4a11-aa82-f6ebe21870b7",
+      "linkText": "Xem trang gốc →"
+    },
+    {
+      "id": "fac-497",
+      "name": "Xí Nghiệp May Bỉm Sơn (Chi nhánh Tổng Công ty May 10)",
+      "items": "Quần áo trẻ em, áo khoác, quần jeans, quần khaki xuất khẩu (công nhân may)",
+      "meta": "Thanh Hóa — Quang Trung Ngọc Trạo, Bỉm Sơn · MOQ: Không công khai · Số điện thoại 0912 040 644",
+      "moq": null,
+      "cat": "quan-ao",
+      "prov": "Thanh Hóa",
+      "date": "09/11/2026",
+      "dateLabel": "Ngày đăng",
+      "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+      "url": "https://vieclamngay.net/viec-lam/tuyen-100-cong-nhan-may-bim-son-tinh-thanh-hoa-xi-nghiep-may-bim-son/",
+      "linkText": "Xem trang gốc →"
+    },
+    {
+      "id": "fac-498",
+      "name": "Công Ty Cổ Phần May Quảng Trị",
+      "items": "Hàng may mặc (công nhân may)",
+      "meta": "Quảng Trị — KCN Quán Ngang, Gio Linh · MOQ: Không công khai · Số điện thoại 0935 135 505",
+      "moq": null,
+      "cat": "quan-ao",
+      "prov": "Quảng Trị",
+      "date": "15/11/2026",
+      "dateLabel": "Ngày đăng",
+      "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+      "url": "https://vieclamngay.net/viec-lam/tuyen-100-cong-nhan-may-gio-linh-quang-tri-cong-ty-co-phan-may-quang-tri/",
+      "linkText": "Xem trang gốc →"
+    },
+    {
+      "id": "fac-499",
+      "name": "Công Ty TNHH Thọ Xuân Corporation",
+      "items": "Đồ bơi xuất khẩu (công nhân may)",
+      "meta": "Thanh Hóa — Cụm công nghiệp TT Thọ Xuân, Xuân Giang / Xuân Trường · MOQ: Không công khai · Số điện thoại 0973 913 811",
+      "moq": null,
+      "cat": "quan-ao",
+      "prov": "Thanh Hóa",
+      "date": "20/11/2026",
+      "dateLabel": "Ngày đăng",
+      "label": "Chưa xác thực — thông tin tổng hợp từ bài đăng công khai",
+      "url": "https://vieclamngay.net/viec-lam/tuyen-70-cong-nhan-may-tho-xuan-tinh-thanh-hoa-cong-ty-tnhh-tho-xuan-corporation/",
+      "linkText": "Xem trang gốc →"
     }
 
 
