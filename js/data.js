@@ -23308,6 +23308,39 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Công cụ livestream Tết vòng 3: lịch bật 3 chặng — 12.12 Việt Nam mở 03/12/2026, đỉnh 13/12; phí BXP Malaysia tăng 6,5% trong 09–12/12/2026; hạn chót nhập kho Holiday Haul 01/12/2026 đã qua (tktk.com 28/11/2026); người dẫn ảo miễn phí tới 31/12/2026."
   },
+  {
+   "title": "Giữ mắt xem livestream: 5 cách cho phiên 12.12",
+   "cat": "Livestream",
+   "source": "StockX / TikTok Newsroom (ngày 01–02/12/2026)",
+   "date": "2026-12-05",
+   "url": "https://www.prnewswire.com/news-releases/stockx-holiday-weekend-sales-break-records-signaling-strong-consumer-demand-for-holiday-shopping-302628833.html",
+   "page": "bai-viet/giu-mat-xem-livestream-12-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/giu-mat-xem-livestream-12-12.jpg",
+   "pinned": false,
+   "takeaway": "Douyin mở hội cuối năm 05/12/2026, StockX Live phá kỷ lục 2 lần trong 1 cuối tuần (01/12/2026): 5 cách giữ mắt xem trong live 12.12 — show cố định mỗi đêm, món khan hiếm có giá công khai, cộng đồng cùng xem, quà theo lịch, cửa hàng thật tự live."
+  },
+  {
+   "title": "Chiêu trò livestream nghìn đơn: 4 bẫy đọc số",
+   "cat": "Phân tích",
+   "source": "TikTok Newsroom / Ethan Kramer (ngày 02–03/12/2026)",
+   "date": "2026-12-05",
+   "url": "https://newsroom.tiktok.com/tiktok-shop-sales-growth-black-friday-cyber-monday-event?lang=en",
+   "page": "bai-viet/chieu-tro-livestream-nghin-don-doc-so-black-friday.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/chieu-tro-livestream-nghin-don-doc-so-black-friday.jpg",
+   "pinned": false,
+   "takeaway": "TikTok công bố ngày 02/12/2026: doanh số Mỹ tăng 84% nhưng không công bố tổng tiền; 84% năm 2025 chỉ tính seller livestream, 84% năm 2026 tính toàn bộ doanh nghiệp Mỹ — 4 chiêu trò đọc số nghìn đơn và 3 câu hỏi phải hỏi trước 12.12."
+  },
+  {
+   "title": "Bí quyết live doanh thu cao: StockX phá kỷ lục",
+   "cat": "Dòng tiền",
+   "source": "StockX (ngày 01/12/2026)",
+   "date": "2026-12-05",
+   "url": "https://www.prnewswire.com/news-releases/stockx-holiday-weekend-sales-break-records-signaling-strong-consumer-demand-for-holiday-shopping-302628833.html",
+   "page": "bai-viet/bi-quyet-live-doanh-thu-cao-stockx-pha-ky-luc.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/bi-quyet-live-doanh-thu-cao-stockx-pha-ky-luc.jpg",
+   "pinned": false,
+   "takeaway": "StockX Live phá kỷ lục Black Friday rồi phá lại vào Chủ nhật (thông cáo 01/12/2026, số doanh nghiệp tự công bố): 3 bí quyết — món khan hiếm giá công khai, lịch live cố định, cộng đồng ở lại lâu; gợi ý phân bổ 60% live / 40% video cho 12.12."
+  },
 ],
  "lots": [
    {
