@@ -1669,3 +1669,20 @@ a.trust-num:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
      man hinh khi ban phim ao mo (composer nam cuoi cot flex). */
   .chat-page-composer{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
 }
+/* v467 (09/12/2026): FWA profile — tab Vi + Cai dat, badge san sang,
+   khung cover, vung "chua bat". Chi them class moi, khong doi class cu. */
+.mxh-cover-banner{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1.5px dashed var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px;color:var(--mut);font-size:14px;background:var(--card)}
+.mxh-cover-banner .btn[disabled]{opacity:.55;cursor:not-allowed}
+.mxh-subline{margin:6px 0 0;font-size:13px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mxh-role-guess{opacity:.92}
+.mxh-ready-badge{display:inline-block;background:#1a7f4b;color:#fff;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px}
+.mxh-ready-badge.is-employed{background:#1a3a8a}
+.mxh-wallet-view h2,.mxh-settings-view h2{margin:0 0 12px;font-size:20px}
+.mxh-wallet-view .mxh-list-box,.mxh-settings-view .mxh-list-box{margin-top:16px}
+.mxh-wallet-view .mxh-list li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;justify-content:space-between}
+.mxh-wallet-view .mxh-list li b{color:var(--brand);font-size:15px}
+@media (max-width:720px){
+  .mxh-tabs{gap:6px}
+  .mxh-tab{padding:10px 12px;min-height:44px}
+  .mxh-cover-banner{padding:12px}
+}

@@ -64,14 +64,23 @@
 <button type="button" class="mxh-tab sel" data-mxh-tab="ca-nhan" role="tab" aria-selected="true">Trang cá nhân</button>
 <button type="button" class="mxh-tab" data-mxh-tab="ho-so" role="tab" aria-selected="false">Sửa hồ sơ</button>
 <button type="button" class="mxh-tab" data-mxh-tab="tin-dang" role="tab" aria-selected="false">Tin đăng của tôi</button>
+<button type="button" class="mxh-tab" data-mxh-tab="vi" role="tab" aria-selected="false">Ví xu</button>
+<button type="button" class="mxh-tab" data-mxh-tab="cai-dat" role="tab" aria-selected="false">Cài đặt</button>
 </nav>
 <div id="mxhProfileView" aria-label="Trang cá nhân">
+<!-- v467 (09/12/2026, gói 1a): khung ảnh bìa — CHƯA BẬT (chưa có cột
+     cover_url + nơi tải ảnh lên; cần migration gói 1c). -->
+<div class="mxh-cover-banner">
+<span>Chưa có ảnh bìa</span>
+<button type="button" class="btn btn-ghost btn-sm" disabled>Thêm ảnh bìa (chưa bật)</button>
+</div>
 <div class="mxh-cover">
 <div class="mxh-avatar" id="mxhAvatar" aria-hidden="true">?</div>
 <div class="mxh-id">
 <h2 id="mxhName">Chưa đăng nhập</h2>
 <p class="mxh-role" id="mxhRole">Đăng nhập để xem trang cá nhân của bạn.</p>
-<p class="mxh-bio" id="mxhBio"></p>
+<p class="mxh-subline"><span id="mxhRoleGuess" class="mxh-role-guess"></span><span id="mxhReadyBadge" class="mxh-ready-badge" hidden></span></p>
+<p class="mxh-bio" id="mxhBio">Chưa có giới thiệu</p>
 </div>
 <button type="button" class="btn btn-primary btn-sm" data-mxh-tab="ho-so">Sửa hồ sơ</button>
 </div>
@@ -86,7 +95,47 @@
 <section class="mxh-list-box" aria-labelledby="mxhSavedTitle"><h3 id="mxhSavedTitle">Đã lưu</h3><div id="mxhSavedList"><p class="mxh-empty">Đang tải…</p></div></section>
 </div>
 <p class="mxh-note">Mục đã thích / đã lưu chỉ lưu trên thiết bị này (theo tài khoản đang đăng nhập). Chưa có tính năng theo dõi người khác — danh sách này không phải dữ liệu giả.</p>
+<!-- v467 (09/12/2026, gói 1a): 3 vùng CHƯA BẬT — chỉ 1 dòng lý do + việc
+     cần làm, KHÔNG danh sách giả. Backend cần migration gói 1c. -->
+<div class="mxh-lists">
+<section class="mxh-list-box" aria-labelledby="mxhJobsAppliedTitle"><h3 id="mxhJobsAppliedTitle">Việc làm đã ứng tuyển</h3><div id="mxhJobsApplied"><p class="mxh-empty">Chưa bật — chưa có bảng ứng tuyển trên máy chủ. Việc cần làm: tạo bảng ứng tuyển + API ghi/đọc (gói 1c, migration).</p></div></section>
+<section class="mxh-list-box" aria-labelledby="mxhJobsSavedTitle"><h3 id="mxhJobsSavedTitle">Việc làm đã lưu</h3><div id="mxhJobsSaved"><p class="mxh-empty">Chưa bật — mục đã lưu hiện tại chỉ lưu trên thiết bị này, chưa đồng bộ máy chủ. Việc cần làm: bảng lưu đồng bộ + API (gói 1c, migration).</p></div></section>
+<section class="mxh-list-box" aria-labelledby="mxhConnectionsTitle"><h3 id="mxhConnectionsTitle">Kết nối</h3><div id="mxhConnections"><p class="mxh-empty">Chưa bật — chưa có tính năng theo dõi/kết nối người khác. Việc cần làm: xác minh bảng kết nối rồi mới thiết kế (gói 1c).</p></div></section>
+</div>
 <p><a class="btn btn-ghost btn-sm" href="cong-dong/chat.html">Mở Chat tổng →</a> <a class="btn btn-ghost btn-sm" href="index.html#dong-tin">Xem Dòng tin mới →</a></p>
+</div>
+<!-- v467 (09/12/2026, gói 1a): tab Ví xu — số dư + tổng quan + lịch sử thật
+     qua window.Ver2Reward (js/reward.js); lỗi thì hiện "—", không số giả. -->
+<div id="mxhWalletView" class="mxh-tab-hidden mxh-wallet-view" aria-label="Ví xu">
+<h2>Ví xu</h2>
+<ul class="mxh-stats" aria-label="Tổng quan ví xu">
+<li><b id="mxhWalletBalance">—</b><span>Số dư</span></li>
+<li><b id="mxhWalletSpent">—</b><span>Đã tiêu</span></li>
+</ul>
+<p style="font-size:14px">Xu của bạn dùng chung trên các web liên kết — <a href="vi.html#xuChungSection">Kiểm tra xu liên web →</a></p>
+<section class="mxh-list-box" aria-labelledby="mxhWalletHistoryTitle"><h3 id="mxhWalletHistoryTitle">Lịch sử giao dịch</h3><div id="mxhWalletHistory"><p class="mxh-empty">Đang tải…</p></div></section>
+<p class="mxh-note">Lịch sử đọc từ sổ giao dịch xu của chính tài khoản này. Nếu tải lỗi, các ô hiện "—" — không hiện số mẫu.</p>
+</div>
+<!-- v467 (09/12/2026, gói 1b): tab Cài đặt — link đổi mật khẩu (luồng
+     Supabase Auth có sẵn) + các mục CHƯA BẬT. Khối Bot tóm tắt tin +
+     Luật Top tương tác đã dời sang tab này (js/profile-view.js TAB_GROUPS:
+     'cai-dat' gồm mxhSettingsView + bot-tom-tat + mxhTopRules); logic
+     localStorage v2s_bot_prefs giữ nguyên, không đổi. -->
+<div id="mxhSettingsView" class="mxh-tab-hidden mxh-settings-view" aria-label="Cài đặt tài khoản">
+<h2>Cài đặt tài khoản</h2>
+<section class="mxh-list-box" aria-labelledby="mxhSettingsSecurityTitle"><h3 id="mxhSettingsSecurityTitle">Bảo mật</h3>
+<p style="font-size:14px"><a href="dat-lai-mat-khau.html">Đổi mật khẩu →</a></p>
+<p class="mxh-note">Đổi mật khẩu dùng luồng Supabase Auth có sẵn (gửi link về email).</p>
+</section>
+<section class="mxh-list-box" aria-labelledby="mxhSettingsNotYetTitle"><h3 id="mxhSettingsNotYetTitle">Chưa bật</h3>
+<ul class="mxh-list">
+<li>Đổi vai trò chính — chưa bật: chưa có bảng vai trò người dùng. Việc cần làm: migration bảng vai trò (gói 1c).</li>
+<li>Quyền riêng tư theo trường — chưa bật: chưa có cài đặt riêng tư theo trường. Việc cần làm: migration + API (gói 1c).</li>
+<li>Quản lý phiên / thiết bị — chưa bật: chưa có API liệt kê phiên đăng nhập. Việc cần làm: thiết kế sau (gói 1c).</li>
+<li>Xóa tài khoản — chưa bật: chưa có luồng xóa tài khoản. Việc cần làm: thiết kế + duyệt Owner (gói 1c).</li>
+</ul>
+</section>
+<p class="mxh-note">Bot tóm tắt tin + Luật Top tương tác nằm ở cuối tab này.</p>
 </div>
 <form class="form-card" id="myProfileForm" data-track="form-ho-so-mau" style="display:none">
 <h2>1. Thông tin bắt buộc</h2>
