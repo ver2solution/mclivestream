@@ -55,6 +55,39 @@
 <p style="font-size:14px">Xu của bạn dùng chung trên các web liên kết — <a href="vi.html#xuChungSection">Kiểm tra xu liên web →</a></p>
 <div id="claimBanner"></div><!-- v165 (claim V1): banner de xuat nhan so huu khi SDT/email trung ho so thu thap -->
 <p>Trang này chỉ hiện sau khi mẫu đăng nhập ở <a href="danh-sach-shop.html#dang-nhap-mau">Dành cho Mẫu</a>. Hồ sơ mới gửi ở trạng thái <b>chờ duyệt (pending)</b>, chỉ hiện công khai sau khi admin duyệt và xác nhận đồng ý. Web <b>không thu thập CCCD</b>. Mật khẩu do Supabase Auth lưu trữ và mã hoá — web không lưu mật khẩu ở dạng văn bản thuần và không nhìn thấy mật khẩu của bạn.</p>
+<!-- MXH-20261209 (lenh Owner 01:29 09/12/2026): trang ca nhan dang MXH —
+     anh bia + tieu su + so lieu + muc da thich/da luu; form sua ho so
+     chi con la 1 tab, khong con la toan bo trang. Cac khoi cu ben duoi
+     (form, bot, luat Top, tin dang) GIU NGUYEN id — js/profile-view.js
+     chi an/hien theo tab, khong doi/mang khoi. -->
+<nav class="mxh-tabs" role="tablist" aria-label="Trang của tôi">
+<button type="button" class="mxh-tab sel" data-mxh-tab="ca-nhan" role="tab" aria-selected="true">Trang cá nhân</button>
+<button type="button" class="mxh-tab" data-mxh-tab="ho-so" role="tab" aria-selected="false">Sửa hồ sơ</button>
+<button type="button" class="mxh-tab" data-mxh-tab="tin-dang" role="tab" aria-selected="false">Tin đăng của tôi</button>
+</nav>
+<div id="mxhProfileView" aria-label="Trang cá nhân">
+<div class="mxh-cover">
+<div class="mxh-avatar" id="mxhAvatar" aria-hidden="true">?</div>
+<div class="mxh-id">
+<h2 id="mxhName">Chưa đăng nhập</h2>
+<p class="mxh-role" id="mxhRole">Đăng nhập để xem trang cá nhân của bạn.</p>
+<p class="mxh-bio" id="mxhBio"></p>
+</div>
+<button type="button" class="btn btn-primary btn-sm" data-mxh-tab="ho-so">Sửa hồ sơ</button>
+</div>
+<ul class="mxh-stats" aria-label="Số liệu của bạn">
+<li><b id="mxhProfileStatus">—</b><span>Hồ sơ</span></li>
+<li><b id="mxhPoints">—</b><span>Xu</span></li>
+<li><b id="mxhLikedCount">0</b><span>Đã thích</span></li>
+<li><b id="mxhSavedCount">0</b><span>Đã lưu</span></li>
+</ul>
+<div class="mxh-lists">
+<section class="mxh-list-box" aria-labelledby="mxhLikedTitle"><h3 id="mxhLikedTitle">Đã thích</h3><div id="mxhLikedList"><p class="mxh-empty">Đang tải…</p></div></section>
+<section class="mxh-list-box" aria-labelledby="mxhSavedTitle"><h3 id="mxhSavedTitle">Đã lưu</h3><div id="mxhSavedList"><p class="mxh-empty">Đang tải…</p></div></section>
+</div>
+<p class="mxh-note">Mục đã thích / đã lưu chỉ lưu trên thiết bị này (theo tài khoản đang đăng nhập). Chưa có tính năng theo dõi người khác — danh sách này không phải dữ liệu giả.</p>
+<p><a class="btn btn-ghost btn-sm" href="cong-dong/chat.html">Mở Chat tổng →</a> <a class="btn btn-ghost btn-sm" href="index.html#dong-tin">Xem Dòng tin mới →</a></p>
+</div>
 <form class="form-card" id="myProfileForm" data-track="form-ho-so-mau" style="display:none">
 <h2>1. Thông tin bắt buộc</h2>
 <p><label>Họ tên *<br><input id="myFullName" required></label></p>
@@ -171,7 +204,7 @@
 </script>
 <!-- v340 (TOP-01, 18/11/2026, anh Thọ chốt 12:07 + 12:12 + 12:13 + 13:37 + 13:41):
      Luật chơi Top tương tác — giải thích cách xếp hạng ở khung chat trang chủ. -->
-<section class="form-card" style="margin-top:24px">
+<section class="form-card" id="mxhTopRules" style="margin-top:24px">
 <h2>🏆 Luật chơi Top tương tác</h2>
 <p style="font-size:13px">Bảng <b>Top tương tác hôm nay</b> ở khung chat trang chủ xếp hạng theo <b>tổng tương tác giảm dần</b> (tin nhắn chat hôm nay + bình luận lũy kế) — hiện 10 người dẫn đầu.</p>
 <ul style="font-size:13px;line-height:1.7">
@@ -298,7 +331,7 @@
 <a class="ms-tab" data-ms-tab="chat" href="cong-dong/chat.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span class="ms-label">Chat</span></a>
 <a class="ms-tab" data-ms-tab="me" href="trang-cua-toi.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="ms-label">Cá nhân</span></a>
 </nav>
-<script src="js/themes.js"></script><script src="js/app.js"></script><script src="js/analytics.js"></script><script src="js/online-counter.js"></script><script src="js/mobile-shell.js"></script>
+<script src="js/themes.js"></script><script src="js/app.js"></script><script src="js/analytics.js"></script><script src="js/online-counter.js"></script><script src="js/mobile-shell.js"></script><script src="js/profile-view.js"></script>
 <script src="js/data.js" defer></script><!-- v165 (claim V1): data.js chi can o trang-cua-toi SAU dang nhap, defer de khong chan render form -->
 <script src="js/claim.js"></script><!-- v165 (claim V1): banner nhan so huu + kiem tra trung -->
 <script>

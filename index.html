@@ -148,6 +148,14 @@
   </div>
 </section>
 
+<!-- MXH-20261209 (lenh Owner 01:29 09/12/2026): Dong tin tron bai viet +
+     tin tuyen + ho so moi theo thoi gian. Render boi js/feed.js tu du
+     lieu that (V20_DATA + view tin tuyen cong khai); khong muc gia. -->
+<section class="section" id="dong-tin" aria-labelledby="dong-tin-title">
+<div class="section-head"><div><h2 id="dong-tin-title">Dòng tin mới</h2><p class="section-sub">Bài viết, tin tuyển mẫu và hồ sơ mới nhất — trộn theo thời gian.</p></div><a class="btn btn-ghost btn-sm" href="tin-tuc.html">Xem tất cả tin →</a></div>
+<div class="mxh-feed" id="homeFeedList"><p class="chat-empty">Đang tải dòng tin…</p></div>
+</section>
+
 <!-- v325 (18/11/2026): Tin tức kéo lên ngay dưới khung chat chung (anh Thọ yêu cầu 00:21 18/11). -->
 <section class="section" id="lo-trinh"><div class="section-head"><div><h2><a href="tin-tuc.html" data-track="tieu-de-tin-tuc">Tin mới thị trường Livestream/TMĐT Việt Nam và Thế giới</a></h2></div></div>
 <div class="news-list" id="homeNews"></div>
@@ -206,4 +214,4 @@
 <a class="ms-tab" data-ms-tab="me" href="trang-cua-toi.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="ms-label">Cá nhân</span></a>
 </nav>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="mclivestream-supabase.js"></script>
-<script src="js/auth-ui.js"></script><script src="js/activation.js"></script><script src="js/reward.js"></script><script src="js/comments.js"></script><script src="js/data.js"></script><script src="js/themes.js"></script><script src="js/app.js"></script><script src="js/community-chat.js"></script><script src="js/bot-topics.js"></script><script src="js/chat-bots.js"></script><script src="js/ticker.js"></script><script src="js/analytics.js"></script><script src="js/online-counter.js"></script><script src="js/mobile-shell.js"></script><script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script></body></html>
+<script src="js/auth-ui.js"></script><script src="js/activation.js"></script><script src="js/reward.js"></script><script src="js/comments.js"></script><script src="js/data.js"></script><script src="js/themes.js"></script><script src="js/app.js"></script><script src="js/community-chat.js"></script><script src="js/feed.js"></script><script src="js/bot-topics.js"></script><script src="js/chat-bots.js"></script><script src="js/ticker.js"></script><script src="js/analytics.js"></script><script src="js/online-counter.js"></script><script src="js/mobile-shell.js"></script><script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script></body></html>

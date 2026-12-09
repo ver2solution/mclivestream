@@ -1615,3 +1615,57 @@ a.trust-num:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .v2s-game-popup-cta{background:#087f68;color:#fff;padding:10px 18px;border-radius:8px;font-weight:700;text-decoration:none}
 .v2s-game-popup-later{background:#eee;color:#333;border:0;padding:10px 18px;border-radius:8px;font-weight:700;cursor:pointer;font:inherit}
 @media (max-width:640px){.v2s-game-popup-box{padding:16px}}
+
+/* MXH-20261209 — Nang cap giao dien FWA thanh MXH nghe nghiep (lenh Owner
+   01:29 09/12/2026). Mobile-first; giu quy uoc v20.css (bien --brand,
+   --line, --mut, --card, --ink). */
+/* Trang ca nhan dang MXH (trang-cua-toi.html) */
+.mxh-tab-hidden{display:none!important}
+.mxh-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.mxh-tab{padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:#fff;font:inherit;font-weight:700;cursor:pointer;min-height:44px}
+.mxh-tab.sel{background:#0b5d4e;color:#fff;border-color:#0b5d4e}
+.mxh-cover{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,#0b5d4e,#0e8a6d);border-radius:16px;padding:20px;color:#fff;flex-wrap:wrap}
+.mxh-avatar{width:72px;height:72px;flex:none;border-radius:50%;background:#fff;color:#0b5d4e;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;overflow:hidden;border:3px solid rgba(255,255,255,.6)}
+.mxh-avatar img{width:100%;height:100%;object-fit:cover}
+.mxh-id{flex:1;min-width:180px}
+.mxh-id h2{margin:0 0 4px;font-size:22px;color:#fff}
+.mxh-role{margin:0;font-size:14px;opacity:.92}
+.mxh-bio{margin:6px 0 0;font-size:13px;opacity:.85;line-height:1.5}
+.mxh-cover .btn{background:#fff;color:#0b5d4e}
+.mxh-stats{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0;margin:16px 0}
+.mxh-stats li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+.mxh-stats b{display:block;font-size:20px;color:var(--brand)}
+.mxh-stats span{font-size:12px;color:var(--mut)}
+.mxh-lists{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.mxh-list-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.mxh-list-box h3{margin:0 0 10px;font-size:17px}
+.mxh-list{list-style:none;padding:0;margin:0}
+.mxh-list li{border-top:1px solid var(--line);padding:8px 0;font-size:14px}
+.mxh-list li:first-child{border-top:0}
+.mxh-empty{font-size:14px;color:var(--mut)}
+.mxh-more{font-size:13px;color:var(--mut)}
+.mxh-note{font-size:13px;color:var(--mut)}
+/* Dong tin tron (index.html #dong-tin) */
+.section-sub{font-size:14px;color:var(--mut)}
+.mxh-feed{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mxh-feed-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.mxh-feed-item h3{margin:8px 0 6px;font-size:16px;line-height:1.4}
+.mxh-feed-kind{display:inline-block;background:var(--brand);color:#fff;font-size:11px;font-weight:800;padding:3px 10px;border-radius:999px}
+.mxh-feed-item--job .mxh-feed-kind{background:#b7791f}
+.mxh-feed-item--model .mxh-feed-kind,.mxh-feed-item--shop .mxh-feed-kind{background:#1a3a8a}
+.mxh-feed-meta{margin:0;font-size:13px;color:var(--mut)}
+.mxh-feed-date{margin:8px 0 0;font-size:12px;color:var(--mut)}
+/* Binh luan hien thang tren trang bai (js/app.js initArticleComments) */
+.v2s-article-comments{margin:16px 0}
+.v2s-article-comments .v2s-comments h2{font-size:20px}
+@media (max-width:720px){
+  .mxh-lists{grid-template-columns:1fr}
+  .mxh-feed{grid-template-columns:1fr}
+  .mxh-cover{padding:16px}
+  .mxh-avatar{width:60px;height:60px;font-size:22px}
+  .mxh-id h2{font-size:19px}
+  .mxh-stats{grid-template-columns:repeat(2,1fr)}
+  /* Chat cong dong tren mobile: o nhap luon thay duoc, khong bi day khoi
+     man hinh khi ban phim ao mo (composer nam cuoi cot flex). */
+  .chat-page-composer{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+}
