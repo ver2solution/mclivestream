@@ -591,6 +591,16 @@ function v2sGamePopup(){
     try { path = String((window.location && window.location.pathname) || '').toLowerCase(); } catch (e) { path = ''; }
     var base = path.split('/').pop();
     if (base === 'dang-ky.html' || base === 'dang-ky' || base === 'dang-nhap.html' || base === 'dang-nhap' || base === 'quan-tri.html' || base === 'quan-tri') return;
+    // MXH-20261209 (lenh Owner 01:29 09/12/2026 — "khung chat chung khong
+    // bi popup quang cao game che" tren mobile): KHONG hien popup game
+    // tren man hinh nho (<=768px, noi Owner kiem tra bang dien thoai) va
+    // KHONG hien tren trang chat cong dong day du (/cong-dong/chat).
+    // Popup co z-index 10000, che kin khung chat + o nhap tren mobile.
+    // Desktop giu nguyen hanh vi da duyet 26/11.
+    var isChatPage = path.indexOf('/cong-dong/') !== -1 || base === 'chat.html' || base === 'chat';
+    var isSmallScreen = false;
+    try { isSmallScreen = (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width: 768px)').matches); } catch (e3) { isSmallScreen = false; }
+    if (isChatPage || isSmallScreen) return;
     var KEY = 'v2sGamePopupShown';
     try { if (window.sessionStorage && window.sessionStorage.getItem(KEY)) return; } catch (e) {}
     var markShown = function(){ try { if (window.sessionStorage) window.sessionStorage.setItem(KEY, '1'); } catch (e) {} };
@@ -5162,7 +5172,7 @@ function initArticleComments(){
         row.className = 'v2s-points-row';
         row.setAttribute('data-v2s-target-type', 'article');
         row.setAttribute('data-v2s-target-id', slug);
-        row.innerHTML = '<button class="btn btn-ghost btn-sm' + (liked ? ' v2s-liked' : '') + '" type="button" data-v2s-like' + (liked ? ' disabled aria-pressed="true"' : '') + '>' + (liked ? '👍 Đã thích' : '👍 Thích · +1') + '</button>'
+        row.innerHTML = '<button class="btn btn-primary btn-sm' + (liked ? ' v2s-liked' : '') + '" type="button" data-v2s-like' + (liked ? ' disabled aria-pressed="true"' : '') + '>' + (liked ? '👍 Đã thích' : '👍 Thích · +1') + '</button>'
           + '<span class="v2s-points-msg" role="status"></span>';
         if (shareRow.firstChild) shareRow.insertBefore(row, shareRow.firstChild);
         else shareRow.appendChild(row);
@@ -5172,10 +5182,23 @@ function initArticleComments(){
     if (!shareBox || shareBox._v2sCommentsAdded) return;
     shareBox._v2sCommentsAdded = true;
     if (!slug) return;
+    // MXH-20261209 (lenh Owner 01:29 09/12/2026): binh luan hien THANG
+    // duoi bai (form + danh sach), khong nam sau nut toggle — truoc day
+    // nguoi doc tren mobile khong thay co muc binh luan. Dung chung
+    // Ver2Comments.renderComments (nap dong qua loadPointsScripts, nhu
+    // initCardComments); neu script chua nap duoc thi giu dong "Dang tai
+    // binh luan", khong vo trang. mountPointsDetail (v283) van KHONG
+    // render khoi binh luan thu hai tren trang bai — khoi nay la duy nhat.
+    // KHONG sua js/comments.js o day (MR !73 dang mo, sua refreshList) —
+    // goi nay se tu huong fix cua !73 khi !73 duoc merge.
     var wrap = document.createElement('div');
     wrap.className = 'v2s-article-comments';
-    wrap.innerHTML = commentToggleHTML('article', slug);
+    wrap.innerHTML = '<section class="v2s-comments"><h2>Bình luận</h2><div class="v2s-comments-list-wrap"><p>Đang tải bình luận…</p></div></section>';
     if (shareBox.parentNode) shareBox.parentNode.insertBefore(wrap, shareBox.nextSibling);
+    loadPointsScripts().then(function(){
+      var C = (typeof window !== 'undefined') ? window.Ver2Comments : null;
+      if (C && typeof C.renderComments === 'function') C.renderComments('article', slug, wrap);
+    });
   } catch (e) { /* bỏ qua — trang bài vẫn đọc được, chỉ thiếu form bình luận */ }
 }
 /* ---- Xu thưởng v2: UI chạy lúc tải trang (nút, ghim, bình luận) ---- */

@@ -23341,6 +23341,78 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "StockX Live phá kỷ lục Black Friday rồi phá lại vào Chủ nhật (thông cáo 01/12/2026, số doanh nghiệp tự công bố): 3 bí quyết — món khan hiếm giá công khai, lịch live cố định, cộng đồng ở lại lâu; gợi ý phân bổ 60% live / 40% video cho 12.12."
   },
+  {
+   "title": "Quán cafe check-in đẹp Sipply Coffee Sài Gòn nhà cổ",
+   "cat": "Đời Sống",
+   "source": "Sipply Coffee (Facebook chính thức)",
+   "date": "2026-12-04",
+   "url": "https://www.facebook.com/sipply.coffee/",
+   "page": "bai-viet/quan-cafe-check-in-dep-sipply-coffee-sai-gon.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/quan-cafe-check-in-dep-sipply-coffee-sai-gon.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Quán cafe check-in đẹp Sipply Coffee Sài Gòn nằm ở 73 Đinh Công Tráng, phường Tân Định, Quận 1, TP. Hồ Chí Minh — một quán cà phê đặc sản đặt trong nhà cổ Sài Gòn xưa, cách nhà thờ Tân Định chỉ vài bước chân. Đồ uống theo đánh giá của khách trên Google dao động khoảng 60.000–90.000 đồng mỗi món, theo kiểm chứng ngày 04/12/2026, nổi bật với cà phê pour over pha tại quầy bar và bánh phô mai basque cháy. Bài này tổng hợp địa chỉ, giờ mở cửa, giá đồ uống, góc chụp đẹp nhất và cách đi — kèm lưu ý những thông tin các nguồn ghi khác nhau và những mục chưa xác nhận được."
+  },
+  {
+   "title": "Lương mẫu livestream 2026 phân tích: đo 400 creator thật",
+   "cat": "Phân tích",
+   "source": "Social Fetch",
+   "date": "2026-12-06",
+   "url": "https://www.socialfetch.io/blog/how-much-do-tiktok-creators-make",
+   "page": "bai-viet/luong-mau-livestream-2026-phan-tich-400-creator-that.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/luong-mau-livestream-2026-phan-tich-400-creator-that.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Đo 400 creator TikTok thật (Social Fetch, dữ liệu tới 03/12/2026): trung vị Creator Rewards chỉ 22–192 USD/tháng theo band — 1 bài tài trợ đáng giá hơn cả tháng Rewards; hoa hồng affiliate là tiền thật: ngành Dinh dưỡng 13,02%, 1 đơn 30 USD mang về 3,90 USD (Grey Journal, 12/2026); đàm phán lương cứng + hoa hồng theo đơn hoàn thành."
+  },
+  {
+   "title": "Live marathon 32 giờ: 1 triệu USD hay live ngắn thắng?",
+   "cat": "Phân tích",
+   "source": "ChannelX",
+   "date": "2026-12-06",
+   "url": "https://channelx.world/2025/12/tiktok-shop-uk-records-biggest-ever-black-friday-sales-surge/",
+   "page": "bai-viet/live-marathon-32-gio-1-trieu-usd-vs-plouise-7-5-gio.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/live-marathon-32-gio-1-trieu-usd-vs-plouise-7-5-gio.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Live marathon 32 giờ của Mike & Tom (Novaro, 11/2026, tự báo cáo) bán hơn 1 triệu USD nhưng chỉ ~31.250 USD/giờ; live 7,5 giờ của P.Louise (Cosmetics Business, 04/12/2026) đạt ~100.867 USD/giờ — gấp 3,2 lần theo phép tính của bài; shop nhỏ nên live ngắn, 1 sản phẩm chủ lực, quà tặng thay giảm giá sâu."
+  },
+  {
+   "title": "Shop online sau Tết bán gì: mua sỉ 12.12, bán tháng Giêng",
+   "cat": "Đời Sống",
+   "source": "Everful / Happy Returns / NRF (ngày 15/10–05/12/2026)",
+   "date": "2026-12-07",
+   "url": "https://www.everfulwholesale.com/blog/what-retailers-should-stock-for-january/",
+   "page": "bai-viet/shop-online-sau-tet-ban-gi-mua-si-12-12.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/shop-online-sau-tet-ban-gi-mua-si-12-12.jpg",
+   "imgSelf": true,
+   "pinned": false,
+   "takeaway": "12.12 đang chạy, Shopee kết thúc 12/12: 6 nhóm hàng mua sỉ ngay để bán sau Tết — đồ giữ ấm, đồ năng suất, Valentine; đồ Tết xả hết trước mùng 1 (06/02/2027); 19% doanh số lễ bị trả lại, xử lý theo 3 tình trạng."
+  },
+  {
+   "title": "Phí sàn TikTok Shop Shopee 2026: giảm từ 1/12, VN học gì",
+   "cat": "Phân tích",
+   "source": "SV Innovation",
+   "date": "2026-12-07",
+   "url": "https://www.svinnovation.com/sv-innovation/thailand-slashes-marketplace-fees-shopee-tiktok-shop-lazada/",
+   "page": "bai-viet/phi-san-tiktok-shop-shopee-2026-giam-tu-01-12-shop-viet-hoc-gi.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/phi-san-tiktok-shop-shopee-2026-giam-tu-01-12-shop-viet-hoc-gi.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Phí sàn TikTok Shop Shopee 2026: Thái Lan giảm phí bắt buộc từ 01/12/2026 tới 31/05/2027, tối đa 42,9% (công bố 28/10/2026); shop Việt không được giảm — phí thực Shopee VN trên 1 đơn 100.000đ là 17,4–28,2% theo bảng tháng 10/2026 (AISellerTools)."
+  },
+  {
+   "title": "Vì sao khách mua ngay trên live: kể chuyện thắng mặt đẹp",
+   "cat": "Phân tích",
+   "source": "MDPI",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.3390/jtaer210400458",
+   "page": "bai-viet/vi-sao-khach-mua-ngay-tren-live-ke-chuyen-thang-mat-dep.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/vi-sao-khach-mua-ngay-tren-live-ke-chuyen-thang-mat-dep.jpg",
+   "imgSelf": false,
+   "pinned": false,
+   "takeaway": "Vì sao khách mua ngay trên live: MDPI 04/12/2026 (n=367) chỉ ra 4 yếu tố dẫn tới cảm hứng mua; Frontiers 26/03/2026 (n=415) cho thấy kể chuyện là yếu tố mạnh nhất; nghiên cứu Việt Nam (n=346) vẽ 2 con đường — cảm hứng và FOMO — nhưng chỉ đường cảm hứng là bền."
+  },
 ],
  "lots": [
    {
