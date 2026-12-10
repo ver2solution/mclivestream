@@ -23413,6 +23413,28 @@ window.V20_DATA = {
    "pinned": false,
    "takeaway": "Vì sao khách mua ngay trên live: MDPI 04/12/2026 (n=367) chỉ ra 4 yếu tố dẫn tới cảm hứng mua; Frontiers 26/03/2026 (n=415) cho thấy kể chuyện là yếu tố mạnh nhất; nghiên cứu Việt Nam (n=346) vẽ 2 con đường — cảm hứng và FOMO — nhưng chỉ đường cảm hứng là bền."
   },
+  {
+   "title": "Hoa hồng mẫu livestream Tết: 2 ngày cuối 12.12 chốt mức nào",
+   "cat": "Dòng tiền",
+   "source": "GreyJournal (tháng 12/2026)",
+   "date": "2026-12-10",
+   "url": "https://greyjournal.net/hustle/grow/how-much-do-tiktok-shop-affiliates-make/",
+   "page": "bai-viet/hoa-hong-mau-livestream-tet-2-ngay-cuoi-12-12-chot-muc-nao.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/hoa-hong-mau-livestream-tet-2-ngay-cuoi-12-12-chot-muc-nao.jpg",
+   "pinned": false,
+   "takeaway": "12.12 còn 2 ngày: bảng 3 mức hoa hồng theo ngành bằng mức chuẩn tháng 12/2026 (mở 10–15%, nhắm 15–25%) + cách tính hòa vốn 1 đơn để shop chốt mức ngay hôm nay 10/12, giữ hàng cho D+1 13/12."
+  },
+  {
+   "title": "Bitcoin hồi phục vượt 50.000 USD sau Fed tăng lãi suất",
+   "cat": "Dòng tiền",
+   "source": "Finnhub (10/12/2026)",
+   "date": "2026-12-10",
+   "url": "https://finnhub.io/?q=%22BTC%22",
+   "page": "bai-viet/bitcoin-vuot-50000-usd-sau-fed-tang-lai-suat.html",
+   "img": "https://vieclamlivestream.online/images/bai-viet/bitcoin-vuot-50000-usd-sau-fed-tang-lai-suat.jpg",
+   "pinned": false,
+   "takeaway": "Fed tăng lãi suất lên 4,00–4,25% lúc 02:00 ngày 10/12, Bitcoin vẫn đóng cửa 09/12 ở 50.433 USD (+6,56%) — hồi 23,5% từ đáy 40.833 USD; chờ CPI tối nay 20:30 và mốc 51.800 USD mới kết luận."
+  },
 ],
  "lots": [
    {
